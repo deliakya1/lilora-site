@@ -62,4 +62,4 @@ Lilora는 최초 식별 3회, 10회 묶음, 매월 30회가 제공되는 Plus를
 
 ### Lilora는 어디서 받을 수 있나요?
 
-Lilora는 2026년 10월 30일부터 App Store에서 제공되고 있습니다. 앱은 현재 영어와 터키어로 제공됩니다. [Lilora 사용 방식 보기](https://lilora.app/ko/support/).
+Lilora는 2026년 10월 30일부터 App Store에서 제공되고 있습니다. 앱은 10개 언어로 제공됩니다. [Lilora 사용 방식 보기](https://lilora.app/ko/support/).

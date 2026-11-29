@@ -14,7 +14,7 @@ Un resultado de identificación te ayuda a investigar un nombre. Un cuaderno te 
 
 ## Las funciones documentadas
 
-Lilora describe sugerencias opcionales con tecnología de Pl@ntNet, que revisas antes de guardar; fotos, notas e historial; recordatorios para revisar primero; y un hogar privado que comparte los registros de las plantas. El diagnóstico de enfermedades queda fuera de su primera versión descrita. La app está en inglés y turco. [Presentación de Lilora](https://lilora.app/es/) · [Ayuda de Lilora](https://lilora.app/es/support/)
+Lilora describe sugerencias opcionales con tecnología de Pl@ntNet, que revisas antes de guardar; fotos, notas e historial; recordatorios para revisar primero; y un hogar privado que comparte los registros de las plantas. El diagnóstico de enfermedades queda fuera de su primera versión descrita. La app está disponible en diez idiomas. [Presentación de Lilora](https://lilora.app/es/) · [Ayuda de Lilora](https://lilora.app/es/support/)
 
 PictureThis describe identificación por foto, una colección y una lista de deseos, recordatorios de riego y abonado, herramientas para valorar problemas y consulta con expertos. Comprueba sus opciones actuales para compartir según lo que necesites: que nuestras fuentes no mencionen una función no significa que no exista. [Página de producto de PictureThis](https://www.picturethisai.com/app) · [FAQ](https://www.picturethisai.com/faq)
 
@@ -47,7 +47,7 @@ Comprueba qué cubre el primer cargo, si se renueva y qué sigue funcionando sin
 ## Una forma práctica de elegir
 
 - Para «¿Qué planta es y dónde aprendo más?», investiga las herramientas de identificación y consulta de PictureThis.
-- Para «¿Qué ha pasado con nuestras plantas y quién las ha cuidado?», explora el enfoque de cuaderno del hogar de Lilora (la app está en inglés y turco).
+- Para «¿Qué ha pasado con nuestras plantas y quién las ha cuidado?», explora el enfoque de cuaderno del hogar de Lilora.
 - Si te importan ambas cosas, compara el proceso completo, de la foto al registro y a la siguiente revisión. No elijas solo por una demostración de la cámara.
 
 ## Preguntas frecuentes
@@ -62,4 +62,4 @@ No tenemos ninguna prueba comparativa que lo respalde y no hacemos ninguna clasi
 
 ### ¿Dónde consigo Lilora?
 
-Lilora está disponible en el App Store desde el 30 de octubre de 2026. La app está disponible actualmente en inglés y turco. [Mira cómo funciona Lilora](https://lilora.app/es/support/).
+Lilora está disponible en el App Store desde el 30 de octubre de 2026. La app está disponible en diez idiomas. [Mira cómo funciona Lilora](https://lilora.app/es/support/).

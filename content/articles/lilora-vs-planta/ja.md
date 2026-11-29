@@ -56,4 +56,4 @@ Plantaの米国掲載ページには、1か月7.99米ドル・9.99米ドル、12
 
 ### 今日Liloraをダウンロードできますか？
 
-Liloraは2026年10月30日からApp Storeで配信されています。 アプリは現在、英語とトルコ語に対応しています。 [Liloraの現在の製品説明を見る](https://lilora.app/ja/support/)。
+Liloraは2026年10月30日からApp Storeで配信されています。 アプリは10言語に対応しています。 [Liloraの現在の製品説明を見る](https://lilora.app/ja/support/)。

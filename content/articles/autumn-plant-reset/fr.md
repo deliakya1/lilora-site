@@ -34,7 +34,7 @@ Si vous vivez dans une région aux hivers doux ou sous les tropiques, le changem
 
 ## Pourquoi tout noter
 
-Le grand ménage d’automne change plusieurs choses à la fois : emplacement, lumière, température et arrosage. Si une plante souffre en novembre, une courte note sur ce qui a changé et quand est le moyen le plus rapide d’en trouver la cause. Dans Lilora, un changement de pièce apparaît dans l’historique de la plante, et vérifications et arrosages sont des entrées séparées : le ralentissement d’automne se voit au lieu de se deviner. L’app est actuellement proposée en anglais et en turc. Pour les mois qui suivent, voir [les soins d’hiver](/fr/guides/winter-houseplant-care/).
+Le grand ménage d’automne change plusieurs choses à la fois : emplacement, lumière, température et arrosage. Si une plante souffre en novembre, une courte note sur ce qui a changé et quand est le moyen le plus rapide d’en trouver la cause. Dans Lilora, un changement de pièce apparaît dans l’historique de la plante, et vérifications et arrosages sont des entrées séparées : le ralentissement d’automne se voit au lieu de se deviner. L’app est disponible en dix langues. Pour les mois qui suivent, voir [les soins d’hiver](/fr/guides/winter-houseplant-care/).
 
 ## Questions fréquentes
 

@@ -62,4 +62,4 @@ Liloraは初回3回の識別、10回分のパック、毎月30回のPlus枠を�
 
 ### Liloraはどこで入手できますか？
 
-Liloraは2026年10月30日からApp Storeで配信されています。 アプリは現在、英語とトルコ語に対応しています。 [Liloraの仕組みを見る](https://lilora.app/ja/support/)。
+Liloraは2026年10月30日からApp Storeで配信されています。 アプリは10言語に対応しています。 [Liloraの仕組みを見る](https://lilora.app/ja/support/)。

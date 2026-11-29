@@ -10,12 +10,17 @@ O mesmo guia lista as condições que os favorecem: muita umidade no substrato, 
 
 ## Mofo ou crosta de sal?
 
-É fácil confundir os dois:
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="Fios brancos finos formam manchas felpudas sobre o substrato escuro" loading="lazy" decoding="async"><figcaption>Mofo felpudo na superfície. Ilustração gerada com IA. <a href="/pt/editorial/#imagery">Sobre nossas imagens</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="Depósito branco, seco e calcário na borda do vaso e junto ao substrato" loading="lazy" decoding="async"><figcaption>Crosta de sais minerais. Ilustração gerada com IA. <a href="/pt/editorial/#imagery">Sobre nossas imagens</a></figcaption></figure>
+</div>
 
-- **Mofo** é macio e felpudo ou parece teia, costuma aparecer em manchas e sai quando você passa o dedo. Normalmente surge em substrato que fica úmido.
-- **Crosta de sal** é dura, de branca a cinza e cristalina. Forma-se na superfície do substrato e na borda do vaso quando a água evapora e deixa os sais dissolvidos para trás. [Colorado State University Extension: lavar os sais do substrato](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Manchas macias, felpudas ou parecidas com teias em substrato que permanece úmido indicam **mofo na superfície**.
+- Uma camada branca, seca, dura ou cristalina sobre o substrato ou na borda do vaso indica **acúmulo de sais**. Os sais da água de rega ou do fertilizante podem ficar para trás quando a água evapora. [Colorado State University Extension: lavar os sais do substrato](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-Se for crosta, a solução é lavar o substrato com bastante água, não deixá-lo secar. Nosso post sobre [pontas marrons nas folhas](/pt/blog/brown-leaf-tips/) explica como.
+Observe a textura, o local do depósito e a umidade do substrato. Uma camada de fungos também pode formar uma crosta ao secar. [Extensão da Universidade de Maryland: fungos no substrato de plantas de interior](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+Se os sinais indicarem acúmulo de sais, confira se a água sai livremente pelos furos do vaso antes de enxaguar o substrato. O artigo sobre [pontas marrons nas folhas](/pt/blog/brown-leaf-tips/) explica como fazer.
 
 ## O que fazer com o mofo
 

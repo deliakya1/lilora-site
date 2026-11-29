@@ -208,7 +208,7 @@
     refresh();
     if(!read()?.analytics)stop();else start();
   });
-  // Only the exact listing may count as a store click; App Store is not live yet.
+  // Only the exact Lilora listing may count as a store click.
   const storeListing=/^\/(?:[a-z]{2}\/)?app\/(?:[a-z0-9-]+\/)?id6818604360\/?$/;
   function pageType(path) {
     const language=locale.languageOptions?.find(option=>option.path!=='/'&&path.startsWith(option.path));
@@ -219,15 +219,32 @@
     if(!types[section])return 'other';
     return rest.split('/').filter(Boolean).length>1?types[section]:types[section]+'_index';
   }
+  function pageParams() {
+    return { language:document.documentElement.lang, page_path:location.pathname, page_type:pageType(location.pathname) };
+  }
+  const lightCheckEvents = new Map([
+    ['start','light_check_start'],
+    ['complete','light_check_complete'],
+    ['finder_click','light_check_finder_click']
+  ]);
+  document.addEventListener('lilora:light-check',event=>{
+    if(!started||!read()?.analytics||!event.target.closest?.('[data-light-check]'))return;
+    const name=lightCheckEvents.get(event.detail?.action);
+    if(name)window.gtag('event',name,pageParams());
+  });
   document.addEventListener('click',event=>{
     if(!started||!read()?.analytics)return;
     const link=event.target.closest('a[data-analytics-cta]');if(!link)return;
     let target;try{target=new URL(link.href);}catch{return;}
     // Placement comes from fixed template values, never from visitor-entered text.
     const placement=/^[a-z0-9-]{1,32}$/.test(link.dataset.analyticsCta)?link.dataset.analyticsCta:'other';
-    const params={language:document.documentElement.lang,page_path:location.pathname,page_type:pageType(location.pathname),cta_placement:placement};
-    if(target.protocol==='https:'&&target.hostname==='apps.apple.com'&&storeListing.test(target.pathname))window.gtag('event','app_store_click',params);
-    else if(target.origin===location.origin)window.gtag('event','app_info_click',{...params,destination_path:target.pathname});
+    const params={...pageParams(),cta_placement:placement};
+    if(target.protocol==='https:'&&target.hostname==='apps.apple.com'&&storeListing.test(target.pathname)){
+      window.gtag('event','app_store_click',params);
+      if(placement==='light-check'&&link.closest('[data-light-check]'))window.gtag('event','light_check_store_click',params);
+    }else if(target.origin===location.origin){
+      window.gtag('event','app_info_click',{...params,destination_path:target.pathname});
+    }
   });
   refresh();
   if(!read()?.analytics)clearCookies();else start();

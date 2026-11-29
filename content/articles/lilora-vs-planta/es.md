@@ -14,7 +14,7 @@ Otra persona quizá quiera probar varias herramientas en una sola app: calendari
 
 ## Qué describe cada app
 
-Lilora describe fotos, notas e historial de cuidados, identificación opcional con tecnología de Pl@ntNet, recordatorios para revisar las plantas y un hogar privado con registros compartidos. Su primera versión se centra en el inventario, el cuidado y la identificación; no incluye medidor de luz ni diagnóstico de enfermedades. La app está en inglés y turco. [Presentación de Lilora](https://lilora.app/es/) · [Ayuda de Lilora](https://lilora.app/es/support/)
+Lilora describe fotos, notas e historial de cuidados, identificación opcional con tecnología de Pl@ntNet, recordatorios para revisar las plantas y un hogar privado con registros compartidos. Su primera versión se centra en el inventario, el cuidado y la identificación; no incluye medidor de luz ni diagnóstico de enfermedades. La app está disponible en diez idiomas. [Presentación de Lilora](https://lilora.app/es/) · [Ayuda de Lilora](https://lilora.app/es/support/)
 
 Planta describe organización de plantas, un diario, identificación por foto, calendarios de cuidado personalizados, un medidor de luz y orientación sobre síntomas con Dr. Planta. También ofrece Care Share para familiares y cuidadores. La disponibilidad depende de la función y del plan. [Resumen oficial de funciones de Planta](https://getplanta.com/)
 
@@ -41,7 +41,7 @@ Comprueba en la pantalla de compra el cargo total, el periodo de renovación y l
 ## ¿Qué enfoque va a tu lista?
 
 - Para evaluar ya un conjunto amplio de herramientas, revisa la ficha actual de Planta y las funciones que tengas disponibles.
-- Si un cuaderno del hogar, una rutina de revisar primero y un registro compartido encajan contigo, explora el funcionamiento que describe Lilora (la app está en inglés y turco).
+- Si un cuaderno del hogar, una rutina de revisar primero y un registro compartido encajan contigo, explora el funcionamiento que describe Lilora.
 - Apunta tres tareas imprescindibles antes de comparar planes de pago. Dales más peso que a funciones que probablemente no usarás.
 
 ## Preguntas frecuentes
@@ -56,4 +56,4 @@ Los dos productos describen opciones para compartir. Compara las reglas reales d
 
 ### ¿Puedo descargar Lilora hoy?
 
-Lilora está disponible en el App Store desde el 30 de octubre de 2026. La app está disponible actualmente en inglés y turco. [Consulta la descripción actual de Lilora](https://lilora.app/es/support/).
+Lilora está disponible en el App Store desde el 30 de octubre de 2026. La app está disponible en diez idiomas. [Consulta la descripción actual de Lilora](https://lilora.app/es/support/).

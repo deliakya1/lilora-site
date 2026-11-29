@@ -1,6 +1,6 @@
-# L’humidité de l’air pour les plantes d’intérieur : ce qui aide et ce qui n’aide pas
+# Comment augmenter l’humidité pour les plantes d’intérieur
 
-Brumiser le feuillage sert très peu : l’eau s’évapore en quelques minutes et l’humidité de la pièce ne bouge presque pas. Les plateaux de billes d’argile ou de galets et le regroupement des plantes n’apportent, au mieux, qu’un petit gain local. Si une plante a vraiment besoin d’un air plus humide, un humidificateur, une pièce plus petite et plus humide ou une vitrine fermée sont plus efficaces. Beaucoup de plantes d’intérieur courantes s’accommodent de l’humidité normale d’un logement quand l’arrosage et la lumière sont justes. [Penn State Extension : humidité et plantes d’intérieur](https://extension.psu.edu/humidity-and-houseplants)
+Mesurez d’abord l’humidité près de la plante avec un hygromètre. Si l’air est trop sec pour cette espèce, un humidificateur peut augmenter l’humidité de la pièce. Les plantes regroupées et les plateaux de galets agissent surtout à proximité des pots. La brumisation augmente l’humidité pendant quelques minutes seulement. [Iowa State University Extension : augmenter l’humidité](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## Votre plante a-t-elle vraiment besoin de plus d’humidité ?
 

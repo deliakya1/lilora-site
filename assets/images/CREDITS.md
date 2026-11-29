@@ -14,6 +14,16 @@ Each image was visually reviewed for coherent leaves, stems, pots and scene cont
 | `home/notebook-404-v1-{320,640,960}.webp` | Built-in image_gen, 2026-10-20 | Herbarium-style ink and restrained watercolor illustration of a potted pothos on warm Paper, without labels or text. | 404 recovery page |
 | `home/download-window-v1-{320,640,960}.webp` | Built-in image_gen, 2026-10-20 | Portrait of rubber plant and pothos beside an oak stool and linen curtain in natural window light. | Six download pages |
 
+## Houseplant guide illustrations
+
+Three images were generated with the built-in OpenAI ImageGen tool on November 29, 2026. Each HTML figure identifies the image as a generated illustration. The images show typical visual cues for comparison. Care recommendations rely on the sources cited in each guide.
+
+| Asset | Prompt summary | Use |
+| --- | --- | --- |
+| `guides/light-check-window.webp` | A potted houseplant beside a window with a sheer curtain, in soft daylight with a visible leaf shadow. | Window light check |
+| `guides/soil-fuzz-comparison.webp` | A close-up of fine white fungal threads on dark potting mix in a terracotta pot. | White mould example |
+| `guides/soil-mineral-crust.webp` | A close-up of a dry, flaky mineral crust on the inner terracotta rim and adjacent potting mix. | Mineral buildup example |
+
 ## Real app artwork
 
 The real app compositions and their responsive derivatives are separate from these illustrations. See [the artwork credits](../brand/artwork/CREDITS.md) and [export manifest](../brand/artwork/manifest.json) for the approved Figma nodes, source dimensions and existing photo attribution. App screens show sample records or onboarding illustrations; they are not live customer accounts.

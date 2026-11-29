@@ -1,6 +1,6 @@
-# Umidade para plantas de interior: o que ajuda e o que não ajuda
+# Como aumentar a umidade para plantas de interior
 
-Borrifar as folhas ajuda muito pouco: a água evapora em minutos e a umidade do cômodo quase não muda. Bandejas com pedriscos e agrupar plantas dão, no máximo, um pequeno aumento local. Se a planta precisa mesmo de ar mais úmido, um umidificador, um cômodo menor e mais úmido ou uma redoma fechada ajudam mais. Muitas plantas de interior comuns vão bem com a umidade normal da casa quando rega e luz estão certas. [Penn State Extension: umidade e plantas de interior](https://extension.psu.edu/humidity-and-houseplants)
+Meça a umidade perto da planta com um higrômetro antes de tentar aumentá-la. Se o ar estiver seco demais para aquela espécie, um umidificador pode ajudar no cômodo. Agrupar plantas ou usar uma bandeja com pedriscos afeta principalmente o ar perto dos vasos. Borrifar água nas folhas só aumenta a umidade por alguns minutos. [Universidade Estadual de Iowa: como aumentar a umidade](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## Sua planta precisa mesmo de mais umidade?
 

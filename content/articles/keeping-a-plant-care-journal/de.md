@@ -54,7 +54,7 @@ Nutze solche Muster, um deine Kontrollen anzupassen, nicht um einen starren Plan
 
 Papier kostet nichts, bleibt privat, ist schnell angefangen und schön zu führen. Seine Schwächen sind Teilen und Suchen: Zwei Menschen in verschiedenen Räumen sehen es nicht gleichzeitig, und für „wann habe ich den Farn zuletzt gedüngt“ musst du blättern.
 
-Eine App hilft vor allem, wenn sich mehrere Menschen um dieselben Pflanzen kümmern. Lilora ist um genau diese Art von Aufzeichnung gebaut: Jede Pflanze hat einen Namen, einen Raum, ein Foto und Notizen, und jede Kontrolle und jedes Gießen wird als eigener Eintrag mit Person, Zeitpunkt und optionaler Notiz gespeichert. Ein gemeinsamer Haushalt sieht denselben Verlauf. Die App ist derzeit auf Englisch und Türkisch verfügbar. Egal, wofür du dich entscheidest: Entscheidend ist die Gewohnheit. Für Haushalte gibt es mehr in [Pflanzenpflege teilen](/de/guides/shared-plant-care/).
+Eine App hilft vor allem, wenn sich mehrere Menschen um dieselben Pflanzen kümmern. Lilora ist um genau diese Art von Aufzeichnung gebaut: Jede Pflanze hat einen Namen, einen Raum, ein Foto und Notizen, und jede Kontrolle und jedes Gießen wird als eigener Eintrag mit Person, Zeitpunkt und optionaler Notiz gespeichert. Ein gemeinsamer Haushalt sieht denselben Verlauf. Die App ist in zehn Sprachen verfügbar. Egal, wofür du dich entscheidest: Entscheidend ist die Gewohnheit. Für Haushalte gibt es mehr in [Pflanzenpflege teilen](/de/guides/shared-plant-care/).
 
 ## Häufige Fragen
 

@@ -1,12 +1,12 @@
-# Cuidados no inverno com plantas de interior: luz, aquecimento e regas mais espaçadas
+# Como cuidar das plantas de interior no inverno
 
-No inverno, a maioria das plantas de interior recebe menos luz e cresce mais devagar, então gasta menos água e precisa de pouco ou nenhum adubo. Aproxime as plantas da janela mais clara que você tiver (sem encostar no vidro frio), mantenha-as longe de aquecedores e correntes de ar e verifique o substrato antes de cada rega, em vez de manter a rotina do verão. No Brasil e no resto do Hemisfério Sul, isso vale mais ou menos de junho a agosto; no Hemisfério Norte, de novembro a fevereiro. Onde o inverno é ameno, a mudança é menor, mas dias mais curtos e nublados ainda contam. [Illinois Extension: cuidados com plantas de interior](https://extension.illinois.edu/houseplants/care)
+Confira a umidade do substrato antes de regar. Quando os dias ficam mais curtos e frescos, muitas plantas de interior crescem mais devagar e a terra demora mais a secar. Aproxime as plantas de uma janela clara, com distância do vidro frio e de correntes de ar. Como o inverno varia muito de uma região do Brasil para outra, observe a luz e a secagem de cada vaso. [Illinois Extension: cuidados com plantas de interior](https://extension.illinois.edu/houseplants/care)
 
 ## A luz é o principal limite
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="Uma costela-de-adão sobre um banquinho de madeira e uma falsa-seringueira em vaso branco ao lado de uma janela clara com cortinas de linho" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Ilustração gerada para o Lilora; não é foto de uma planta específica. <a href="/pt/editorial/#imagery">Sobre nossas imagens</a></figcaption></figure>
 
-Os dias ficam mais curtos e o sol mais baixo; um canto claro no verão pode ficar na penumbra no inverno. A Universidade de Minnesota recomenda luz extra onde a da janela não basta, como uma lâmpada LED de cultivo ligada umas 12 a 14 horas por dia, e girar as plantas que se inclinam para a janela. [University of Minnesota Extension: dicas de inverno para plantas de interior](https://extension.umn.edu/news/winter-houseplant-tips)
+Com dias mais curtos e o sol mais baixo, um canto claro no verão pode ficar escuro no inverno. Se a luz da janela não for suficiente, a Universidade de Minnesota sugere complementar com uma lâmpada, como uma LED, até a planta receber cerca de 12 a 14 horas de luz no total por dia. Gire a cada poucas semanas as plantas que se inclinam para a janela. [University of Minnesota Extension: dicas de inverno para plantas de interior](https://extension.umn.edu/news/winter-houseplant-tips)
 
 Antes de comprar uma lâmpada:
 
@@ -51,7 +51,7 @@ A troca de vaso também fica melhor para a estação de crescimento, a não ser 
 
 Em climas amenos ou tropicais sem aquecimento, as principais mudanças podem ser dias mais curtos, temporadas nubladas ou o ar-condicionado. Aplique o princípio, não o mês: quando a luz e o crescimento diminuem, regue e adube menos e continue verificando.
 
-<p>É exatamente por isso que os lembretes do Lilora dizem “verificar” e não “regar”. Registrar “<span lang="en">Checked, no water needed</span>” no inverno é um resultado normal, e o histórico mostra como as necessidades da planta mudam com a estação. O app está disponível atualmente em inglês e turco.</p>
+<p>É exatamente por isso que os lembretes do Lilora dizem “verificar” e não “regar”. Registrar “<span lang="en">Checked, no water needed</span>” no inverno é um resultado normal, e o histórico mostra como as necessidades da planta mudam com a estação. O app está disponível em dez idiomas.</p>
 
 ## Perguntas frequentes
 

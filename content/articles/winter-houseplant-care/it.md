@@ -1,12 +1,12 @@
-# Piante in inverno: luce, riscaldamento e meno acqua
+# Come curare le piante da appartamento in inverno
 
-In inverno la maggior parte delle piante riceve meno luce e cresce più lentamente, quindi usa meno acqua e richiede poco o nessun concime. Avvicinale alla finestra più luminosa, senza appoggiarle al vetro freddo, tienile lontane da termosifoni, stufe e correnti e controlla il substrato prima di ogni annaffiatura invece di mantenere la routine estiva. Questi consigli riguardano inverni con giornate brevi e riscaldamento interno, generalmente da novembre a febbraio nell’emisfero nord. [Illinois Extension: houseplant care](https://extension.illinois.edu/houseplants/care)
+Prima di annaffiare, verifica se il terriccio è ancora umido sotto la superficie. Con le giornate più brevi, molte piante crescono più lentamente e il terriccio asciuga meno in fretta. Avvicinale a una finestra luminosa, a distanza da vetri freddi, termosifoni e correnti. Con un inverno mite, regolati in base alla luce e al tempo che impiega ad asciugare ogni vaso. [Illinois Extension: houseplant care](https://extension.illinois.edu/houseplants/care)
 
 ## Il limite principale è la luce
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="Una monstera su uno sgabello di legno e un ficus elastica in vaso bianco vicino a una finestra luminosa con tende di lino" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Illustrazione generata per Lilora, non la fotografia di una pianta specifica. <a href="/it/editorial/#imagery">Informazioni sulle immagini</a></figcaption></figure>
 
-Le giornate sono più corte e il sole più basso: un posto luminoso a giugno può essere buio a dicembre. University of Minnesota Extension suggerisce luce supplementare dove quella della finestra non basta, per esempio una lampada LED accesa per circa 12–14 ore al giorno, e di ruotare le piante inclinate verso la finestra. [University of Minnesota Extension: winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips)
+Con le giornate più brevi e il sole più basso, un punto luminoso in estate può risultare buio in inverno. Se la luce della finestra non basta, University of Minnesota Extension consiglia di integrarla con una lampada, ad esempio a LED, fino a raggiungere in tutto circa 12–14 ore di luce al giorno. Gira ogni qualche settimana le piante che si inclinano verso la finestra. [University of Minnesota Extension: winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips)
 
 Prima di comprare una lampada:
 

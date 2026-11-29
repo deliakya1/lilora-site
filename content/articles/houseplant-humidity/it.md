@@ -1,6 +1,6 @@
-# Umidità per le piante: cosa aiuta e cosa no
+# Come aumentare l’umidità per le piante da appartamento
 
-Nebulizzare serve a poco: l’acqua evapora in pochi minuti e l’umidità della stanza cambia appena. Vassoi con ciottoli e piante raggruppate offrono, al massimo, un piccolo aumento locale. Se una pianta richiede davvero aria più umida, aiutano di più un umidificatore, una stanza più piccola e umida o una teca chiusa. Molte comuni piante da appartamento si adattano alla normale umidità di casa quando luce e annaffiature sono corrette. [Penn State Extension: humidity and houseplants](https://extension.psu.edu/humidity-and-houseplants)
+Prima di aumentare l’umidità, misurala vicino alla pianta con un igrometro. Se l’aria è troppo secca per quella specie, un umidificatore può aumentare l’umidità della stanza. Raggruppare le piante o usare un vassoio con ciottoli agisce soprattutto vicino ai vasi. La nebulizzazione aumenta l’umidità solo per pochi minuti. [Iowa State University Extension: aumentare l’umidità](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## La tua pianta ha bisogno di più umidità?
 

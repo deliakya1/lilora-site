@@ -52,7 +52,7 @@ const save = (file, bytes) => {
   generated.push(file);
 };
 
-// Literal copy is independently localized; the app's UI is only English/Turkish.
+// Print copy is localized independently for each supported language.
 const printCopy = {
   ...extraCopies('print'),
   tr: {
@@ -63,7 +63,7 @@ const printCopy = {
       "Bitkilerini, fotoğraflarını ve bakım geçmişini bir arada tut. Kontrolü ve sulamayı ayrı ayrı kaydet; evindekiler de son bakımı görebilsin.",
     status: "Lilora, iPhone ve iPad için App Store’da.",
     follow: "Kodu tara, Lilora’yı App Store’da aç.",
-    languages: "iPhone ve iPad · Uygulama Türkçe ve İngilizce",
+    languages: "iPhone ve iPad · Uygulama 10 dilde",
     scan: "Lilora’yı tanı",
     free: "Elle bitki eklemek ve bakım kaydı tutmak ücretsiz. İsteğe bağlı bitki tanıma için ücretsiz ve ücretli seçenekler var.",
   },
@@ -75,7 +75,7 @@ const printCopy = {
       "Keep your plants, photos and care history together. Record checks and waterings separately, so everyone at home can see the last care.",
     status: "Lilora is available on the App Store for iPhone and iPad.",
     follow: "Scan the code to open Lilora on the App Store.",
-    languages: "iPhone & iPad · App in English and Turkish",
+    languages: "iPhone & iPad · App in 10 languages",
     scan: "Meet Lilora",
     free: "Manual plants and care records are free. Optional photo identification has free and paid options.",
   },
@@ -87,7 +87,7 @@ const printCopy = {
       "Reúne tus plantas, fotos e historial de cuidados. Registra por separado las revisiones y los riegos para que todos en casa sepan qué se hizo.",
     status: "Lilora está disponible en el App Store para iPhone y iPad.",
     follow: "Escanea el código para abrir Lilora en el App Store.",
-    languages: "iPhone y iPad · Aplicación en inglés y turco",
+    languages: "iPhone y iPad · App en 10 idiomas",
     scan: "Conoce Lilora",
     free: "Añadir plantas manualmente y registrar cuidados es gratis. La identificación opcional por foto tiene opciones gratuitas y de pago.",
   },
@@ -99,7 +99,7 @@ const printCopy = {
       "Pflanzen, Fotos und Pflegeverlauf an einem Ort. Halte Kontrollen und Gießen getrennt fest, damit alle zu Hause den letzten Stand kennen.",
     status: "Lilora ist im App Store für iPhone und iPad erhältlich.",
     follow: "Scanne den Code, um Lilora im App Store zu öffnen.",
-    languages: "iPhone und iPad · App auf Englisch und Türkisch",
+    languages: "iPhone und iPad · App in 10 Sprachen",
     scan: "Lilora kennenlernen",
     free: "Pflanzen von Hand hinzufügen und Pflege festhalten ist kostenlos. Für die optionale Fotoerkennung gibt es kostenlose und kostenpflichtige Angebote.",
   },
@@ -111,7 +111,7 @@ const printCopy = {
       "Reúna plantas, fotos e histórico de cuidados. Registre verificações e regas separadamente para que todos em casa saibam o que foi feito.",
     status: "O Lilora está disponível na App Store para iPhone e iPad.",
     follow: "Escaneie o código para abrir o Lilora na App Store.",
-    languages: "iPhone e iPad · App em inglês e turco",
+    languages: "iPhone e iPad · App em 10 idiomas",
     scan: "Conheça o Lilora",
     free: "Adicionar plantas manualmente e registrar cuidados é grátis. A identificação opcional por foto tem opções gratuitas e pagas.",
   },
@@ -123,7 +123,7 @@ const printCopy = {
       "Réunis tes plantes, tes photos et leur historique de soins. Note séparément les vérifications et les arrosages pour que chacun sache ce qui a été fait.",
     status: "Lilora est disponible sur l’App Store pour iPhone et iPad.",
     follow: "Scanne le code pour ouvrir Lilora sur l’App Store.",
-    languages: "iPhone et iPad · App en anglais et en turc",
+    languages: "iPhone et iPad · App en 10 langues",
     scan: "Découvrir Lilora",
     free: "L’ajout manuel de plantes et le suivi des soins sont gratuits. L’identification facultative par photo propose des options gratuites et payantes.",
   },

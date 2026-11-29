@@ -1,12 +1,12 @@
-# 冬季室內植物照護：光線、暖氣與減緩澆水
+# 冬天怎麼照顧室內植物？澆水與擺放指南
 
-冬季多數室內植物光較少、長較慢，因此用水少、需肥少或不用肥。移近最明亮窗戶，但不貼冷玻璃，避暖氣和冷風，每次澆前檢查，不沿用夏季習慣。本文針對短日照且室內供暖的冬季，北半球通常約十一月至二月。[Illinois Extension: houseplant care](https://extension.illinois.edu/houseplants/care)
+冬天澆水前，先摸摸表土下方是否還濕。日照時間變短時，不少室內植物生長較慢，盆土也常乾得比較慢。可以移到明亮的窗邊，和冰冷的玻璃、暖氣出風口及冷風保持距離。冬天較溫暖的地方，也可以觀察家中光線和盆土乾燥的速度，再決定何時澆水。[Illinois Extension: houseplant care](https://extension.illinois.edu/houseplants/care)
 
 ## 光線是主要限制
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="亞麻窗簾的明亮窗邊，木凳上的龜背芋與白盆橡膠樹" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">為 Lilora 生成的插畫，並非某株植物的實拍照片。<a href="/zh-hant/editorial/#imagery">關於本站圖片</a></figcaption></figure>
 
-白晝短、太陽低，六月明亮的地方十二月可能暗。University of Minnesota Extension 建議窗光不足時補燈，例如 LED 植物燈每天約 12–14 小時，並轉動朝窗傾斜的植物。[University of Minnesota Extension: winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips)
+冬天的白晝較短，太陽的位置也較低，因此夏天明亮的角落到了冬天可能變暗。窗邊光線不足時，明尼蘇達大學推廣部建議用 LED 燈等補光，讓植物加上自然光每天收到約 12 至 14 小時的光照。如果植物朝窗戶傾斜，可以每隔幾週轉動花盆。[University of Minnesota Extension: winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips)
 
 買燈前先：
 

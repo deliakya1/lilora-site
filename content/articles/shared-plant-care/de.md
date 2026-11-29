@@ -18,7 +18,7 @@ Jeder kann ein Problem bemerken oder helfen. Die nützliche Frage ist, wer die n
 
 ## Trenne „geprüft, kein Wasser“, „gegossen“ und Verschieben
 
-Nutzt ein kleines, gleichbleibendes Vokabular. In der Lilora-App, die auf Englisch und Türkisch verfügbar ist, heißen die Schaltflächen so:
+Nutzt ein kleines, gleichbleibendes Vokabular. So heißen die Schaltflächen in der englischen Version von Lilora.
 
 - „Checked, no water needed“ (geprüft, kein Wasser nötig): Jemand hat die Pflanze angesehen und kein Wasser gegeben. Halte fest, was du gefunden hast.
 - „Watered“ (gegossen): Jemand hat wirklich Wasser gegeben. Trag es nach dem Gießen ein.
@@ -82,7 +82,7 @@ Nein. Eine verschobene Erinnerung sagt nichts über den Zustand, wenn niemand na
 
 ## Den gemeinsamen Verlauf mit Lilora bündeln
 
-Lilora bündelt gemeinsame Pflanzen, Räume, Fotos, Notizen und den Pflegeverlauf, einschließlich wer die Pflege wann eingetragen hat. Lass die Einträge „Checked, no water needed“ und „Watered“ dem entsprechen, was wirklich passiert ist. Verschieben schiebt eine Erinnerung auf; es erzeugt keinen erledigten Pflegeeintrag. Hauptperson und Vertretung bleiben eure Absprache im Haushalt. Die App ist auf Englisch und Türkisch verfügbar. [Lilora entdecken](https://lilora.app/de/) für Produktinfos und die aktuelle Verfügbarkeit.
+Lilora bündelt gemeinsame Pflanzen, Räume, Fotos, Notizen und den Pflegeverlauf, einschließlich wer die Pflege wann eingetragen hat. Lass die Einträge „Checked, no water needed“ und „Watered“ dem entsprechen, was wirklich passiert ist. Verschieben schiebt eine Erinnerung auf; es erzeugt keinen erledigten Pflegeeintrag. Hauptperson und Vertretung bleiben eure Absprache im Haushalt. Die App ist in zehn Sprachen verfügbar. [Lilora entdecken](https://lilora.app/de/) für Produktinfos und die aktuelle Verfügbarkeit.
 
 ## Weiterlesen
 

@@ -10,12 +10,17 @@ Aynı rehber onları teşvik eden koşulları da sıralıyor: yüksek nem, nemli
 
 ## Küf mü, tuz kabuğu mu?
 
-İkisi kolayca karıştırılır:
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="Koyu saksı toprağının üzerinde ince beyaz liflerin oluşturduğu pamuksu kümeler" loading="lazy" decoding="async"><figcaption>Toprak yüzeyindeki pamuksu küf. Yapay zekâyla üretilmiş illüstrasyon. <a href="/tr/editorial/#imagery">Görseller hakkında</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="Saksı ağzına ve toprağın kenarına yapışmış kuru, tebeşirimsi beyaz birikinti" loading="lazy" decoding="async"><figcaption>Mineral tuz kabuğu. Yapay zekâyla üretilmiş illüstrasyon. <a href="/tr/editorial/#imagery">Görseller hakkında</a></figcaption></figure>
+</div>
 
-- **Küf** yumuşak, pamuksu ya da ağ gibidir; çoğunlukla lekeler hâlinde görülür ve silinince gider. Genellikle sürekli nemli kalan toprakta çıkar.
-- **Tuz kabuğu** sert, beyazdan griye ve kristal gibidir. Su buharlaşıp çözünmüş tuzları geride bıraktıkça toprağın yüzeyinde ve saksının ağzında oluşur. [Colorado State Üniversitesi Extension: saksı toprağından tuzları yıkamak](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Uzun süre nemli kalan toprakta yumuşak, pamuksu ya da ağ gibi görünen lekeler **yüzey küfüne** işaret eder.
+- Toprağın üstünde ya da saksının ağzında görülen kuru, sert veya kristalimsi beyaz tabaka **tuz birikimine** işaret eder. Su buharlaşırken sulama suyundaki ya da gübredeki tuzlar geride kalabilir. [Colorado State Üniversitesi Extension: saksı toprağından tuzları yıkamak](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-Kabuksa çözüm toprağı kurutmak değil, bol suyla yıkamaktır. Nasıl yapılacağını [kahverengi yaprak uçları](/tr/blog/brown-leaf-tips/) yazısı anlatıyor.
+Dokuyu, birikintinin yerini ve toprağın nemini birlikte değerlendir. Yoğun bir küf tabakası da kuruyunca kabuklaşabilir. [Maryland Üniversitesi Extension: saksı toprağında mantar tabakası](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+İşaretler tuz birikimine uyuyorsa toprağı yıkamadan önce suyun saksıdan rahatça akabildiğini kontrol et. Uygulamayı [kahverengi yaprak uçları](/tr/blog/brown-leaf-tips/) yazısı anlatıyor.
 
 ## Küf için ne yapmalı?
 

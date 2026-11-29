@@ -1,12 +1,12 @@
-# Zimmerpflanzen im Winter: Licht, Heizung und seltener gießen
+# Zimmerpflanzen im Winter richtig pflegen
 
-Im Winter bekommen die meisten Zimmerpflanzen weniger Licht und wachsen langsamer. Sie brauchen deshalb weniger Wasser und wenig oder keinen Dünger. Rücke Pflanzen näher an dein hellstes Fenster (aber nicht ans kalte Glas), halte sie von Heizkörpern, Heizlüftern und Zugluft fern und prüfe vor jedem Gießen die Erde, statt den Sommerrhythmus beizubehalten. Diese Hinweise gelten für Winter mit kurzen Tagen und Heizung, auf der Nordhalbkugel meist etwa von November bis Februar. [Illinois Extension: Pflege von Zimmerpflanzen](https://extension.illinois.edu/houseplants/care)
+Prüfe vor dem Gießen, wie feucht die Erde unter der Oberfläche ist. Bei kurzen Tagen wachsen viele Zimmerpflanzen langsamer und die Erde bleibt länger feucht. Stelle die Pflanzen näher ans Licht, mit Abstand zu kalten Scheiben, Heizkörpern und Zugluft. Auch in einem milden Winter hilft es, Licht und Feuchtigkeit im Topf zu beobachten. [Illinois Extension: Pflege von Zimmerpflanzen](https://extension.illinois.edu/houseplants/care)
 
 ## Licht ist die wichtigste Grenze
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="Eine Monstera auf einem Holzhocker und ein Gummibaum im weißen Topf neben einem hellen Fenster mit Leinenvorhang" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Für Lilora generierte Illustration, kein Foto einer bestimmten Pflanze. <a href="/de/editorial/#imagery">Über unsere Bilder</a></figcaption></figure>
 
-Die Tage sind kürzer, die Sonne steht tiefer; ein Platz, der im Juni hell war, kann im Dezember düster sein. Die University of Minnesota empfiehlt dort, wo das Fensterlicht nicht reicht, zusätzliches Licht, etwa eine LED-Pflanzenlampe für ungefähr 12 bis 14 Stunden am Tag, und Pflanzen zu drehen, die sich zum Fenster neigen. [University of Minnesota Extension: Tipps für Zimmerpflanzen im Winter](https://extension.umn.edu/news/winter-houseplant-tips)
+Kürzere Tage und ein tieferer Sonnenstand können einen im Sommer hellen Platz im Winter deutlich dunkler machen. Reicht das Fensterlicht nicht, empfiehlt die University of Minnesota eine zusätzliche Lichtquelle wie eine LED-Lampe, damit die Pflanze insgesamt ungefähr 12 bis 14 Stunden Licht am Tag bekommt. Drehe Pflanzen, die sich zum Fenster neigen, alle paar Wochen. [University of Minnesota Extension: Tipps für Zimmerpflanzen im Winter](https://extension.umn.edu/news/winter-houseplant-tips)
 
 Bevor du eine Lampe kaufst:
 
@@ -51,7 +51,7 @@ Auch das Umtopfen lässt man besser für die Wachstumszeit, sofern kein dringend
 
 Auf der Südhalbkugel fallen diese Bedingungen meist auf Juni bis August. In milden oder tropischen Klimazonen ohne Heizung sind kürzere Tage, bewölkte Jahreszeiten oder Klimaanlagen die wichtigsten Veränderungen. Richte dich nach dem Prinzip, nicht nach dem Monat: Wenn Licht und Wachstum abnehmen, weniger gießen, weniger düngen und weiter prüfen.
 
-<p>Genau deshalb sagen die Erinnerungen in Lilora „prüfen“ statt „gießen“. Im Winter „<span lang="en">Checked, no water needed</span>“ zu erfassen ist ein normales Ergebnis, und der Verlauf zeigt, wie sich der Bedarf der Pflanze mit der Jahreszeit ändert. Die App ist derzeit auf Englisch und Türkisch verfügbar.</p>
+<p>Genau deshalb sagen die Erinnerungen in Lilora „prüfen“ statt „gießen“. Im Winter „<span lang="en">Checked, no water needed</span>“ zu erfassen ist ein normales Ergebnis, und der Verlauf zeigt, wie sich der Bedarf der Pflanze mit der Jahreszeit ändert. Die App ist in zehn Sprachen verfügbar.</p>
 
 ## Häufige Fragen
 

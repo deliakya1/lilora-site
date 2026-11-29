@@ -47,7 +47,7 @@ Aquí no recomendamos fungicidas. Los productos y su autorización cambian de un
 - Cuenta con un secado más lento con la luz de invierno y en habitaciones frescas; consulta [cuidados de invierno](/es/guides/winter-houseplant-care/).
 - Trasplanta a una maceta solo algo mayor cuando las raíces lo pidan, como explica [cuándo trasplantar](/es/guides/when-to-repot-houseplants/).
 
-<p>Aquí ayuda anotar cada comprobación. En Lilora, “<span lang="en">Checked, no water needed</span>” y “<span lang="en">Watered</span>” son registros separados, así que una maceta que siguió mojada diez días no se olvida: aparece como una serie de comprobaciones. La app está disponible actualmente en inglés y turco.</p>
+<p>Aquí ayuda anotar cada comprobación. En Lilora, “<span lang="en">Checked, no water needed</span>” y “<span lang="en">Watered</span>” son registros separados, así que una maceta que siguió mojada diez días no se olvida: aparece como una serie de comprobaciones. La app está disponible en diez idiomas.</p>
 
 ## Preguntas frecuentes
 

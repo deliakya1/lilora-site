@@ -8,7 +8,7 @@
     "seeHow": "Nasıl çalıştığını gör",
     "status": "App Store’da",
     "devices": "iPhone ve iPad",
-    "appLanguages": "Uygulama Türkçe ve İngilizce",
+    "appLanguages": "Uygulama 10 dilde",
     "artCaptionEN": "Uygulama Türkçe gösteriliyor.",
     "sampleCaption": "Gerçek uygulama ekranından hazırlanmış mağaza görseli; örnek bitki kayıtları içerir.",
     "heroImageAlt": "Pencereden gelen doğal ışıkta, sade bir ev köşesindeki saksı bitkileri",
@@ -97,7 +97,7 @@
       },
       {
         "question": "Hangi cihazlarda ve dillerde çalışıyor?",
-        "answer": "Lilora, iPhone ve iPad için yayında. Uygulama Türkçe ve İngilizce; web sitesi on dilde."
+        "answer": "Lilora, iPhone ve iPad için App Store’da. Uygulama 10 dilde kullanılabilir."
       },
       {
         "question": "Bitki bakımı için abonelik gerekiyor mu?",
@@ -138,7 +138,7 @@
     "seeHow": "See how it works",
     "status": "On the App Store",
     "devices": "iPhone & iPad",
-    "appLanguages": "App in English and Turkish",
+    "appLanguages": "App in 10 languages",
     "artCaptionEN": "App shown in English.",
     "sampleCaption": "Store artwork made from a real app screen with sample plant records.",
     "heroImageAlt": "Potted houseplants in a quiet home corner lit by natural window light",
@@ -227,7 +227,7 @@
       },
       {
         "question": "Which devices and languages does it support?",
-        "answer": "Lilora is available for iPhone and iPad. The app is in English and Turkish; the website is in ten languages."
+        "answer": "Lilora is available for iPhone and iPad. The app is available in ten languages."
       },
       {
         "question": "Do I need a subscription for plant care?",
@@ -268,7 +268,7 @@
     "seeHow": "Ver cómo funciona",
     "status": "En el App Store",
     "devices": "iPhone y iPad",
-    "appLanguages": "La app está en inglés y turco",
+    "appLanguages": "App en 10 idiomas",
     "artCaptionEN": "App mostrada en inglés.",
     "sampleCaption": "Imagen para la tienda creada a partir de una pantalla real de la app, con registros de plantas de ejemplo.",
     "heroImageAlt": "Plantas en macetas en un rincón tranquilo de casa, iluminado por una ventana",
@@ -357,7 +357,7 @@
       },
       {
         "question": "¿En qué dispositivos e idiomas funciona?",
-        "answer": "Lilora está disponible para iPhone y iPad. La app está en inglés y turco; el sitio web está en diez idiomas."
+        "answer": "Lilora está disponible para iPhone y iPad. La app está disponible en diez idiomas."
       },
       {
         "question": "¿Necesito una suscripción para cuidar mis plantas?",
@@ -398,7 +398,7 @@
     "seeHow": "So funktioniert’s",
     "status": "Im App Store",
     "devices": "iPhone und iPad",
-    "appLanguages": "Die App ist auf Englisch und Türkisch",
+    "appLanguages": "App in 10 Sprachen",
     "artCaptionEN": "Die App wird auf Englisch gezeigt.",
     "sampleCaption": "Store-Grafik aus einem echten App-Bildschirm mit beispielhaften Pflanzeneinträgen.",
     "heroImageAlt": "Zimmerpflanzen in Töpfen in einer ruhigen Ecke mit natürlichem Fensterlicht",
@@ -487,7 +487,7 @@
       },
       {
         "question": "Welche Geräte und Sprachen werden unterstützt?",
-        "answer": "Lilora ist für iPhone und iPad verfügbar. Die App ist auf Englisch und Türkisch, die Website in zehn Sprachen."
+        "answer": "Lilora ist für iPhone und iPad verfügbar. Die App ist in zehn Sprachen verfügbar."
       },
       {
         "question": "Brauche ich für die Pflanzenpflege ein Abo?",
@@ -528,7 +528,7 @@
     "seeHow": "Veja como funciona",
     "status": "Na App Store",
     "devices": "iPhone e iPad",
-    "appLanguages": "O app está em inglês e turco",
+    "appLanguages": "App em 10 idiomas",
     "artCaptionEN": "App exibido em inglês.",
     "sampleCaption": "Imagem para a loja criada a partir de uma tela real do app, com registros de plantas de exemplo.",
     "heroImageAlt": "Plantas em vasos num canto tranquilo de casa, iluminado pela luz natural da janela",
@@ -617,7 +617,7 @@
       },
       {
         "question": "Quais dispositivos e idiomas são compatíveis?",
-        "answer": "O Lilora está disponível para iPhone e iPad. O app está em inglês e turco; o site está em dez idiomas."
+        "answer": "O Lilora está disponível para iPhone e iPad. O app está disponível em dez idiomas."
       },
       {
         "question": "Preciso de uma assinatura para cuidar das plantas?",
@@ -658,7 +658,7 @@
     "seeHow": "Voir comment ça marche",
     "status": "Sur l’App Store",
     "devices": "iPhone et iPad",
-    "appLanguages": "L’app est en anglais et en turc",
+    "appLanguages": "App en 10 langues",
     "artCaptionEN": "App présentée en anglais.",
     "sampleCaption": "Visuel pour la boutique créé à partir d’un véritable écran de l’app, avec des fiches de plantes d’exemple.",
     "heroImageAlt": "Des plantes en pot dans un coin calme de la maison, éclairé par la lumière d’une fenêtre",
@@ -747,7 +747,7 @@
       },
       {
         "question": "Quels appareils et quelles langues sont pris en charge ?",
-        "answer": "Lilora est disponible sur iPhone et iPad. L’app est en anglais et en turc ; le site est proposé en dix langues."
+        "answer": "Lilora est disponible sur iPhone et iPad. L’app est disponible en dix langues."
       },
       {
         "question": "Faut-il un abonnement pour l’entretien des plantes ?",
@@ -788,7 +788,7 @@
     "seeHow": "使い方を見る",
     "status": "App Storeで配信中",
     "devices": "iPhone・iPad",
-    "appLanguages": "アプリは英語・トルコ語対応",
+    "appLanguages": "アプリは10言語対応",
     "artCaptionEN": "アプリは英語で表示しています。",
     "sampleCaption": "サンプルの植物記録を表示した実際のアプリ画面による、ストア用画像です。",
     "heroImageAlt": "窓から自然光が差す、静かな家の一角に置かれた観葉植物の鉢",
@@ -877,7 +877,7 @@
       },
       {
         "question": "対応する端末と言語は何ですか？",
-        "answer": "LiloraはiPhoneとiPadで利用できます。アプリは英語とトルコ語に、ウェブサイトは10言語に対応しています。"
+        "answer": "LiloraはiPhoneとiPadで利用できます。アプリは10言語に対応しています。"
       },
       {
         "question": "植物のお世話にサブスクリプションは必要ですか？",
@@ -918,7 +918,7 @@
     "seeHow": "사용 방법 보기",
     "status": "App Store에서 제공 중",
     "devices": "iPhone 및 iPad",
-    "appLanguages": "앱 언어: 영어와 터키어",
+    "appLanguages": "앱 10개 언어 지원",
     "artCaptionEN": "앱은 영어로 표시되어 있습니다.",
     "sampleCaption": "예시 식물 기록이 담긴 실제 앱 화면으로 만든 스토어 홍보 이미지입니다.",
     "heroImageAlt": "자연광이 드는 조용한 집 안 구석의 실내 화분 식물",
@@ -1007,7 +1007,7 @@
       },
       {
         "question": "어떤 기기와 언어를 지원하나요?",
-        "answer": "Lilora는 iPhone과 iPad에서 이용할 수 있습니다. 앱은 영어와 터키어, 웹사이트는 10개 언어로 제공됩니다."
+        "answer": "Lilora는 iPhone과 iPad에서 이용할 수 있습니다. 앱은 10개 언어로 제공됩니다."
       },
       {
         "question": "식물 관리에 구독이 필요한가요?",
@@ -1048,7 +1048,7 @@
     "seeHow": "Scopri come funziona",
     "status": "Sull’App Store",
     "devices": "iPhone e iPad",
-    "appLanguages": "App in inglese e turco",
+    "appLanguages": "App in 10 lingue",
     "artCaptionEN": "App mostrata in inglese.",
     "sampleCaption": "Immagine per lo store tratta da una schermata reale dell’app con registrazioni di piante di esempio.",
     "heroImageAlt": "Piante in vaso in un angolo tranquillo di casa illuminato dalla luce naturale della finestra",
@@ -1137,7 +1137,7 @@
       },
       {
         "question": "Quali dispositivi e lingue supporta?",
-        "answer": "Lilora è disponibile per iPhone e iPad. L’app è in inglese e turco; il sito è in dieci lingue."
+        "answer": "Lilora è disponibile per iPhone e iPad. L’app è disponibile in dieci lingue."
       },
       {
         "question": "Serve un abbonamento per curare le piante?",
@@ -1178,7 +1178,7 @@
     "seeHow": "了解使用方式",
     "status": "已在 App Store 推出",
     "devices": "iPhone 與 iPad",
-    "appLanguages": "應用程式提供英文與土耳其文",
+    "appLanguages": "App 支援十種語言",
     "artCaptionEN": "圖中應用程式為英文介面。",
     "sampleCaption": "以真實應用程式畫面及範例植物記錄製作的商店宣傳圖片。",
     "heroImageAlt": "自然窗光照亮安靜居家角落裡的室內盆栽",
@@ -1267,7 +1267,7 @@
       },
       {
         "question": "支援哪些裝置與語言？",
-        "answer": "Lilora 已推出 iPhone 與 iPad 版本。應用程式提供英文與土耳其文；網站提供十種語言。"
+        "answer": "Lilora 已推出 iPhone 與 iPad 版本。 App 支援十種語言。"
       },
       {
         "question": "照護植物需要訂閱嗎？",

@@ -1,6 +1,6 @@
-# Luftfeuchtigkeit für Zimmerpflanzen: was hilft und was nicht
+# Luftfeuchtigkeit für Zimmerpflanzen erhöhen
 
-Besprühen bringt sehr wenig: Das Wasser verdunstet innerhalb von Minuten, und die Luftfeuchtigkeit im Raum ändert sich kaum. Kiesschalen und Gruppieren erhöhen sie bestenfalls ein wenig und nur direkt an der Pflanze. Braucht eine Pflanze wirklich feuchtere Luft, helfen ein Luftbefeuchter, ein kleinerer und feuchterer Raum oder eine geschlossene Vitrine mehr. Viele gängige Zimmerpflanzen kommen mit normaler Raumluft gut zurecht, wenn Gießen und Licht stimmen. [Penn State Extension: Luftfeuchtigkeit und Zimmerpflanzen](https://extension.psu.edu/humidity-and-houseplants)
+Miss zuerst mit einem Hygrometer die Luftfeuchtigkeit direkt bei der Pflanze. Ist die Luft für diese Art zu trocken, kann ein Luftbefeuchter die Raumluft feuchter machen. Kiesschalen und Pflanzengruppen wirken vor allem in unmittelbarer Nähe der Töpfe. Besprühen erhöht die Luftfeuchtigkeit nur für wenige Minuten. [Iowa State University Extension: Luftfeuchtigkeit erhöhen](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## Braucht deine Pflanze überhaupt mehr Luftfeuchtigkeit?
 

@@ -62,4 +62,4 @@ Lilora 說明提供起始 3 次辨識、10 次套組，以及每月 30 次的 Pl
 
 ### 哪裡能取得 Lilora？
 
-Lilora 自 2026 年 10 月 30 日起已在 App Store 推出。 應用程式目前提供英文和土耳其文。 [See how Lilora works](https://lilora.app/zh-hant/support/)。
+Lilora 自 2026 年 10 月 30 日起已在 App Store 推出。 App 支援十種語言。 [See how Lilora works](https://lilora.app/zh-hant/support/)。

@@ -1,12 +1,12 @@
-# Kışın ev bitkisi bakımı: ışık, kalorifer ve daha seyrek sulama
+# Kışın ev bitkisi bakımı nasıl yapılır?
 
-Kışın ev bitkilerinin çoğu daha az ışık alır ve daha yavaş büyür; bu yüzden daha az su kullanır, gübreye ise ya hiç ya da çok az ihtiyaç duyar. Bitkileri evdeki en aydınlık pencereye yaklaştır (ama soğuk cama dayama), kaloriferlerden, ısıtıcılardan ve hava akımlarından uzak tut ve yazın alıştığın düzeni sürdürmek yerine her sulamadan önce harcı kontrol et. Bu öneriler kısa günlerin ve ev içi ısıtmanın olduğu kışlar için yazıldı; Kuzey Yarımküre’de bu dönem genellikle kasımdan şubata kadar sürer. [Illinois Üniversitesi Extension: ev bitkisi bakımı](https://extension.illinois.edu/houseplants/care)
+Kışın su vermeden önce toprağın yüzeyinin altını kontrol et. Günler kısaldığında birçok bitki daha yavaş büyür ve saksı toprağı daha geç kurur. Bitkiyi aydınlık bir pencereye yaklaştır, soğuk cama değdirmeden ve kaloriferden uzak tut. Evin sıcaksa veya kış ılıman geçiyorsa sulama zamanını toprağın kuruma hızına göre belirle. [Illinois Üniversitesi Extension: ev bitkisi bakımı](https://extension.illinois.edu/houseplants/care)
 
 ## Asıl sınır ışık
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="Keten perdeli aydınlık bir pencerenin yanında ahşap tabure üzerinde bir deve tabanı ve beyaz saksıda bir kauçuk bitkisi" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Lilora için üretilmiş bir illüstrasyon; belirli bir bitkinin fotoğrafı değildir. <a href="/tr/editorial/#imagery">Görseller hakkında</a></figcaption></figure>
 
-Günler kısalır, güneş alçalır; haziranda aydınlık olan bir köşe aralıkta loş kalabilir. Minnesota Üniversitesi Extension, pencere ışığının yetmediği yerlerde günde yaklaşık 12–14 saat çalışan bir LED bitki lambası gibi ek aydınlatma öneriyor; pencereye doğru eğilen bitkilerin de döndürülmesini tavsiye ediyor. [Minnesota Üniversitesi Extension: kış için ev bitkisi önerileri](https://extension.umn.edu/news/winter-houseplant-tips)
+Günler kısalıp güneş alçaldığında yazın aydınlık olan bir köşe kışın loş kalabilir. Minnesota Üniversitesi Extension, pencere ışığı yetmediğinde LED lamba gibi ek bir ışıkla bitkinin günlük toplam aydınlanma süresini yaklaşık 12–14 saate çıkarmayı öneriyor. Pencereye doğru eğilen bitkileri birkaç haftada bir döndür. [Minnesota Üniversitesi Extension: kış için ev bitkisi önerileri](https://extension.umn.edu/news/winter-houseplant-tips)
 
 Lamba almadan önce:
 

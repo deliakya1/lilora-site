@@ -56,4 +56,4 @@ Entrambi i prodotti descrivono la condivisione. Confronta regole di partecipazio
 
 ### Posso scaricare Lilora oggi?
 
-Lilora è disponibile sull’App Store dal 30 ottobre 2026. L’app è attualmente disponibile in inglese e turco. [Explore Lilora’s current product description](https://lilora.app/it/support/).
+Lilora è disponibile sull’App Store dal 30 ottobre 2026. L’app è disponibile in dieci lingue. [Explore Lilora’s current product description](https://lilora.app/it/support/).

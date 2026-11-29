@@ -47,7 +47,7 @@ Nous ne recommandons pas de fongicide ici. Les produits et leur homologation var
 - Attendez-vous à un séchage plus lent sous la lumière d’hiver et dans les pièces fraîches ; voir [les soins d’hiver](/fr/guides/winter-houseplant-care/).
 - Ne passez à un pot légèrement plus grand que lorsque les racines le demandent, comme l’explique [quand rempoter](/fr/guides/when-to-repot-houseplants/).
 
-<p>Noter chaque vérification aide ici. Dans Lilora, « <span lang="en">Checked, no water needed</span> » et « <span lang="en">Watered</span> » sont des entrées séparées : un pot resté mouillé dix jours ne s’efface pas de la mémoire, il apparaît comme une série de vérifications. L’app est actuellement proposée en anglais et en turc.</p>
+<p>Noter chaque vérification aide ici. Dans Lilora, « <span lang="en">Checked, no water needed</span> » et « <span lang="en">Watered</span> » sont des entrées séparées : un pot resté mouillé dix jours ne s’efface pas de la mémoire, il apparaît comme une série de vérifications. L’app est disponible en dix langues.</p>
 
 ## Questions fréquentes
 

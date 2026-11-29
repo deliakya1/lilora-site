@@ -10,12 +10,17 @@ La stessa guida elenca le condizioni favorevoli: molta acqua, umidità elevata, 
 
 ## Muffa o crosta di sali?
 
-È facile confonderle:
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="Filamenti bianchi e sottili formano chiazze lanuginose sul terriccio scuro" loading="lazy" decoding="async"><figcaption>Muffa lanuginosa sulla superficie. Illustrazione generata con IA. <a href="/it/editorial/#imagery">Informazioni sulle immagini</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="Deposito bianco, secco e gessoso aderente al bordo del vaso e al margine del terriccio" loading="lazy" decoding="async"><figcaption>Crosta di sali minerali. Illustrazione generata con IA. <a href="/it/editorial/#imagery">Informazioni sulle immagini</a></figcaption></figure>
+</div>
 
-- **La muffa** è morbida, lanuginosa o simile a una ragnatela, spesso compare a chiazze e si rimuove passando sulla superficie. Di solito appare sul substrato sempre umido.
-- **La crosta di sali** è dura, da bianca a grigia e cristallina. Si forma sul substrato e sul bordo del vaso quando l’acqua evapora e lascia i sali disciolti. [Colorado State University Extension: leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Chiazze morbide, lanuginose o simili a una ragnatela, su terriccio che rimane umido, fanno pensare a **muffa superficiale**.
+- Un deposito bianco, secco, duro o cristallino sul terriccio o lungo il bordo del vaso fa pensare a un **accumulo di sali**. I sali dell’acqua o del fertilizzante possono rimanere quando l’acqua evapora. [Colorado State University Extension: leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-Se è una crosta, serve lavare il substrato con molta acqua, non farlo asciugare. L’articolo sulle [punte marroni](/it/blog/brown-leaf-tips/) spiega come.
+Valuta insieme la consistenza, la posizione del deposito e l’umidità del terriccio. Anche uno strato fungino può fare crosta quando si secca. [Università del Maryland Extension: funghi sul terriccio delle piante d’appartamento](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+Se gli indizi fanno pensare a un accumulo di sali, controlla che l’acqua possa uscire liberamente dal vaso prima di risciacquare il terriccio. L’articolo sulle [punte marroni](/it/blog/brown-leaf-tips/) spiega come fare.
 
 ## Cosa fare contro la muffa
 

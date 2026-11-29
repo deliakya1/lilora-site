@@ -7,6 +7,11 @@
   const results = root.querySelector("[data-finder-results]");
   const list = root.querySelector("[data-finder-list]");
   const noMatch = root.querySelector("[data-finder-no-match]");
+  const light = /^#light=(low|medium|bright)$/.exec(window.location.hash)?.[1];
+  if (light) {
+    const choice = Array.from(form.elements.light).find((input) => input.value === light);
+    if (choice) choice.checked = true;
+  }
   root.querySelector("[data-finder-fallback]").hidden = true;
   form.hidden = false;
   const el = (tag, props = {}, ...children) => {

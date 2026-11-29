@@ -10,12 +10,17 @@ Derselbe Leitfaden nennt die Bedingungen, die sie begünstigen: viel Nässe, hoh
 
 ## Schimmel oder Salzkruste?
 
-Die beiden lassen sich leicht verwechseln:
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="Feine weiße Fäden bilden flaumige Flecken auf dunkler Blumenerde" loading="lazy" decoding="async"><figcaption>Flaumiger Schimmel auf der Erde. KI-generierte Illustration. <a href="/de/editorial/#imagery">Über unsere Bilder</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="Trockene, kreidige weiße Ablagerungen am Topfrand und am Rand der Blumenerde" loading="lazy" decoding="async"><figcaption>Kruste aus Mineralsalzen. KI-generierte Illustration. <a href="/de/editorial/#imagery">Über unsere Bilder</a></figcaption></figure>
+</div>
 
-- **Schimmel** ist weich und flaumig oder netzartig, tritt oft in Flecken auf und lässt sich wegwischen. Er zeigt sich meist auf Erde, die feucht bleibt.
-- **Salzkruste** ist hart, weiß bis grau und kristallin. Sie bildet sich auf der Erdoberfläche und am Topfrand, wenn Wasser verdunstet und gelöste Salze zurücklässt. [Colorado State University Extension: Salze aus Pflanzerde auswaschen](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Weiche, flaumige oder netzartige Flecken auf Erde, die lange feucht bleibt, deuten auf **Schimmel an der Oberfläche** hin.
+- Ein trockener, harter oder kristalliner weißer Belag auf der Erde oder am Topfrand deutet auf **Salzablagerungen** hin. Salze aus Gießwasser oder Dünger können zurückbleiben, wenn das Wasser verdunstet. [Colorado State University Extension: Salze aus Pflanzerde auswaschen](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-Wenn es eine Kruste ist, hilft gründliches Durchspülen mit viel Wasser, nicht Austrocknen. Unser Beitrag über [braune Blattspitzen](/de/blog/brown-leaf-tips/) erklärt, wie das geht.
+Achte auf die Struktur, die Stelle und die Feuchtigkeit der Erde. Auch ein dichter Pilzbelag kann beim Trocknen verkrusten. [University of Maryland Extension: Pilzbelag auf Blumenerde](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+Deuten die Anzeichen auf Salzablagerungen hin, prüfe vor dem Durchspülen, ob Wasser ungehindert aus dem Topf abläuft. Unser Beitrag über [braune Blattspitzen](/de/blog/brown-leaf-tips/) erklärt das Vorgehen.
 
 ## Was du gegen Schimmel tun kannst
 

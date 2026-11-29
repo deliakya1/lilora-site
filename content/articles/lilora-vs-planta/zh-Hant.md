@@ -56,4 +56,4 @@ Planta 美國商店頁列出一個月 US$7.99、US$9.99，以及十二個月 US$
 
 ### 今天能下載 Lilora 嗎？
 
-Lilora 自 2026 年 10 月 30 日起已在 App Store 推出。 應用程式目前提供英文和土耳其文。 [Explore Lilora’s current product description](https://lilora.app/zh-hant/support/)。
+Lilora 自 2026 年 10 月 30 日起已在 App Store 推出。 App 支援十種語言。 [Explore Lilora’s current product description](https://lilora.app/zh-hant/support/)。

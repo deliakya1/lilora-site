@@ -1,0 +1,592 @@
+{
+  "en": {
+    "title": "Check the light at your spot",
+    "intro": "Look where the leaves will sit. Check in the morning, around midday and later in the afternoon on a typical day.",
+    "sun": [
+      "How long does direct sun reach this spot?",
+      {
+        "several": "For several hours",
+        "brief": "For a short time",
+        "none": "No direct sun",
+        "unsure": "I haven’t checked yet"
+      }
+    ],
+    "daylight": [
+      "How bright is the spot when no sunbeam hits it?",
+      {
+        "bright": "Bright in daylight",
+        "dim": "Dim, but some daylight reaches it",
+        "dark": "Almost no daylight",
+        "unsure": "I’m not sure yet"
+      }
+    ],
+    "submit": "See my light result",
+    "outcomes": {
+      "bright": [
+        "Several hours of direct sun",
+        "Start with plants that tolerate direct sun. Introduce stronger light gradually and watch how the leaves respond."
+      ],
+      "medium": [
+        "Bright indirect light",
+        "There’s plenty of daylight without sun hitting the leaves. Start with plants that prefer bright indirect light."
+      ],
+      "low": [
+        "Low light",
+        "Start with plants that tolerate low light. Compare new growth over time and reassess as daylight changes."
+      ],
+      "brief": [
+        "A short spell of direct sun",
+        "Note when the sunbeam reaches the leaves and how long it stays. Morning sun and strong afternoon sun can affect the same plant differently. Check the species’ guide before choosing."
+      ],
+      "dark": [
+        "Very little daylight",
+        "Try a brighter spot or consider a grow light suited to the plant. Check again at the new spot before choosing a plant."
+      ],
+      "unsure": [
+        "Observe the spot again",
+        "Check where the leaves will sit in the morning, around midday and later in the afternoon. Repeat on a brighter day if today is unusually overcast."
+      ]
+    },
+    "find": "Find plants for this light",
+    "observe": "See how to observe the spot",
+    "grow": "Read about grow lights",
+    "fallback": "Use the observation steps in the guide to check your spot by hand.",
+    "record": "Moving a plant? Take a photo and leave a dated note in Lilora’s care history so you can compare new growth later.",
+    "image": [
+      "A potted plant beside a window with a sheer curtain",
+      "Generated illustration.",
+      "About our imagery"
+    ]
+  },
+  "tr": {
+    "title": "Bitkiyi koyacağın yerin ışığını kontrol et",
+    "intro": "Yaprakların duracağı noktaya bak. Her zamanki gibi bir günde sabah, öğle civarında ve öğleden sonra kontrol et.",
+    "sun": [
+      "Bu nokta ne kadar süre doğrudan güneş alıyor?",
+      {
+        "several": "Birkaç saat",
+        "brief": "Kısa bir süre",
+        "none": "Doğrudan güneş almıyor",
+        "unsure": "Henüz kontrol etmedim"
+      }
+    ],
+    "daylight": [
+      "Üzerine doğrudan güneş gelmediğinde bu nokta ne kadar aydınlık?",
+      {
+        "bright": "Gün ışığında aydınlık",
+        "dim": "Loş ama biraz gün ışığı alıyor",
+        "dark": "Neredeyse hiç gün ışığı almıyor",
+        "unsure": "Henüz emin değilim"
+      }
+    ],
+    "submit": "Işık sonucumu gör",
+    "outcomes": {
+      "bright": [
+        "Birkaç saat doğrudan güneş",
+        "Doğrudan güneşe dayanabilen bitkilerle başla. Bitkiyi daha güçlü ışığa yavaş yavaş alıştır ve yapraklarının tepkisini izle."
+      ],
+      "medium": [
+        "Aydınlık, dolaylı ışık",
+        "Yapraklara güneş vurmadan bol gün ışığı geliyor. Aydınlık ve dolaylı ışığı seven bitkilere bak."
+      ],
+      "low": [
+        "Az ışık",
+        "Az ışığa dayanabilen bitkilere bak. Zamanla yeni büyümeyi karşılaştır ve gün ışığı değiştikçe yeri yeniden değerlendir."
+      ],
+      "brief": [
+        "Kısa süreli doğrudan güneş",
+        "Güneşin yapraklara ne zaman vurduğunu ve ne kadar sürdüğünü not et. Sabah güneşiyle güçlü öğleden sonra güneşi aynı bitkiyi farklı etkileyebilir. Seçmeden önce bitkinin bakım rehberine bak."
+      ],
+      "dark": [
+        "Çok az gün ışığı",
+        "Daha aydınlık bir yer dene veya bitkiye uygun bir yetiştirme lambasına bak. Bitkiyi seçmeden önce yeni yeri kontrol et."
+      ],
+      "unsure": [
+        "Yeri yeniden gözlemle",
+        "Yaprakların duracağı noktaya sabah, öğle civarında ve öğleden sonra bak. Bugün hava normalden kapalıysa daha aydınlık bir günde tekrar kontrol et."
+      ]
+    },
+    "find": "Bu ışığa uygun bitkileri bul",
+    "observe": "Yeri nasıl gözlemleyeceğini öğren",
+    "grow": "Yetiştirme lambalarını incele",
+    "fallback": "Rehberdeki gözlem adımlarıyla ışığı kendin kontrol edebilirsin.",
+    "record": "Bitkinin yerini mi değiştiriyorsun? Fotoğrafını çekip Lilora’daki bakım geçmişine tarihli bir not ekle. Böylece yeni büyümeyi daha sonra karşılaştırabilirsin.",
+    "image": [
+      "İnce perdeli bir pencerenin yanında duran saksı bitkisi",
+      "Üretilmiş illüstrasyon.",
+      "Görsellerimiz hakkında"
+    ]
+  },
+  "es": {
+    "title": "Comprueba la luz de ese rincón",
+    "intro": "Observa el punto donde estarán las hojas. Revísalo por la mañana, hacia mediodía y más tarde por la tarde en un día normal.",
+    "sun": [
+      "¿Durante cuánto tiempo recibe sol directo ese punto?",
+      {
+        "several": "Durante varias horas",
+        "brief": "Durante poco tiempo",
+        "none": "No recibe sol directo",
+        "unsure": "Aún no lo he comprobado"
+      }
+    ],
+    "daylight": [
+      "¿Qué tan luminoso es ese punto cuando no le da el sol?",
+      {
+        "bright": "Luminoso con luz natural",
+        "dim": "Algo oscuro, pero con algo de luz natural",
+        "dark": "Casi no llega luz natural",
+        "unsure": "Todavía no lo sé"
+      }
+    ],
+    "submit": "Ver el resultado",
+    "outcomes": {
+      "bright": [
+        "Varias horas de sol directo",
+        "Empieza por plantas que toleren el sol directo. Acostúmbralas poco a poco a una luz más intensa y observa las hojas."
+      ],
+      "medium": [
+        "Luz indirecta brillante",
+        "Llega bastante luz natural sin que el sol incida sobre las hojas. Empieza por plantas que prefieran luz indirecta brillante."
+      ],
+      "low": [
+        "Poca luz",
+        "Empieza por plantas que toleren poca luz. Compara el crecimiento nuevo con el tiempo y vuelve a valorar el lugar cuando cambie la luz natural."
+      ],
+      "brief": [
+        "Un rato de sol directo",
+        "Anota cuándo llega el rayo de sol a las hojas y cuánto dura. El sol de la mañana y el sol fuerte de la tarde pueden afectar de forma distinta a una misma planta. Consulta su guía antes de elegir."
+      ],
+      "dark": [
+        "Muy poca luz natural",
+        "Prueba un lugar más luminoso o considera una lámpara de cultivo adecuada para la planta. Comprueba el nuevo lugar antes de elegir."
+      ],
+      "unsure": [
+        "Vuelve a observar el lugar",
+        "Revisa el punto donde estarán las hojas por la mañana, hacia mediodía y por la tarde. Si el día está más nublado de lo habitual, repite la observación otro día más luminoso."
+      ]
+    },
+    "find": "Ver plantas para esta luz",
+    "observe": "Cómo observar el lugar",
+    "grow": "Leer sobre lámparas de cultivo",
+    "fallback": "Sigue los pasos de observación de la guía para comprobar la luz del lugar.",
+    "record": "¿Vas a cambiar una planta de sitio? Haz una foto y deja una nota con la fecha en su historial de cuidados en Lilora. Así podrás comparar el crecimiento nuevo más adelante.",
+    "image": [
+      "Una planta en maceta junto a una ventana con una cortina fina",
+      "Ilustración generada.",
+      "Sobre nuestras imágenes"
+    ]
+  },
+  "de": {
+    "title": "Prüfe das Licht am Standort",
+    "intro": "Schau dorthin, wo die Blätter sein werden. Prüfe den Platz an einem typischen Tag morgens, gegen Mittag und am späteren Nachmittag.",
+    "sun": [
+      "Wie lange bekommt der Platz direkte Sonne?",
+      {
+        "several": "Mehrere Stunden",
+        "brief": "Für kurze Zeit",
+        "none": "Keine direkte Sonne",
+        "unsure": "Ich habe noch nicht nachgesehen"
+      }
+    ],
+    "daylight": [
+      "Wie hell ist der Platz ohne direkte Sonne?",
+      {
+        "bright": "Hell bei Tageslicht",
+        "dim": "Dämmrig, aber etwas Tageslicht kommt an",
+        "dark": "Fast kein Tageslicht",
+        "unsure": "Ich bin noch unsicher"
+      }
+    ],
+    "submit": "Lichtergebnis anzeigen",
+    "outcomes": {
+      "bright": [
+        "Mehrere Stunden direkte Sonne",
+        "Beginne mit Pflanzen, die direkte Sonne vertragen. Gewöhne sie langsam an stärkeres Licht und beobachte ihre Blätter."
+      ],
+      "medium": [
+        "Helles indirektes Licht",
+        "Der Platz erhält viel Tageslicht, ohne dass die Sonne direkt auf die Blätter fällt. Beginne mit Pflanzen, die helles indirektes Licht bevorzugen."
+      ],
+      "low": [
+        "Wenig Licht",
+        "Beginne mit Pflanzen, die wenig Licht vertragen. Vergleiche neues Wachstum und beurteile den Standort erneut, wenn sich das Tageslicht ändert."
+      ],
+      "brief": [
+        "Kurzzeitig direkte Sonne",
+        "Notiere, wann die Sonne die Blätter erreicht und wie lange sie darauf scheint. Morgensonne und kräftige Nachmittagssonne können dieselbe Pflanze unterschiedlich beeinflussen. Lies vor der Auswahl den Pflegeratgeber."
+      ],
+      "dark": [
+        "Sehr wenig Tageslicht",
+        "Versuche es an einem helleren Platz oder mit einer Pflanzenlampe, die zur Pflanze passt. Prüfe den neuen Standort, bevor du dich für eine Pflanze entscheidest."
+      ],
+      "unsure": [
+        "Beobachte den Standort erneut",
+        "Achte morgens, gegen Mittag und am Nachmittag auf die Stelle, an der die Blätter sein werden. Ist es heute ungewöhnlich trüb, wiederhole die Beobachtung an einem helleren Tag."
+      ]
+    },
+    "find": "Pflanzen für dieses Licht finden",
+    "observe": "Standort richtig beobachten",
+    "grow": "Mehr über Pflanzenlampen lesen",
+    "fallback": "Mit den Beobachtungsschritten im Ratgeber kannst du das Licht selbst prüfen.",
+    "record": "Stellst du eine Pflanze um? Mach ein Foto und hinterlege eine Notiz mit Datum im Pflegeverlauf in Lilora. So kannst du neues Wachstum später besser vergleichen.",
+    "image": [
+      "Eine Topfpflanze neben einem Fenster mit einem dünnen Vorhang",
+      "Generierte Illustration.",
+      "Über unsere Bilder"
+    ]
+  },
+  "pt": {
+    "title": "Confira a luz no local escolhido",
+    "intro": "Observe o ponto em que as folhas vão ficar. Confira de manhã, perto do meio-dia e mais tarde à tarde em um dia típico.",
+    "sun": [
+      "Por quanto tempo o sol direto chega a esse ponto?",
+      {
+        "several": "Por várias horas",
+        "brief": "Por pouco tempo",
+        "none": "Não recebe sol direto",
+        "unsure": "Ainda não conferi"
+      }
+    ],
+    "daylight": [
+      "Como fica a luminosidade quando o sol não bate ali?",
+      {
+        "bright": "Bem iluminado com luz natural",
+        "dim": "Pouco iluminado, mas recebe alguma luz natural",
+        "dark": "Quase não recebe luz natural",
+        "unsure": "Ainda não tenho certeza"
+      }
+    ],
+    "submit": "Ver o resultado",
+    "outcomes": {
+      "bright": [
+        "Várias horas de sol direto",
+        "Comece com plantas que toleram sol direto. Acostume a planta à luz mais intensa aos poucos e observe as folhas."
+      ],
+      "medium": [
+        "Luz indireta intensa",
+        "O local recebe bastante luz natural sem que o sol bata nas folhas. Comece com plantas que prefiram luz indireta intensa."
+      ],
+      "low": [
+        "Pouca luz",
+        "Comece com plantas que tolerem pouca luz. Compare o crescimento novo ao longo do tempo e reveja o local quando a luz natural mudar."
+      ],
+      "brief": [
+        "Um pouco de sol direto",
+        "Anote quando o sol chega às folhas e por quanto tempo. O sol da manhã e o sol forte da tarde podem afetar a mesma planta de maneiras diferentes. Consulte o guia da espécie antes de escolher."
+      ],
+      "dark": [
+        "Muito pouca luz natural",
+        "Tente um local mais claro ou considere uma lâmpada de cultivo adequada à planta. Confira o novo local antes de escolher."
+      ],
+      "unsure": [
+        "Observe o local novamente",
+        "Confira o ponto onde as folhas vão ficar de manhã, perto do meio-dia e à tarde. Se hoje estiver mais nublado que de costume, repita a observação em um dia mais claro."
+      ]
+    },
+    "find": "Encontrar plantas para essa luz",
+    "observe": "Como observar o local",
+    "grow": "Ler sobre lâmpadas de cultivo",
+    "fallback": "Use as etapas de observação do guia para verificar a luz no local manualmente.",
+    "record": "Vai mudar uma planta de lugar? Tire uma foto e deixe uma nota com a data no histórico de cuidados do Lilora. Assim você pode comparar o crescimento novo mais tarde.",
+    "image": [
+      "Uma planta em vaso ao lado de uma janela com cortina fina",
+      "Ilustração gerada.",
+      "Sobre nossas imagens"
+    ]
+  },
+  "fr": {
+    "title": "Évaluez la lumière à cet emplacement",
+    "intro": "Observez l’endroit où se trouveront les feuilles. Vérifiez le matin, vers midi et en fin d’après-midi, lors d’une journée ordinaire.",
+    "sun": [
+      "Combien de temps le soleil atteint-il directement cet endroit ?",
+      {
+        "several": "Plusieurs heures",
+        "brief": "Un court moment",
+        "none": "Pas de soleil direct",
+        "unsure": "Je n’ai pas encore vérifié"
+      }
+    ],
+    "daylight": [
+      "L’endroit est-il lumineux en dehors des rayons directs du soleil ?",
+      {
+        "bright": "Lumineux à la lumière du jour",
+        "dim": "Pénombre, avec un peu de lumière du jour",
+        "dark": "Presque pas de lumière du jour",
+        "unsure": "Je ne sais pas encore"
+      }
+    ],
+    "submit": "Voir le résultat",
+    "outcomes": {
+      "bright": [
+        "Plusieurs heures de soleil direct",
+        "Commencez par des plantes qui tolèrent le soleil direct. Habituez-les progressivement à une lumière plus forte et observez leurs feuilles."
+      ],
+      "medium": [
+        "Lumière vive indirecte",
+        "L’endroit reçoit beaucoup de lumière du jour sans que le soleil frappe les feuilles. Commencez par des plantes qui préfèrent une lumière vive indirecte."
+      ],
+      "low": [
+        "Faible luminosité",
+        "Commencez par des plantes qui tolèrent une faible luminosité. Comparez les nouvelles pousses et réévaluez l’emplacement quand la lumière du jour change."
+      ],
+      "brief": [
+        "Un court moment de soleil direct",
+        "Notez quand les rayons atteignent les feuilles et combien de temps ils y restent. Le soleil du matin et celui, plus fort, de l’après-midi peuvent avoir des effets différents. Consultez la fiche de la plante avant de choisir."
+      ],
+      "dark": [
+        "Très peu de lumière du jour",
+        "Essayez un emplacement plus lumineux ou envisagez une lampe horticole adaptée à la plante. Vérifiez le nouvel emplacement avant de choisir."
+      ],
+      "unsure": [
+        "Observez à nouveau l’emplacement",
+        "Vérifiez l’endroit où se trouveront les feuilles le matin, vers midi et l’après-midi. Si la journée est particulièrement grise, répétez l’observation par temps plus clair."
+      ]
+    },
+    "find": "Trouver des plantes pour cette lumière",
+    "observe": "Comment observer l’emplacement",
+    "grow": "En savoir plus sur les lampes horticoles",
+    "fallback": "Suivez les étapes d’observation du guide pour évaluer la lumière de votre emplacement.",
+    "record": "Vous déplacez une plante ? Prenez une photo et ajoutez une note datée à son historique d’entretien dans Lilora. Vous pourrez comparer ses nouvelles pousses plus tard.",
+    "image": [
+      "Une plante en pot près d’une fenêtre voilée",
+      "Illustration générée.",
+      "À propos de nos images"
+    ]
+  },
+  "it": {
+    "title": "Controlla la luce nel punto scelto",
+    "intro": "Osserva il punto in cui si troveranno le foglie. Controllalo al mattino, verso mezzogiorno e nel tardo pomeriggio, in una giornata normale.",
+    "sun": [
+      "Per quanto tempo arriva il sole diretto in questo punto?",
+      {
+        "several": "Per diverse ore",
+        "brief": "Per poco tempo",
+        "none": "Non arriva sole diretto",
+        "unsure": "Non ho ancora controllato"
+      }
+    ],
+    "daylight": [
+      "Quanto è luminoso il punto quando non arriva il sole diretto?",
+      {
+        "bright": "Luminoso con la luce del giorno",
+        "dim": "In penombra, ma arriva un po’ di luce naturale",
+        "dark": "Quasi senza luce naturale",
+        "unsure": "Non ne sono ancora sicuro"
+      }
+    ],
+    "submit": "Mostra il risultato",
+    "outcomes": {
+      "bright": [
+        "Diverse ore di sole diretto",
+        "Parti dalle piante che tollerano il sole diretto. Abituale gradualmente a una luce più intensa e osserva come reagiscono le foglie."
+      ],
+      "medium": [
+        "Luce intensa indiretta",
+        "Arriva molta luce naturale senza che i raggi del sole colpiscano le foglie. Parti dalle piante che preferiscono la luce intensa indiretta."
+      ],
+      "low": [
+        "Poca luce",
+        "Parti dalle piante che tollerano poca luce. Confronta la nuova crescita nel tempo e rivaluta il punto quando cambia la luce naturale."
+      ],
+      "brief": [
+        "Sole diretto per poco tempo",
+        "Annota quando il sole raggiunge le foglie e per quanto tempo. Il sole del mattino e quello più intenso del pomeriggio possono avere effetti diversi. Leggi la scheda della pianta prima di sceglierla."
+      ],
+      "dark": [
+        "Pochissima luce naturale",
+        "Prova un punto più luminoso o valuta una lampada da coltivazione adatta alla pianta. Controlla il nuovo punto prima di scegliere."
+      ],
+      "unsure": [
+        "Osserva di nuovo il punto",
+        "Controlla dove si troveranno le foglie al mattino, a mezzogiorno e nel pomeriggio. Se oggi è più nuvoloso del solito, ripeti il controllo in una giornata più luminosa."
+      ]
+    },
+    "find": "Trova piante per questa luce",
+    "observe": "Come osservare il punto scelto",
+    "grow": "Leggi la guida sulle lampade da coltivazione",
+    "fallback": "Segui i passaggi di osservazione della guida per controllare la luce nel punto scelto.",
+    "record": "Sposti una pianta? Scatta una foto e aggiungi una nota con la data nella cronologia delle cure di Lilora. Più avanti potrai confrontare la nuova crescita.",
+    "image": [
+      "Una pianta in vaso accanto a una finestra con una tenda leggera",
+      "Illustrazione generata.",
+      "Informazioni sulle immagini"
+    ]
+  },
+  "ja": {
+    "title": "置き場所の光をチェック",
+    "intro": "葉が来る高さで確認しましょう。普段どおりの天気の日に、朝、正午ごろ、午後遅めの光を見てみます。",
+    "sun": [
+      "この位置に直射日光はどのくらい当たりますか？",
+      {
+        "several": "数時間当たる",
+        "brief": "短時間だけ当たる",
+        "none": "直射日光は当たらない",
+        "unsure": "まだ確認していない"
+      }
+    ],
+    "daylight": [
+      "直射日光が当たらないときはどのくらい明るいですか？",
+      {
+        "bright": "日中は明るい",
+        "dim": "薄暗いが、少しは自然光が入る",
+        "dark": "自然光はほとんど入らない",
+        "unsure": "まだわからない"
+      }
+    ],
+    "submit": "光の目安を見る",
+    "outcomes": {
+      "bright": [
+        "数時間の直射日光",
+        "直射日光に耐えられる植物から探しましょう。強い光には少しずつ慣らし、葉の様子を観察してください。"
+      ],
+      "medium": [
+        "明るい間接光",
+        "葉に直射日光は当たりませんが、自然光は十分届きます。明るい間接光を好む植物から探しましょう。"
+      ],
+      "low": [
+        "光が少ない場所",
+        "少ない光に耐えられる植物から探しましょう。新芽や新しい葉の育ち方を見比べ、自然光が変わったら置き場所を見直します。"
+      ],
+      "brief": [
+        "短時間の直射日光",
+        "光が葉に当たる時刻と長さを記録しましょう。朝の光と午後の強い光では、同じ植物でも反応が異なることがあります。選ぶ前に植物別ガイドを確認してください。"
+      ],
+      "dark": [
+        "自然光がほとんど届かない場所",
+        "もっと明るい場所を試すか、植物に合った育成ライトを検討しましょう。植物を選ぶ前に新しい場所を確認してください。"
+      ],
+      "unsure": [
+        "置き場所をもう一度観察",
+        "葉が来る位置を朝、正午ごろ、午後に確認します。いつもより曇っていたら、明るい日にもう一度観察しましょう。"
+      ]
+    },
+    "find": "この光に合う植物を探す",
+    "observe": "置き場所の観察方法を見る",
+    "grow": "植物育成ライトについて読む",
+    "fallback": "ガイドの手順に沿って、置き場所の光を自分で確認できます。",
+    "record": "鉢を移動したら写真を撮り、Liloraのお世話履歴に日付のあるメモを残してみましょう。あとから新しい葉や芽の変化を比べられます。",
+    "image": [
+      "薄いカーテンのある窓辺に置かれた鉢植え",
+      "生成したイラスト。",
+      "画像について"
+    ]
+  },
+  "ko": {
+    "title": "식물을 둘 자리의 빛 확인하기",
+    "intro": "잎이 놓일 높이에서 살펴보세요. 평소와 비슷한 날의 아침, 정오 무렵, 늦은 오후에 빛을 확인하세요.",
+    "sun": [
+      "이 자리에 직사광선이 얼마나 오래 드나요?",
+      {
+        "several": "몇 시간 동안 들어요",
+        "brief": "잠깐 들어요",
+        "none": "직사광선이 들지 않아요",
+        "unsure": "아직 확인하지 않았어요"
+      }
+    ],
+    "daylight": [
+      "직사광선이 닿지 않을 때는 얼마나 밝나요?",
+      {
+        "bright": "낮에 밝아요",
+        "dim": "어둑하지만 자연광이 조금 들어요",
+        "dark": "자연광이 거의 들지 않아요",
+        "unsure": "아직 잘 모르겠어요"
+      }
+    ],
+    "submit": "빛 확인 결과 보기",
+    "outcomes": {
+      "bright": [
+        "몇 시간 동안 드는 직사광선",
+        "직사광선을 견디는 식물부터 찾아보세요. 강한 빛에는 조금씩 적응시키고 잎의 반응을 살펴보세요."
+      ],
+      "medium": [
+        "밝은 간접광",
+        "잎에 직사광선이 닿지는 않지만 자연광은 충분히 들어요. 밝은 간접광을 좋아하는 식물부터 찾아보세요."
+      ],
+      "low": [
+        "빛이 적은 자리",
+        "빛이 적은 곳을 견디는 식물부터 찾아보세요. 새로 자라는 잎을 비교하고 자연광이 달라지면 자리를 다시 살펴보세요."
+      ],
+      "brief": [
+        "잠깐 드는 직사광선",
+        "햇빛이 잎에 닿기 시작하는 시각과 지속 시간을 적어 두세요. 아침 햇빛과 강한 오후 햇빛은 같은 식물에도 다르게 작용할 수 있어요. 고르기 전에 식물별 관리 가이드를 확인하세요."
+      ],
+      "dark": [
+        "자연광이 거의 없는 자리",
+        "더 밝은 자리를 찾거나 식물에 맞는 생장등을 고려해 보세요. 식물을 고르기 전에 새 자리를 다시 확인하세요."
+      ],
+      "unsure": [
+        "자리를 다시 관찰해 보세요",
+        "잎이 놓일 곳을 아침, 정오 무렵, 오후에 확인하세요. 평소보다 흐린 날이었다면 더 밝은 날에 다시 살펴보세요."
+      ]
+    },
+    "find": "이 빛에 맞는 식물 찾기",
+    "observe": "자리 관찰 방법 보기",
+    "grow": "식물 생장등 알아보기",
+    "fallback": "가이드에 있는 관찰 단계를 따라 자리의 빛을 직접 확인할 수 있어요.",
+    "record": "식물을 옮길 때 사진을 찍고 Lilora 관리 기록에 날짜와 메모를 남겨 보세요. 나중에 새로 자란 잎을 비교할 수 있어요.",
+    "image": [
+      "얇은 커튼이 걸린 창 옆에 놓인 화분",
+      "생성한 일러스트입니다.",
+      "이미지 안내"
+    ]
+  },
+  "zh-Hant": {
+    "title": "檢查擺放位置的光線",
+    "intro": "觀察葉片將會所在的位置。挑一個天氣如常的日子，分別在早上、中午前後與傍晚前查看。",
+    "sun": [
+      "這個位置會被陽光直射多久？",
+      {
+        "several": "有好幾個小時",
+        "brief": "只有一小段時間",
+        "none": "沒有陽光直射",
+        "unsure": "還沒觀察過"
+      }
+    ],
+    "daylight": [
+      "沒有陽光直射時，這個位置有多亮？",
+      {
+        "bright": "白天很明亮",
+        "dim": "偏暗，但還有一些自然光",
+        "dark": "幾乎沒有自然光",
+        "unsure": "還不確定"
+      }
+    ],
+    "submit": "查看光線結果",
+    "outcomes": {
+      "bright": [
+        "好幾個小時的直射光",
+        "可以從耐直射光的植物開始挑選。讓植物慢慢適應較強的光照，並觀察葉片的反應。"
+      ],
+      "medium": [
+        "明亮的間接光",
+        "葉片不會被陽光直接照到，仍能接收到充足的自然光。可以從偏好明亮間接光的植物開始挑選。"
+      ],
+      "low": [
+        "光線較弱",
+        "可以從耐弱光的植物開始挑選。觀察新葉和新芽的生長，自然光改變時再評估這個位置。"
+      ],
+      "brief": [
+        "短暫的直射光",
+        "記下陽光照到葉片的時間與持續多久。晨間陽光與下午的強光，可能對同一株植物有不同影響。挑選前先查看該植物的照護指南。"
+      ],
+      "dark": [
+        "自然光非常少",
+        "可以換到更明亮的地方，或考慮適合植物的生長燈。挑選植物前，先確認新位置的光線。"
+      ],
+      "unsure": [
+        "再觀察一次擺放位置",
+        "在早上、中午前後與下午，分別查看葉片將會所在的位置。如果天氣比平常陰暗，等較明亮的日子再觀察一次。"
+      ]
+    },
+    "find": "尋找適合這裡光線的植物",
+    "observe": "查看如何觀察擺放位置",
+    "grow": "了解植物生長燈",
+    "fallback": "依照指南中的步驟，就能自行觀察擺放位置的光線。",
+    "record": "移動盆栽時，可以拍張照，在 Lilora 的照護紀錄中留下有日期的備註，日後就能比較新葉和新芽的變化。",
+    "image": [
+      "薄紗窗簾旁的一盆植物",
+      "生成插圖。",
+      "關於本站圖片"
+    ]
+  }
+}

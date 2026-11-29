@@ -41,7 +41,7 @@ Um pouco de amarelecimento ou queda de folhas nas primeiras semanas é comum. Se
 
 Se as plantas ficarem um tempo com alguém ou viajarem separadas, deixe anotações claras: o nome da planta, como verificar o substrato, quando foi a última rega e o que fazer se ela murchar. A RHS tem dicas práticas para organizar os cuidados enquanto você está fora. [RHS: cuidados nas férias](https://www.rhs.org.uk/plants/types/houseplants/holiday-care) Nosso guia [cuidar das plantas em conjunto](/pt/guides/shared-plant-care/) traz uma lista simples de passagem de cuidados.
 
-No Lilora, dá para renomear cômodos e mudar plantas de um cômodo para outro, e cada mudança aparece no histórico da planta. Assim fica mais fácil lembrar de qual janela cada uma gostava no apartamento antigo. O app está disponível atualmente em inglês e turco.
+No Lilora, dá para renomear cômodos e mudar plantas de um cômodo para outro, e cada mudança aparece no histórico da planta. Assim fica mais fácil lembrar de qual janela cada uma gostava no apartamento antigo. O app está disponível em dez idiomas.
 
 ## Perguntas frequentes
 

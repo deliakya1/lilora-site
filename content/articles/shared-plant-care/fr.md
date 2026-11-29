@@ -18,7 +18,7 @@ Tout le monde peut remarquer un problème ou donner un coup de main. La bonne qu
 
 ## Distinguez « vérifiée, sans eau », « arrosée » et reporter
 
-Utilisez un petit vocabulaire constant. Dans l’app Lilora, disponible en anglais et en turc, les boutons s’appellent ainsi :
+Utilisez un petit vocabulaire constant. Voici les libellés des boutons dans la version anglaise de Lilora.
 
 - « Checked, no water needed » (vérifiée, pas besoin d’eau) : quelqu’un a regardé la plante sans ajouter d’eau. Notez ce qui a été constaté.
 - « Watered » (arrosée) : quelqu’un a réellement ajouté de l’eau. Enregistrez-le une fois fait.
@@ -82,7 +82,7 @@ Non. Un rappel reporté ne dit rien de son état si personne ne l’a regardée.
 
 ## Réunir l’historique partagé avec Lilora
 
-Lilora réunit plantes partagées, pièces, photos, notes et historique d’entretien, y compris qui a enregistré chaque soin et quand. Faites correspondre les entrées « Checked, no water needed » et « Watered » à ce qui s’est passé. Reporter repousse un rappel ; cela ne crée pas d’entrée de soin terminée. La personne principale et le relais restent un accord de votre foyer. L’app est disponible en anglais et en turc. [Découvrir Lilora](https://lilora.app/fr/) pour les informations produit et la disponibilité actuelle.
+Lilora réunit plantes partagées, pièces, photos, notes et historique d’entretien, y compris qui a enregistré chaque soin et quand. Faites correspondre les entrées « Checked, no water needed » et « Watered » à ce qui s’est passé. Reporter repousse un rappel ; cela ne crée pas d’entrée de soin terminée. La personne principale et le relais restent un accord de votre foyer. L’app est disponible en dix langues. [Découvrir Lilora](https://lilora.app/fr/) pour les informations produit et la disponibilité actuelle.
 
 ## À lire aussi
 

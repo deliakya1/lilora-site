@@ -1,6 +1,6 @@
-# Ev bitkileri için nem: ne işe yarar, ne yaramaz
+# Ev bitkileri için hava nemi nasıl artırılır?
 
-Yaprakları su püskürtmek pek işe yaramaz: su dakikalar içinde buharlaşır ve odanın nemi neredeyse hiç değişmez. Çakıllı nem tepsileri ve bitkileri gruplamak en fazla küçük, yerel bir artış sağlar. Bir bitki gerçekten daha nemli havaya ihtiyaç duyuyorsa nemlendirici, daha küçük ve daha nemli bir oda ya da kapalı bir cam fanus daha çok işe yarar. Yaygın ev bitkilerinin çoğu, sulama ve ışık doğru olduğunda normal oda neminde idare eder. [Penn State Extension: nem ve ev bitkileri](https://extension.psu.edu/humidity-and-houseplants)
+Nemi artırmadan önce bitkinin yakınındaki havayı bir nemölçerle ölç. Hava o bitki için fazla kuruysa bir nemlendirici oda nemini artırabilir. Bitkileri bir araya toplamak veya çakıllı tepsi kullanmak daha çok saksıların yakınını etkiler. Yapraklara su püskürtmenin etkisi birkaç dakika sürer. [Iowa Eyalet Üniversitesi Extension: hava nemini artırma](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## Bitkinin gerçekten daha fazla neme ihtiyacı var mı
 

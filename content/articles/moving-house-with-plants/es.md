@@ -41,7 +41,7 @@ Es habitual algo de amarilleo o caída de hojas las primeras semanas. Si el decl
 
 Si las plantas se quedan un tiempo con alguien o viajan por separado, deja notas claras: el nombre de la planta, cómo comprobar el sustrato, cuándo se regó por última vez y qué hacer si se mustia. La RHS tiene consejos prácticos para organizar el cuidado mientras no estás. [RHS: cuidados en vacaciones](https://www.rhs.org.uk/plants/types/houseplants/holiday-care) Nuestra guía [cuidar plantas entre varias personas](/es/guides/shared-plant-care/) incluye una lista de traspaso sencilla.
 
-En Lilora puedes cambiar el nombre de las habitaciones y mover plantas de una a otra, y cada cambio aparece en el historial de la planta. Así es más fácil recordar qué ventana le gustaba a cada una en el piso anterior. La app está disponible actualmente en inglés y turco.
+En Lilora puedes cambiar el nombre de las habitaciones y mover plantas de una a otra, y cada cambio aparece en el historial de la planta. Así es más fácil recordar qué ventana le gustaba a cada una en el piso anterior. La app está disponible en diez idiomas.
 
 ## Preguntas frecuentes
 

@@ -10,12 +10,17 @@ The same guide lists the conditions that encourage them: high moisture, high hum
 
 ## Mould or salt crust?
 
-The two are easy to confuse:
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="Fine white threads spread in soft patches across dark potting mix" loading="lazy" decoding="async"><figcaption>Fuzzy surface mould. AI-generated illustration. <a href="/editorial/#imagery">About our images</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="A dry, chalky white deposit clings to the pot rim and the edge of the potting mix" loading="lazy" decoding="async"><figcaption>Mineral salt crust. AI-generated illustration. <a href="/editorial/#imagery">About our images</a></figcaption></figure>
+</div>
 
-- **Mould** is soft and fuzzy or web-like, often appears in patches and wipes away. It usually shows up on mix that stays damp.
-- **Salt crust** is hard, white to grey and crystalline. It forms on the surface of the mix and around the rim of the pot as water evaporates and leaves dissolved salts behind. [Colorado State University Extension: leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Soft, cottony or web-like patches on potting mix that stays damp point to **surface mould**.
+- A dry, hard or crystalline white coating on top of the mix or around the pot rim points to **salt buildup**. Minerals from water or fertiliser can accumulate as water evaporates. [Colorado State University Extension: leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-If it is crust, the answer is flushing the mix with plenty of water, not drying it out. Our post on [brown leaf tips](/blog/brown-leaf-tips/) explains how.
+Use the texture, location and moisture together. A fungal mat can also turn crusty as it dries. [University of Maryland Extension: fungal growth on indoor plant soil](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+If the clues point to salt buildup, check that water can drain freely before rinsing the mix. Our post on [brown leaf tips](/blog/brown-leaf-tips/) explains how.
 
 ## What to do about mould
 
