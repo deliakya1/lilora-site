@@ -1,12 +1,12 @@
-# Winter houseplant care: light, heating and slower watering
+# How to care for houseplants in winter
 
-In winter most houseplants get less light and grow more slowly, so they use less water and need little or no fertiliser. Move plants closer to the brightest window you have (but not against cold glass), keep them away from radiators, heaters and draughts, and check the mix before every watering rather than keeping the summer routine. This advice is written for winters with short days and indoor heating, which in the Northern Hemisphere usually run from about November to February. [Illinois Extension: houseplant care](https://extension.illinois.edu/houseplants/care)
+Check the potting mix before you water. Many houseplants grow more slowly in the shorter days of winter, so their pots often take longer to dry. Move plants towards a bright window, away from cold glass, radiators and draughts. If your winters are mild or your room stays warm, let the light and how quickly the pot dries guide you. [Illinois Extension: houseplant care](https://extension.illinois.edu/houseplants/care)
 
 ## Light is the main limit
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="A Monstera on a wooden stool and a rubber plant in a white pot beside a bright window with linen curtains" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Illustration generated for Lilora, not a photograph of a particular plant. <a href="/editorial/#imagery">About our images</a></figcaption></figure>
 
-Days are shorter and the sun is lower, so a spot that was bright in June can be dim in December. University of Minnesota Extension suggests supplemental lighting where window light is not enough, such as an LED grow light run for roughly 12 to 14 hours a day, and rotating plants that lean towards the window. [University of Minnesota Extension: winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips)
+Shorter days and a lower sun can leave a spot that was bright in summer dim in winter. When window light falls short, University of Minnesota Extension suggests adding a light, such as an LED, to give the plant around 12 to 14 hours of light in total. Turn plants every few weeks if they lean towards the window. [University of Minnesota Extension: winter houseplant tips](https://extension.umn.edu/news/winter-houseplant-tips)
 
 Before you buy a lamp:
 

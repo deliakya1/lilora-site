@@ -10,12 +10,17 @@
 
 ## 黴還是鹽殼？
 
-兩者容易混淆：
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="深色盆栽介質上，成片的白色細絲像一團團絨毛" loading="lazy" decoding="async"><figcaption>介質表面絨毛狀的黴。 由 AI 生成的示意圖。 <a href="/zh-hant/editorial/#imagery">關於本站圖片</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="盆緣及介質邊緣附著乾燥、像粉筆灰的白色沉積" loading="lazy" decoding="async"><figcaption>礦物鹽堆積形成的硬殼。 由 AI 生成的示意圖。 <a href="/zh-hant/editorial/#imagery">關於本站圖片</a></figcaption></figure>
+</div>
 
-- **黴：**柔軟絨毛或網狀，常成片，可擦掉，通常出現在持續潮濕介質上。
-- **鹽殼：**硬、白到灰、結晶狀；水蒸發留下溶解鹽，在介質表面和盆緣形成。[Colorado State University Extension: leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- 如果介質長時間潮濕，表面又出現柔軟、像棉絮或蛛網的斑塊，可能是**表面發黴**。
+- 如果介質表面或盆緣有乾燥、堅硬或呈結晶狀的白色沉積物，可能是**鹽分累積**。水蒸發後，澆水或施肥帶入的鹽分可能會留下來。 [Colorado State University Extension: leaching salts from potting mixes](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-若是鹽殼，應大量沖洗介質，不是只讓它乾。[葉尖變褐](/zh-hant/blog/brown-leaf-tips/)說明方法。
+把質地、出現的位置和介質的濕度一起考量。黴菌層乾燥後也可能結成硬殼。 [馬里蘭大學推廣部門：室內盆栽介質表面的真菌](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+如果跡象指向鹽分累積，沖洗介質之前先確認水能順利從盆底流出。做法請見[葉尖變褐](/zh-hant/blog/brown-leaf-tips/)一文。
 
 ## 如何處理黴
 

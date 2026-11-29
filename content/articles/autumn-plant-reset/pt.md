@@ -34,7 +34,7 @@ Se você mora num lugar de inverno ameno ou nos trópicos, a mudança pode ser p
 
 ## Por que anotar
 
-Uma arrumação de outono muda várias coisas ao mesmo tempo: lugar, luz, temperatura e rega. Se uma planta sofrer semanas depois, uma nota curta do que mudou e quando é o caminho mais rápido para descobrir o porquê. No Lilora, a troca de cômodo aparece no histórico da planta, e verificações e regas são registros separados, então a desaceleração da estação fica visível em vez de suposta. O app está disponível atualmente em inglês e turco. Para os meses seguintes, veja [cuidados no inverno](/pt/guides/winter-houseplant-care/).
+Uma arrumação de outono muda várias coisas ao mesmo tempo: lugar, luz, temperatura e rega. Se uma planta sofrer semanas depois, uma nota curta do que mudou e quando é o caminho mais rápido para descobrir o porquê. No Lilora, a troca de cômodo aparece no histórico da planta, e verificações e regas são registros separados, então a desaceleração da estação fica visível em vez de suposta. O app está disponível em dez idiomas. Para os meses seguintes, veja [cuidados no inverno](/pt/guides/winter-houseplant-care/).
 
 ## Perguntas frequentes
 

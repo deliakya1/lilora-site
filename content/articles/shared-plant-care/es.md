@@ -18,7 +18,7 @@ Cualquiera puede notar un problema o echar una mano. La pregunta útil es quién
 
 ## Separa «comprobada, sin agua», «regada» y posponer
 
-Usa un vocabulario corto y constante. En la app de Lilora, que está en inglés y turco, los botones se llaman así:
+Usa un vocabulario corto y constante. Estos son los nombres de los botones en la versión en inglés de Lilora.
 
 - «Checked, no water needed» (comprobada, no necesita agua): alguien revisó la planta y no añadió agua. Anota lo que encontró.
 - «Watered» (regada): alguien añadió agua de verdad. Regístralo después de hacerlo.
@@ -82,7 +82,7 @@ No. Un recordatorio pospuesto no dice nada de su estado si nadie la revisó. Pos
 
 ## Reúne el registro compartido con Lilora
 
-Lilora reúne plantas compartidas, habitaciones, fotos, notas e historial de cuidados, incluido quién registró cada cuidado y cuándo. Haz que las entradas «Checked, no water needed» y «Watered» coincidan con lo que pasó. Posponer aplaza un recordatorio; no crea una entrada de cuidado completada. La persona principal y la suplente siguen siendo un acuerdo de vuestra casa. La app está en inglés y turco. [Descubre Lilora](https://lilora.app/es/) para ver información del producto y su disponibilidad actual.
+Lilora reúne plantas compartidas, habitaciones, fotos, notas e historial de cuidados, incluido quién registró cada cuidado y cuándo. Haz que las entradas «Checked, no water needed» y «Watered» coincidan con lo que pasó. Posponer aplaza un recordatorio; no crea una entrada de cuidado completada. La persona principal y la suplente siguen siendo un acuerdo de vuestra casa. La app está disponible en diez idiomas. [Descubre Lilora](https://lilora.app/es/) para ver información del producto y su disponibilidad actual.
 
 ## Lecturas relacionadas
 

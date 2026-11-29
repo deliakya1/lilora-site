@@ -1,12 +1,12 @@
-# 겨울철 실내 식물 관리: 빛, 난방, 달라지는 물주기
+# 겨울철 실내 식물 관리와 물 주는 법
 
-겨울에는 대부분의 실내 식물이 빛을 덜 받고 천천히 자라므로 물을 덜 쓰고 비료가 거의 또는 전혀 필요하지 않습니다. 가장 밝은 창문 가까이 옮기되 차가운 유리에 닿게 하지 마세요. 라디에이터, 히터, 외풍을 피하고 여름 습관을 유지하기보다 매번 흙을 확인한 뒤 물을 줍니다. 이 안내는 낮이 짧고 실내 난방을 하는 겨울을 기준으로 하며, 북반구에서는 보통 약 11월부터 2월까지입니다. [일리노이 익스텐션: 실내 식물 관리](https://extension.illinois.edu/houseplants/care)
+겨울에는 물을 주기 전에 겉흙 아래가 아직 축축한지 확인하세요. 낮이 짧아지면 많은 실내 식물이 천천히 자라고 흙도 늦게 마릅니다. 화분을 밝은 창가에 두되 찬 유리와 난방기, 찬바람에서 떨어뜨려 주세요. 겨울이 온화하거나 실내가 따뜻하다면 햇빛과 화분마다 흙이 마르는 속도를 살펴 물을 주세요. [일리노이 익스텐션: 실내 식물 관리](https://extension.illinois.edu/houseplants/care)
 
 ## 가장 큰 제한 요인은 빛입니다
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="리넨 커튼이 있는 밝은 창가에 나무 스툴 위 몬스테라와 흰 화분의 고무나무가 놓인 모습" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Lilora를 위해 생성한 일러스트이며, 특정 식물의 사진이 아닙니다. <a href="/ko/editorial/#imagery">이미지 안내</a></figcaption></figure>
 
-낮이 짧아지고 해가 낮아져 6월에 밝던 자리가 12월에는 어두울 수 있습니다. 미네소타 대학교 익스텐션은 창문 빛이 부족하다면 하루 약 12~14시간 켜는 LED 식물등 같은 보조 조명을 제안하며, 창문 쪽으로 기우는 식물은 돌려 주도록 권합니다. [미네소타 대학교 익스텐션: 겨울철 실내 식물 관리 요령](https://extension.umn.edu/news/winter-houseplant-tips)
+낮이 짧아지고 해가 낮아지면 여름에 밝았던 자리도 겨울에는 어두워질 수 있습니다. 창으로 들어오는 빛이 부족할 때 미네소타 대학교 익스텐션은 LED 조명 등으로 보충해 식물이 하루에 총 12~14시간 정도 빛을 받도록 권합니다. 창 쪽으로 기우는 화분은 몇 주에 한 번씩 돌려 주세요. [미네소타 대학교 익스텐션: 겨울철 실내 식물 관리 요령](https://extension.umn.edu/news/winter-houseplant-tips)
 
 등을 사기 전에 다음을 해 보세요.
 

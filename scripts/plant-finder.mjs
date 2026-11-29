@@ -175,7 +175,10 @@ export const plantFinder = (l, plants, articles, filters) => {
     glance: { light: p[l].atAGlance.light, care: p[l].atAGlance.careLevel, pets: p[l].atAGlance.petSafety, source: p[l].atAGlance.petSafetySource },
   }));
   const question = (name, [legend, options]) =>
-    `<fieldset class="finder-question"><legend>${escape(legend)}</legend>${Object.entries(options).map(([value, label]) => `<label><input type="radio" name="${name}" value="${value}" required> <span>${escape(label)}</span></label>`).join("")}</fieldset>`;
+    `<fieldset class="finder-question"><legend>${escape(legend)}</legend>${Object.entries(options).map(([value, label]) => {
+      const lightAnchor = name === "light" ? ` id="light=${value}"` : "";
+      return `<label><input type="radio" name="${name}" value="${value}"${lightAnchor} required> <span>${escape(label)}</span></label>`;
+    }).join("")}</fieldset>`;
   const hub = `${prefix(l)}plants/`;
   const filterLinks = ["lowLight", "beginner", "petNonToxic"]
     .filter((id) => filters?.chips?.[id])

@@ -54,7 +54,7 @@ Usa esos patrones para ajustar tus comprobaciones, no para fijar un calendario r
 
 El papel es gratis, privado, rápido de empezar y agradable de llevar. Sus puntos débiles son compartir y buscar: dos personas en habitaciones distintas no pueden verlo a la vez, y para saber «cuándo aboné el helecho por última vez» hay que pasar páginas.
 
-Una app ayuda sobre todo cuando varias personas cuidan las mismas plantas. Lilora está pensada para este tipo de registro: cada planta tiene un nombre, una habitación, una foto y notas, y cada comprobación y cada riego se guardan como una entrada propia con quién y cuándo, más una nota opcional. Toda la casa compartida ve el mismo historial. La app está disponible actualmente en inglés y turco. Elijas lo que elijas, lo que cuenta es el hábito. Para casas compartidas hay más en [cuidar plantas entre varias personas](/es/guides/shared-plant-care/).
+Una app ayuda sobre todo cuando varias personas cuidan las mismas plantas. Lilora está pensada para este tipo de registro: cada planta tiene un nombre, una habitación, una foto y notas, y cada comprobación y cada riego se guardan como una entrada propia con quién y cuándo, más una nota opcional. Toda la casa compartida ve el mismo historial. La app está disponible en diez idiomas. Elijas lo que elijas, lo que cuenta es el hábito. Para casas compartidas hay más en [cuidar plantas entre varias personas](/es/guides/shared-plant-care/).
 
 ## Preguntas frecuentes
 

@@ -1,12 +1,12 @@
-# Les soins d’hiver des plantes d’intérieur : lumière, chauffage et arrosages espacés
+# Comment entretenir les plantes d’intérieur en hiver
 
-En hiver, la plupart des plantes d’intérieur reçoivent moins de lumière et poussent plus lentement : elles consomment moins d’eau et n’ont besoin que de peu ou pas d’engrais. Rapprochez-les de la fenêtre la plus lumineuse (sans les coller contre la vitre froide), éloignez-les des radiateurs, des chauffages d’appoint et des courants d’air, et vérifiez le substrat avant chaque arrosage au lieu de garder la routine de l’été. Ces conseils valent pour les hivers aux jours courts et aux logements chauffés, en général de novembre à février dans l’hémisphère Nord. [Illinois Extension : entretien des plantes d’intérieur](https://extension.illinois.edu/houseplants/care)
+Vérifiez si le terreau est encore humide sous la surface avant d’arroser. Quand les jours raccourcissent, beaucoup de plantes poussent plus lentement et le terreau sèche moins vite. Rapprochez les pots d’une fenêtre lumineuse, à distance des vitres froides, des radiateurs et des courants d’air. En hiver doux, continuez à observer la lumière et le temps que met le terreau à sécher. [Illinois Extension : entretien des plantes d’intérieur](https://extension.illinois.edu/houseplants/care)
 
 ## La lumière, principal facteur limitant
 
 <figure style="margin:24px 0"><img src="/assets/images/home/window-hero-v1-960.webp" width="960" height="640" alt="Un monstera sur un tabouret en bois et un caoutchouc en pot blanc près d’une fenêtre lumineuse aux rideaux de lin" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:4px"><figcaption style="font-size:14px;margin-top:8px">Illustration générée pour Lilora ; ce n’est pas la photo d’une plante en particulier. <a href="/fr/editorial/#imagery">À propos de nos images</a></figcaption></figure>
 
-Les jours raccourcissent et le soleil est plus bas : un coin lumineux en juin peut être sombre en décembre. L’université du Minnesota recommande un éclairage d’appoint là où la lumière de la fenêtre ne suffit pas, par exemple une lampe de culture LED allumée environ 12 à 14 heures par jour, et de tourner les plantes qui penchent vers la fenêtre. [University of Minnesota Extension : conseils d’hiver pour les plantes d’intérieur](https://extension.umn.edu/news/winter-houseplant-tips)
+Des jours plus courts et un soleil plus bas peuvent assombrir en hiver un emplacement lumineux en été. Si la lumière de la fenêtre ne suffit pas, l’université du Minnesota conseille un éclairage d’appoint, par exemple une lampe LED, pour atteindre environ 12 à 14 heures de lumière au total par jour. Tournez toutes les quelques semaines les plantes qui penchent vers la fenêtre. [University of Minnesota Extension : conseils d’hiver pour les plantes d’intérieur](https://extension.umn.edu/news/winter-houseplant-tips)
 
 Avant d’acheter une lampe :
 
@@ -51,7 +51,7 @@ Mieux vaut aussi garder le rempotage pour la saison de croissance, sauf problèm
 
 Dans l’hémisphère Sud, ces conditions tombent en général de juin à août. Sous des climats doux ou tropicaux sans chauffage, les principaux changements sont plutôt des jours plus courts, des saisons nuageuses ou la climatisation. Appliquez le principe plutôt que le mois : quand la lumière et la croissance diminuent, arrosez et nourrissez moins, et continuez à vérifier.
 
-<p>C’est précisément pour cela que les rappels de Lilora disent « vérifier » et non « arroser ». Enregistrer « <span lang="en">Checked, no water needed</span> » en hiver est un résultat normal, et l’historique montre comment les besoins de la plante changent avec la saison. L’app est actuellement proposée en anglais et en turc.</p>
+<p>C’est précisément pour cela que les rappels de Lilora disent « vérifier » et non « arroser ». Enregistrer « <span lang="en">Checked, no water needed</span> » en hiver est un résultat normal, et l’historique montre comment les besoins de la plante changent avec la saison. L’app est disponible en dix langues.</p>
 
 ## Questions fréquentes
 

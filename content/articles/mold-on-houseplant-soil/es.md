@@ -10,12 +10,17 @@ La misma guía enumera las condiciones que los favorecen: mucha humedad en el su
 
 ## ¿Moho o costra de sal?
 
-Es fácil confundirlos:
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="Grupos de filamentos blancos finos y algodonosos sobre sustrato oscuro" loading="lazy" decoding="async"><figcaption>Moho algodonoso en la superficie. Ilustración generada con IA. <a href="/es/editorial/#imagery">Sobre nuestras imágenes</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="Depósito blanco, seco y calcáreo adherido al borde de la maceta y a la orilla del sustrato" loading="lazy" decoding="async"><figcaption>Costra de sales minerales. Ilustración generada con IA. <a href="/es/editorial/#imagery">Sobre nuestras imágenes</a></figcaption></figure>
+</div>
 
-- **El moho** es blando y algodonoso o como una telaraña, suele aparecer en manchas y se quita al pasar el dedo. Normalmente sale en un sustrato que se mantiene húmedo.
-- **La costra de sal** es dura, de blanca a gris y cristalina. Se forma en la superficie del sustrato y en el borde de la maceta cuando el agua se evapora y deja atrás las sales disueltas. [Colorado State University Extension: lavar las sales del sustrato](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Las manchas blandas, algodonosas o con aspecto de telaraña sobre un sustrato que permanece húmedo apuntan a **moho superficial**.
+- Una capa blanca, seca, dura o cristalina sobre el sustrato o en el borde de la maceta apunta a una **acumulación de sales**. Las sales del agua de riego o del fertilizante pueden quedar al evaporarse el agua. [Colorado State University Extension: lavar las sales del sustrato](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-Si es costra, la solución es lavar el sustrato con mucha agua, no dejarlo secar. Nuestro artículo sobre [las puntas marrones en las hojas](/es/blog/brown-leaf-tips/) explica cómo.
+Ten en cuenta la textura, la ubicación y la humedad. Una capa de hongos también puede endurecerse al secarse. [Extensión de la Universidad de Maryland: hongos en el sustrato de plantas de interior](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+Si las señales apuntan a una acumulación de sales, comprueba que el agua pueda salir por los orificios de drenaje antes de enjuagar el sustrato. El artículo sobre [las puntas marrones en las hojas](/es/blog/brown-leaf-tips/) explica cómo hacerlo.
 
 ## Qué hacer con el moho
 

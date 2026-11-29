@@ -60,7 +60,7 @@ Las hojas que cambian de color tienen su propia lista: [hojas amarillas en plant
 
 Una planta con poca luz invernal o en una habitación fresca gasta menos agua, así que una rutina que servía en verano puede dejar el sustrato mojado más tiempo. En el hemisferio norte esa pausa suele ir de finales de otoño a finales de invierno; en el hemisferio sur, aproximadamente de junio a agosto. La calefacción, en cambio, puede secar las macetas más deprisa. Por eso comprobar es mejor que contar días. Consulta [cuidados de invierno](/es/guides/winter-houseplant-care/) y [humedad para plantas de interior](/es/guides/houseplant-humidity/).
 
-<p>Lilora guarda una comprobación y un riego como dos registros distintos: “<span lang="en">Checked, no water needed</span>” (comprobada, no necesitaba agua) y “<span lang="en">Watered</span>” (regada). Al cabo de unas semanas ves con qué frecuencia necesitó agua de verdad una planta, en lugar de con qué frecuencia llegó un recordatorio. La app está disponible actualmente en inglés y turco.</p>
+<p>Lilora guarda una comprobación y un riego como dos registros distintos: “<span lang="en">Checked, no water needed</span>” (comprobada, no necesitaba agua) y “<span lang="en">Watered</span>” (regada). Al cabo de unas semanas ves con qué frecuencia necesitó agua de verdad una planta, en lugar de con qué frecuencia llegó un recordatorio. La app está disponible en diez idiomas.</p>
 
 ## Preguntas frecuentes
 

@@ -60,7 +60,7 @@ Folhas que mudam de cor têm a própria lista: [folhas amarelas em plantas de in
 
 Uma planta com pouca luz de inverno ou num cômodo fresco gasta menos água, e uma rotina que funcionava no verão pode deixar o substrato molhado por mais tempo. No Hemisfério Sul essa desaceleração costuma ir mais ou menos de junho a agosto; no Hemisfério Norte, do fim do outono ao fim do inverno. Em boa parte do Brasil a diferença é pequena, mas dias mais curtos e nublados já pesam. Por isso verificar é melhor do que contar dias. Veja [cuidados no inverno](/pt/guides/winter-houseplant-care/) e [umidade para plantas de interior](/pt/guides/houseplant-humidity/).
 
-<p>O Lilora registra uma verificação e uma rega como dois registros diferentes: “<span lang="en">Checked, no water needed</span>” (verificada, sem necessidade de água) e “<span lang="en">Watered</span>” (regada). Depois de algumas semanas, você vê com que frequência a planta precisou mesmo de água, e não com que frequência chegou um lembrete. O app está disponível atualmente em inglês e turco.</p>
+<p>O Lilora registra uma verificação e uma rega como dois registros diferentes: “<span lang="en">Checked, no water needed</span>” (verificada, sem necessidade de água) e “<span lang="en">Watered</span>” (regada). Depois de algumas semanas, você vê com que frequência a planta precisou mesmo de água, e não com que frequência chegou um lembrete. O app está disponível em dez idiomas.</p>
 
 ## Perguntas frequentes
 

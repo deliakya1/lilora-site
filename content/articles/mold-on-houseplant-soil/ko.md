@@ -10,12 +10,17 @@
 
 ## 곰팡이일까요, 염류 딱지일까요?
 
-둘은 혼동하기 쉽습니다.
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="어두운 분갈이 흙 위를 군데군데 덮은 가늘고 하얀 솜털 모양의 실" loading="lazy" decoding="async"><figcaption>흙 표면의 솜털 모양 곰팡이. AI로 생성한 일러스트입니다. <a href="/ko/editorial/#imagery">이미지 안내</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="화분 테두리와 흙 가장자리에 붙은 건조하고 분필 가루처럼 하얀 침전물" loading="lazy" decoding="async"><figcaption>무기 염류가 쌓여 생긴 딱지. AI로 생성한 일러스트입니다. <a href="/ko/editorial/#imagery">이미지 안내</a></figcaption></figure>
+</div>
 
-- **곰팡이**는 부드럽고 솜털이나 거미줄 같으며, 흔히 군데군데 나타나고 닦으면 지워집니다. 대개 축축함이 계속되는 흙에서 보입니다.
-- **염류 딱지**는 단단하고 흰색에서 회색을 띠며 결정질입니다. 물이 증발하면서 녹아 있던 염류가 남아 흙 표면과 화분 가장자리에 생깁니다. [콜로라도 주립대학교 익스텐션: 분갈이 흙의 염류 씻어 내기](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- 오래 축축하게 남아 있는 흙에 솜털이나 거미줄처럼 부드러운 얼룩이 생긴다면 **흙 표면의 곰팡이**일 가능성이 있습니다.
+- 흙 위나 화분 테두리에 건조하고 단단하거나 결정처럼 보이는 흰 층이 있다면 **염류가 쌓였을** 가능성이 있습니다. 물이 증발하면 물이나 비료에 녹아 있던 염류가 남을 수 있습니다. [콜로라도 주립대학교 익스텐션: 분갈이 흙의 염류 씻어 내기](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-딱지라면 흙을 말리는 대신 충분한 물로 씻어 내야 합니다. [갈색으로 변한 잎 끝](/ko/blog/brown-leaf-tips/)에서 방법을 설명합니다.
+표면의 질감과 생긴 위치, 흙의 습기를 함께 살펴보세요. 곰팡이 층도 마르면서 딱지처럼 굳을 수 있습니다. [메릴랜드대학교 익스텐션: 관엽식물 흙 표면의 곰팡이](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+염류 축적이 의심된다면 흙을 물로 헹구기 전에 화분 밑으로 물이 잘 빠지는지 확인하세요. 방법은 [갈색으로 변한 잎 끝](/ko/blog/brown-leaf-tips/) 글에서 확인할 수 있습니다.
 
 ## 곰팡이가 생겼을 때 할 일
 

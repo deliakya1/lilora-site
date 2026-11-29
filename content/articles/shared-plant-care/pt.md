@@ -18,7 +18,7 @@ Qualquer um pode notar um problema ou ajudar. A pergunta útil é quem cuida da 
 
 ## Separe "conferida, sem água", "regada" e adiar
 
-Use um vocabulário curto e sempre igual. No app Lilora, que está em inglês e turco, os botões se chamam assim:
+Use um vocabulário curto e sempre igual. Estes são os nomes dos botões na versão em inglês do Lilora.
 
 - "Checked, no water needed" (conferida, não precisa de água): alguém olhou a planta e não pôs água. Anote o que encontrou.
 - "Watered" (regada): alguém realmente pôs água. Registre depois de terminar.
@@ -82,7 +82,7 @@ Não. Um lembrete adiado não diz nada sobre o estado dela se ninguém conferiu.
 
 ## Junte o registro compartilhado no Lilora
 
-O Lilora reúne plantas compartilhadas, cômodos, fotos, notas e histórico de cuidados, incluindo quem registrou cada cuidado e quando. Faça as entradas "Checked, no water needed" e "Watered" corresponderem ao que aconteceu. Adiar empurra um lembrete; não cria um registro de cuidado concluído. A pessoa principal e a reserva continuam sendo um combinado da casa. O app está em inglês e turco. [Conheça o Lilora](https://lilora.app/pt/) para informações do produto e disponibilidade atual.
+O Lilora reúne plantas compartilhadas, cômodos, fotos, notas e histórico de cuidados, incluindo quem registrou cada cuidado e quando. Faça as entradas "Checked, no water needed" e "Watered" corresponderem ao que aconteceu. Adiar empurra um lembrete; não cria um registro de cuidado concluído. A pessoa principal e a reserva continuam sendo um combinado da casa. O app está disponível em dez idiomas. [Conheça o Lilora](https://lilora.app/pt/) para informações do produto e disponibilidade atual.
 
 ## Leituras relacionadas
 

@@ -47,7 +47,7 @@ Não indicamos fungicidas aqui. Os produtos e seus registros mudam de país para
 - Conte com secagem mais lenta na luz de inverno e em cômodos frescos; veja [cuidados no inverno](/pt/guides/winter-houseplant-care/).
 - Troque para um vaso só um pouco maior quando as raízes pedirem, como explica [quando trocar de vaso](/pt/guides/when-to-repot-houseplants/).
 
-<p>Anotar cada verificação ajuda aqui. No Lilora, “<span lang="en">Checked, no water needed</span>” e “<span lang="en">Watered</span>” são registros separados, então um vaso que ficou molhado por dez dias não some da memória: aparece como uma sequência de verificações. O app está disponível atualmente em inglês e turco.</p>
+<p>Anotar cada verificação ajuda aqui. No Lilora, “<span lang="en">Checked, no water needed</span>” e “<span lang="en">Watered</span>” são registros separados, então um vaso que ficou molhado por dez dias não some da memória: aparece como uma sequência de verificações. O app está disponível em dez idiomas.</p>
 
 ## Perguntas frequentes
 

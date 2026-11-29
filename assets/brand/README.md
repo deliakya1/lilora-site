@@ -1,10 +1,11 @@
 # Lilora promotion assets
 
 Lilora is available on the App Store. The verified listing and original store
-badges are configured in `config/app-store.json`. Legacy printed QR URLs remain valid. Promotional copy follows the ten website languages in
-[`config/languages.json`](../../config/languages.json); the mobile app itself
-remains English/Turkish. English page destinations use `/`, Turkish uses `/tr/`,
-and Traditional Chinese uses `/zh-hant/`. File names retain the registry code,
+badges are configured in `config/app-store.json`. Legacy printed QR URLs remain valid.
+Promotional copy follows the ten website languages in
+[`config/languages.json`](../../config/languages.json). The mobile app also supports
+ten languages. English page destinations use `/`, Turkish uses `/tr/`, and
+Traditional Chinese uses `/zh-hant/`. File names retain the registry code,
 including `zh-Hant`.
 
 ## Standard rebuild
@@ -21,7 +22,7 @@ The generators read `config/languages.json` through the shared locale registry.
 Japanese, Korean, Italian and Traditional Chinese print copy is loaded from
 `locales/<lang>.extras.json` through `scripts/locale-extras.mjs`; existing source
 copy remains authoritative. Keep translated availability text, app-language
-limits, QR captions and actual page destinations in sync.
+coverage, QR captions and actual page destinations in sync.
 
 ## Output contract
 

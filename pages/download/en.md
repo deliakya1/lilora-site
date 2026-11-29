@@ -2,7 +2,7 @@
 <header class="promo-header wrap">
   <p class="eyebrow">Plant care app</p>
   <h1>Download Lilora</h1>
-  <p class="dek">For iPhone and iPad · The app is in English and Turkish.</p>
+  <p class="dek">For iPhone and iPad · The app is available in ten languages.</p>
 </header>
 <section class="promo-split wrap" aria-labelledby="download-status">
   <div class="promo-panel">

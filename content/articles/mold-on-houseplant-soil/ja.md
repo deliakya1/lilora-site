@@ -10,12 +10,17 @@
 
 ## カビか、塩類の固まりか
 
-2つは混同しやすいものです。
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="黒っぽい培養土の上に、細い白い糸が綿毛のようにところどころ広がっている" loading="lazy" decoding="async"><figcaption>土の表面に広がる綿毛状のカビ。 AIで生成したイラストです。 <a href="/ja/editorial/#imagery">画像について</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="鉢の縁と培養土の端に、白く乾いた粉っぽい固まりが付いている" loading="lazy" decoding="async"><figcaption>ミネラル分が残ってできた塩類の固まり。 AIで生成したイラストです。 <a href="/ja/editorial/#imagery">画像について</a></figcaption></figure>
+</div>
 
-- **カビ**は柔らかく、綿毛やクモの巣のように見え、斑状に現れることが多く、拭き取れます。湿ったままの土によく見られます。
-- **塩類の固まり**は硬く、白から灰色で、結晶状です。水が蒸発して溶けていた塩類が残ることで、土の表面や鉢の縁にできます。[コロラド州立大学エクステンション：培養土から塩類を洗い流す](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- 湿ったままの培養土に、綿毛やクモの巣のような柔らかいものがところどころ広がっていれば、**土の表面に生えたカビ**が考えられます。
+- 土の上や鉢の縁に白く乾いた硬い層や結晶があれば、**塩類の蓄積**が考えられます。水が蒸発すると、水や肥料に含まれる塩類が残ることがあります。 [コロラド州立大学エクステンション：培養土から塩類を洗い流す](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-塩類の場合、対策は乾かすことではなく、十分な水で土から洗い流すことです。[茶色い葉先](/ja/blog/brown-leaf-tips/)の記事で方法を説明しています。
+質感と付着した場所に加え、土の湿り具合も確認しましょう。カビの層も、乾くと硬くなることがあります。 [メリーランド大学エクステンション：観葉植物の土に生える菌類](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+塩類の蓄積が疑われる場合は、土を水で洗い流す前に、鉢底から水がスムーズに抜けることを確認してください。方法は[茶色い葉先](/ja/blog/brown-leaf-tips/)の記事で解説しています。
 
 ## カビへの対処
 

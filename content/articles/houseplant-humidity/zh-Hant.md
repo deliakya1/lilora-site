@@ -1,6 +1,6 @@
-# 室內植物濕度：哪些方法有幫助
+# 室內植物周圍太乾？提高濕度的方法
 
-噴霧效果很小：水幾分鐘內蒸發，房間濕度幾乎不變。卵石托盤與集中擺放最多帶來小範圍、有限提升。真正需要濕潤空氣的植物，用加濕器、較小且濕潤的房間，或封閉箱更有效。許多常見室內植物，只要澆水與光線合適，就能適應一般室內濕度。[Penn State Extension: humidity and houseplants](https://extension.psu.edu/humidity-and-houseplants)
+想提高濕度，可以先在植物旁放一個濕度計。如果空氣對那種植物來說太乾，加濕器能提高整個房間的濕度。把盆栽擺在一起或用卵石托盤，主要會提高花盆附近的濕度。葉面噴水的效果通常只維持幾分鐘。[愛荷華州立大學推廣部：提高空氣濕度](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## 你的植物真的需要更高濕度嗎？
 

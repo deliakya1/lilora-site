@@ -56,4 +56,4 @@ Planta의 미국 앱 목록에는 1개월 $7.99와 $9.99, 12개월 $35.99와 $47
 
 ### 지금 Lilora를 다운로드할 수 있나요?
 
-Lilora는 2026년 10월 30일부터 App Store에서 제공되고 있습니다. 앱은 현재 영어와 터키어로 제공됩니다. [Lilora의 현재 제품 설명 보기](https://lilora.app/ko/support/).
+Lilora는 2026년 10월 30일부터 App Store에서 제공되고 있습니다. 앱은 10개 언어로 제공됩니다. [Lilora의 현재 제품 설명 보기](https://lilora.app/ko/support/).

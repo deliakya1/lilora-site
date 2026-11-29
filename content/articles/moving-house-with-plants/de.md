@@ -41,7 +41,7 @@ Etwas Vergilben oder Blattfall in den ersten Wochen ist üblich. Bei anhaltendem
 
 Bleiben Pflanzen eine Weile bei Freunden oder reisen getrennt, hinterlasse klare Notizen: Name der Pflanze, wie man die Erde prüft, wann zuletzt gegossen wurde und was zu tun ist, wenn sie schlappmacht. Die RHS hat praktische Tipps, wie man die Pflege während der Abwesenheit regelt. [RHS: Pflege im Urlaub](https://www.rhs.org.uk/plants/types/houseplants/holiday-care) Eine einfache Übergabeliste steht in unserem Ratgeber [Pflanzenpflege teilen](/de/guides/shared-plant-care/).
 
-In Lilora lassen sich Räume umbenennen und Pflanzen zwischen Räumen verschieben; jeder Wechsel erscheint im Verlauf der Pflanze. So weißt du später noch, welches Fenster eine Pflanze in der alten Wohnung mochte. Die App ist derzeit auf Englisch und Türkisch verfügbar.
+In Lilora lassen sich Räume umbenennen und Pflanzen zwischen Räumen verschieben; jeder Wechsel erscheint im Verlauf der Pflanze. So weißt du später noch, welches Fenster eine Pflanze in der alten Wohnung mochte. Die App ist in zehn Sprachen verfügbar.
 
 ## Häufige Fragen
 

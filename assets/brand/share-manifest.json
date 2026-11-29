@@ -386,8 +386,8 @@
     {
       "path": "/de/guides/houseplant-humidity/",
       "lang": "de",
-      "title": "Luftfeuchtigkeit für Zimmerpflanzen: was hilft und was nicht",
-      "description": "Besprühen ändert die Luftfeuchtigkeit kaum. Was Kiesschalen, Gruppieren, Luftbefeuchter und der richtige Platz bewirken können und was nicht.",
+      "title": "Luftfeuchtigkeit für Zimmerpflanzen erhöhen",
+      "description": "Miss die Luftfeuchtigkeit in Pflanzennähe. Erfahre, wann ein Luftbefeuchter hilft und was Kiesschalen, Pflanzengruppen und Besprühen bewirken.",
       "image": "/assets/brand/share/de-guides--houseplant-humidity.png"
     },
     {
@@ -463,8 +463,8 @@
     {
       "path": "/de/guides/winter-houseplant-care/",
       "lang": "de",
-      "title": "Zimmerpflanzen im Winter: Licht, Heizung und seltener gießen",
-      "description": "Weniger Licht, trockene Heizungsluft und langsames Wachstum: So passt du Standort, Gießen und Düngen deiner Zimmerpflanzen im Winter an.",
+      "title": "Zimmerpflanzen im Winter richtig pflegen",
+      "description": "Prüfe vor dem Gießen die Erde. So passt du Licht, Gießen und Düngen im Winter an und schützt Zimmerpflanzen vor kalten Scheiben und Heizungsluft.",
       "image": "/assets/brand/share/de-guides--winter-houseplant-care.png"
     },
     {
@@ -792,8 +792,8 @@
     {
       "path": "/es/guides/houseplant-humidity/",
       "lang": "es",
-      "title": "Humedad para plantas de interior: qué ayuda y qué no",
-      "description": "Pulverizar apenas cambia la humedad. Lo que pueden y no pueden hacer las bandejas con guijarros, agrupar plantas, un humidificador y un buen sitio.",
+      "title": "Cómo aumentar la humedad para las plantas de interior",
+      "description": "Mide la humedad junto a la planta. Descubre cuándo usar un humidificador, qué aporta una bandeja con guijarros y cuánto dura la pulverización.",
       "image": "/assets/brand/share/es-guides--houseplant-humidity.png"
     },
     {
@@ -869,8 +869,8 @@
     {
       "path": "/es/guides/winter-houseplant-care/",
       "lang": "es",
-      "title": "Cuidados de invierno para plantas de interior: luz, calefacción y riegos más espaciados",
-      "description": "Menos luz, aire seco por la calefacción y crecimiento lento: cómo ajustar luz, riego y abono de las plantas de interior en invierno.",
+      "title": "Cómo cuidar las plantas de interior en invierno",
+      "description": "Comprueba el sustrato antes de regar en invierno. Aprende a ajustar la luz, el riego y el abono según la temperatura y la luz de casa.",
       "image": "/assets/brand/share/es-guides--winter-houseplant-care.png"
     },
     {
@@ -1184,8 +1184,8 @@
     {
       "path": "/fr/guides/houseplant-humidity/",
       "lang": "fr",
-      "title": "L’humidité de l’air pour les plantes d’intérieur : ce qui aide et ce qui n’aide pas",
-      "description": "Brumiser change à peine l’humidité. Ce que plateaux de galets, regroupement, humidificateur et bon emplacement peuvent ou non apporter.",
+      "title": "Comment augmenter l’humidité pour les plantes d’intérieur",
+      "description": "Mesurez l’humidité près de la plante. Voyez quand utiliser un humidificateur, ce qu’apporte un plateau de galets et combien de temps dure la brumisation.",
       "image": "/assets/brand/share/fr-guides--houseplant-humidity.png"
     },
     {
@@ -1261,8 +1261,8 @@
     {
       "path": "/fr/guides/winter-houseplant-care/",
       "lang": "fr",
-      "title": "Les soins d’hiver des plantes d’intérieur : lumière, chauffage et arrosages espacés",
-      "description": "Moins de lumière, air sec du chauffage et croissance ralentie : comment adapter l’emplacement, l’arrosage et l’engrais de vos plantes en hiver.",
+      "title": "Comment entretenir les plantes d’intérieur en hiver",
+      "description": "Vérifiez le terreau avant d’arroser en hiver. Adaptez la lumière, les arrosages et l’engrais aux jours plus courts et aux conditions de votre pièce.",
       "image": "/assets/brand/share/fr-guides--winter-houseplant-care.png"
     },
     {
@@ -1415,8 +1415,8 @@
     {
       "path": "/guides/houseplant-humidity/",
       "lang": "en",
-      "title": "Humidity for houseplants: what helps and what doesn't",
-      "description": "Misting barely changes humidity. What pebble trays, grouping, humidifiers and a better spot can and cannot do for houseplants.",
+      "title": "How to increase humidity for houseplants",
+      "description": "Check the air near your houseplants with a hygrometer. Learn when a humidifier helps, how pebble trays work and how long misting lasts.",
       "image": "/assets/brand/share/en-guides--houseplant-humidity.png"
     },
     {
@@ -1492,8 +1492,8 @@
     {
       "path": "/guides/winter-houseplant-care/",
       "lang": "en",
-      "title": "Winter houseplant care: light, heating and slower watering",
-      "description": "Less light, dry heated air and slower growth: how to adjust light, watering and feeding for houseplants in winter, in either hemisphere.",
+      "title": "How to care for houseplants in winter",
+      "description": "Check the potting mix before watering in winter. Find out how to adjust light, watering and feeding when days are shorter and rooms are cooler.",
       "image": "/assets/brand/share/en-guides--winter-houseplant-care.png"
     },
     {
@@ -1681,8 +1681,8 @@
     {
       "path": "/it/guides/houseplant-humidity/",
       "lang": "it",
-      "title": "Umidità per le piante: cosa aiuta e cosa no",
-      "description": "Nebulizzare e usare ciottoli modifica poco l’umidità. Scopri quando servono misurazioni, una posizione diversa o un umidificatore per le piante.",
+      "title": "Come aumentare l’umidità per le piante da appartamento",
+      "description": "Misura l’umidità vicino alla pianta. Scopri quando serve un umidificatore, come funziona un vassoio con ciottoli e quanto dura la nebulizzazione.",
       "image": "/assets/brand/share/it-guides--houseplant-humidity.png"
     },
     {
@@ -1758,8 +1758,8 @@
     {
       "path": "/it/guides/winter-houseplant-care/",
       "lang": "it",
-      "title": "Piante in inverno: luce, riscaldamento e meno acqua",
-      "description": "In inverno adatta luce, acqua e concime alla crescita più lenta. Proteggi le piante da termosifoni, correnti e vetri freddi e controlla il substrato.",
+      "title": "Come curare le piante da appartamento in inverno",
+      "description": "Controlla il terriccio prima di annaffiare in inverno. Adatta luce, annaffiature e concime ai giorni più corti e alle condizioni di casa.",
       "image": "/assets/brand/share/it-guides--winter-houseplant-care.png"
     },
     {
@@ -2073,8 +2073,8 @@
     {
       "path": "/ja/guides/houseplant-humidity/",
       "lang": "ja",
-      "title": "観葉植物の湿度管理：役立つ方法と効果の小さい方法",
-      "description": "霧吹きでは湿度はほとんど変わりません。小石のトレー、寄せ置き、加湿器、置き場所の変更でできることと、できないことを説明します。",
+      "title": "観葉植物に合う湿度の上げ方",
+      "description": "まず鉢の近くの湿度を測りましょう。加湿器が役立つ場合や、小石を敷いたトレー、鉢の寄せ置き、霧吹きで期待できる効果を紹介します。",
       "image": "/assets/brand/share/ja-guides--houseplant-humidity.png"
     },
     {
@@ -2150,8 +2150,8 @@
     {
       "path": "/ja/guides/winter-houseplant-care/",
       "lang": "ja",
-      "title": "冬の観葉植物の手入れ：光、暖房、水やりの間隔",
-      "description": "少ない光、暖房による乾燥、ゆっくりした成長。北半球・南半球それぞれの冬に、観葉植物の光、水やり、肥料を調整する方法です。",
+      "title": "冬の観葉植物の育て方と水やり",
+      "description": "冬は水やりの前に土の湿り具合を確認しましょう。日当たりや室温に合わせて、水やり、置き場所、肥料を調整する方法を紹介します。",
       "image": "/assets/brand/share/ja-guides--winter-houseplant-care.png"
     },
     {
@@ -2465,8 +2465,8 @@
     {
       "path": "/ko/guides/houseplant-humidity/",
       "lang": "ko",
-      "title": "실내 식물과 습도: 도움이 되는 방법과 효과가 작은 방법",
-      "description": "분무는 습도를 거의 바꾸지 못합니다. 자갈 받침, 식물 모아 두기, 가습기, 자리 변경이 할 수 있는 일과 한계를 알아보세요.",
+      "title": "실내 식물을 위한 습도 높이는 법",
+      "description": "식물 옆에 습도계를 두고 먼저 측정하세요. 가습기가 필요한 때와 자갈 받침, 화분을 모아 두기, 분무가 습도에 미치는 영향을 알아보세요.",
       "image": "/assets/brand/share/ko-guides--houseplant-humidity.png"
     },
     {
@@ -2542,8 +2542,8 @@
     {
       "path": "/ko/guides/winter-houseplant-care/",
       "lang": "ko",
-      "title": "겨울철 실내 식물 관리: 빛, 난방, 달라지는 물주기",
-      "description": "줄어든 빛, 난방으로 건조한 공기, 느린 생장에 맞춰 겨울철 실내식물의 빛과 물주기, 비료를 조정하는 방법입니다. 남반구에도 적용됩니다.",
+      "title": "겨울철 실내 식물 관리와 물 주는 법",
+      "description": "겨울에는 물 주기 전에 흙이 얼마나 말랐는지 확인하세요. 햇빛과 실내 온도에 맞춰 화분 위치, 물 주기, 비료를 조절하는 방법을 알아보세요.",
       "image": "/assets/brand/share/ko-guides--winter-houseplant-care.png"
     },
     {
@@ -2976,8 +2976,8 @@
     {
       "path": "/pt/guides/houseplant-humidity/",
       "lang": "pt",
-      "title": "Umidade para plantas de interior: o que ajuda e o que não ajuda",
-      "description": "Borrifar quase não muda a umidade. O que bandejas com pedriscos, agrupar plantas, umidificador e um bom lugar conseguem ou não fazer.",
+      "title": "Como aumentar a umidade para plantas de interior",
+      "description": "Meça a umidade perto da planta. Saiba quando vale usar um umidificador, o que a bandeja com pedriscos faz e quanto tempo dura o efeito de borrifar água.",
       "image": "/assets/brand/share/pt-guides--houseplant-humidity.png"
     },
     {
@@ -3053,8 +3053,8 @@
     {
       "path": "/pt/guides/winter-houseplant-care/",
       "lang": "pt",
-      "title": "Cuidados no inverno com plantas de interior: luz, aquecimento e regas mais espaçadas",
-      "description": "Menos luz, ar seco e crescimento lento: como ajustar o lugar, a rega e a adubação das plantas de interior no inverno, de junho a agosto.",
+      "title": "Como cuidar das plantas de interior no inverno",
+      "description": "Cheque o substrato antes de regar no inverno. Veja como ajustar a luz, as regas e a adubação de acordo com o clima e as condições da sua casa.",
       "image": "/assets/brand/share/pt-guides--winter-houseplant-care.png"
     },
     {
@@ -3375,8 +3375,8 @@
     {
       "path": "/tr/guides/houseplant-humidity/",
       "lang": "tr",
-      "title": "Ev bitkileri için nem: ne işe yarar, ne yaramaz",
-      "description": "Su püskürtmek nemi neredeyse değiştirmez. Çakıllı tepsi, gruplama, nemlendirici ve doğru yerin ev bitkilerine neler katıp neler katamayacağı.",
+      "title": "Ev bitkileri için hava nemi nasıl artırılır?",
+      "description": "Bitkinin yanına bir nemölçer koy. Hava kuruysa nemlendiricinin ne zaman işe yaradığını, çakıllı tepsinin ve su püskürtmenin etkisini öğren.",
       "image": "/assets/brand/share/tr-guides--houseplant-humidity.png"
     },
     {
@@ -3452,8 +3452,8 @@
     {
       "path": "/tr/guides/winter-houseplant-care/",
       "lang": "tr",
-      "title": "Kışın ev bitkisi bakımı: ışık, kalorifer ve daha seyrek sulama",
-      "description": "Az ışık, kuru kalorifer havası ve yavaş büyüme: kışın ev bitkilerinde ışığı, sulamayı ve beslemeyi nasıl ayarlayacağını adım adım gör.",
+      "title": "Kışın ev bitkisi bakımı nasıl yapılır?",
+      "description": "Kışın sulamadan önce toprağı kontrol et. Günler kısaldığında ev bitkilerinin ışığını, sulamasını ve gübresini nasıl ayarlayacağını öğren.",
       "image": "/assets/brand/share/tr-guides--winter-houseplant-care.png"
     },
     {
@@ -3767,8 +3767,8 @@
     {
       "path": "/zh-hant/guides/houseplant-humidity/",
       "lang": "zh-Hant",
-      "title": "室內植物濕度：哪些方法有幫助",
-      "description": "了解室內植物濕度需求：先測量，再評估噴霧、卵石托盤、集中擺放與加濕器，並排查褐尖的其他原因。",
+      "title": "室內植物周圍太乾？提高濕度的方法",
+      "description": "先在植物旁用濕度計量一量。了解什麼時候適合用加濕器，以及卵石托盤、把盆栽擺在一起和噴霧各有什麼效果。",
       "image": "/assets/brand/share/zh-Hant-guides--houseplant-humidity.png"
     },
     {
@@ -3844,8 +3844,8 @@
     {
       "path": "/zh-hant/guides/winter-houseplant-care/",
       "lang": "zh-Hant",
-      "title": "冬季室內植物照護：光線、暖氣與減緩澆水",
-      "description": "冬季室內植物照護指南：改善光線、避開暖氣與冷風，依介質決定澆水並暫緩施肥換盆，兼顧不同半球與氣候。",
+      "title": "冬天怎麼照顧室內植物？澆水與擺放指南",
+      "description": "冬天澆水前先摸摸表土下方是否還濕。依家中日照、室溫和盆土乾燥速度，調整植物擺放位置、澆水和施肥。",
       "image": "/assets/brand/share/zh-Hant-guides--winter-houseplant-care.png"
     },
     {

@@ -1,6 +1,6 @@
-# Humedad para plantas de interior: qué ayuda y qué no
+# Cómo aumentar la humedad para las plantas de interior
 
-Pulverizar las hojas sirve de muy poco: el agua se evapora en minutos y la humedad de la habitación apenas cambia. Las bandejas con guijarros y agrupar plantas dan, como mucho, un pequeño aumento local. Si una planta necesita de verdad un aire más húmedo, ayudan más un humidificador, una habitación más pequeña y húmeda o una vitrina cerrada. Muchas plantas de interior habituales se apañan con la humedad normal de casa cuando el riego y la luz son los adecuados. [Penn State Extension: humedad y plantas de interior](https://extension.psu.edu/humidity-and-houseplants)
+Mide la humedad junto a la planta con un higrómetro antes de intentar subirla. Si el aire es demasiado seco para esa especie, un humidificador puede aumentar la humedad de la habitación. Agrupar plantas o usar una bandeja con guijarros influye sobre todo cerca de las macetas. La pulverización solo aumenta la humedad unos minutos. [Extensión de la Universidad Estatal de Iowa: cómo aumentar la humedad](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## ¿De verdad necesita tu planta más humedad?
 

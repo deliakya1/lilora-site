@@ -1,6 +1,6 @@
-# Humidity for houseplants: what helps and what doesn't
+# How to increase humidity for houseplants
 
-Misting does very little: the water evaporates within minutes and room humidity barely changes. Pebble trays and grouping plants give a small, local lift at best. If a plant really needs more humid air, a humidifier, a smaller and more humid room, or a closed case does more. Many common houseplants manage in ordinary room humidity once their watering and light are right. [Penn State Extension: humidity and houseplants](https://extension.psu.edu/humidity-and-houseplants)
+Measure the air near the plant with a hygrometer before adding humidity. If the air is too dry for that plant, a humidifier can raise room humidity. Grouping plants or using a pebble tray mainly affects the air close to the pots. Misting raises humidity for only a few minutes. [Iowa State University Extension: raising humidity](https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants)
 
 ## Does your plant need more humidity?
 

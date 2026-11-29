@@ -54,7 +54,7 @@ Servez-vous de ces tendances pour ajuster vos vérifications, pas pour fixer un 
 
 Le papier est gratuit, privé, rapide à démarrer et agréable à tenir. Ses points faibles : le partage et la recherche. Deux personnes dans des pièces différentes ne peuvent pas le consulter en même temps, et pour retrouver « la dernière fois que j’ai nourri la fougère », il faut feuilleter.
 
-Une application aide surtout quand plusieurs personnes s’occupent des mêmes plantes. Lilora est conçue autour de ce type de suivi : chaque plante a un nom, une pièce, une photo et des notes, et chaque vérification et chaque arrosage sont enregistrés comme une entrée à part, avec qui et quand, plus une note facultative. Tout le foyer partagé voit le même historique. L’app est actuellement proposée en anglais et en turc. Quel que soit votre choix, c’est l’habitude qui compte. Pour les foyers, voyez aussi [partager l’entretien des plantes](/fr/guides/shared-plant-care/).
+Une application aide surtout quand plusieurs personnes s’occupent des mêmes plantes. Lilora est conçue autour de ce type de suivi : chaque plante a un nom, une pièce, une photo et des notes, et chaque vérification et chaque arrosage sont enregistrés comme une entrée à part, avec qui et quand, plus une note facultative. Tout le foyer partagé voit le même historique. L’app est disponible en dix langues. Quel que soit votre choix, c’est l’habitude qui compte. Pour les foyers, voyez aussi [partager l’entretien des plantes](/fr/guides/shared-plant-care/).
 
 ## Questions fréquentes
 

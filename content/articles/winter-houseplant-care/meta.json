@@ -3,7 +3,7 @@
   "type": "guide",
   "category": "environment",
   "published": "2026-10-22",
-  "reviewed": "2026-10-22",
+  "reviewed": "2026-11-29",
   "sources": [
     {
       "name": "Illinois Extension: houseplant care",
@@ -41,37 +41,37 @@
     "aloe-vera"
   ],
   "en": {
-    "description": "Less light, dry heated air and slower growth: how to adjust light, watering and feeding for houseplants in winter, in either hemisphere."
+    "description": "Check the potting mix before watering in winter. Find out how to adjust light, watering and feeding when days are shorter and rooms are cooler."
   },
   "tr": {
-    "description": "Az ışık, kuru kalorifer havası ve yavaş büyüme: kışın ev bitkilerinde ışığı, sulamayı ve beslemeyi nasıl ayarlayacağını adım adım gör.",
-    "seoTitle": "Kışın ev bitkisi bakımı: ışık, ısı ve seyrek sulama"
+    "description": "Kışın sulamadan önce toprağı kontrol et. Günler kısaldığında ev bitkilerinin ışığını, sulamasını ve gübresini nasıl ayarlayacağını öğren.",
+    "seoTitle": "Kışın ev bitkisi bakımı nasıl yapılır?"
   },
   "es": {
-    "description": "Menos luz, aire seco por la calefacción y crecimiento lento: cómo ajustar luz, riego y abono de las plantas de interior en invierno.",
-    "seoTitle": "Plantas de interior en invierno: luz, calefacción y riego"
+    "description": "Comprueba el sustrato antes de regar en invierno. Aprende a ajustar la luz, el riego y el abono según la temperatura y la luz de casa.",
+    "seoTitle": "Cómo cuidar las plantas de interior en invierno"
   },
   "de": {
-    "description": "Weniger Licht, trockene Heizungsluft und langsames Wachstum: So passt du Standort, Gießen und Düngen deiner Zimmerpflanzen im Winter an."
+    "description": "Prüfe vor dem Gießen die Erde. So passt du Licht, Gießen und Düngen im Winter an und schützt Zimmerpflanzen vor kalten Scheiben und Heizungsluft."
   },
   "pt": {
-    "description": "Menos luz, ar seco e crescimento lento: como ajustar o lugar, a rega e a adubação das plantas de interior no inverno, de junho a agosto.",
-    "seoTitle": "Plantas de interior no inverno: luz, aquecimento e rega"
+    "description": "Cheque o substrato antes de regar no inverno. Veja como ajustar a luz, as regas e a adubação de acordo com o clima e as condições da sua casa.",
+    "seoTitle": "Como cuidar das plantas de interior no inverno"
   },
   "fr": {
-    "description": "Moins de lumière, air sec du chauffage et croissance ralentie : comment adapter l’emplacement, l’arrosage et l’engrais de vos plantes en hiver.",
-    "seoTitle": "Plantes d’intérieur en hiver : lumière, chauffage, arrosage"
+    "description": "Vérifiez le terreau avant d’arroser en hiver. Adaptez la lumière, les arrosages et l’engrais aux jours plus courts et aux conditions de votre pièce.",
+    "seoTitle": "Comment entretenir les plantes d’intérieur en hiver"
   },
   "ja": {
-    "description": "少ない光、暖房による乾燥、ゆっくりした成長。北半球・南半球それぞれの冬に、観葉植物の光、水やり、肥料を調整する方法です。"
+    "description": "冬は水やりの前に土の湿り具合を確認しましょう。日当たりや室温に合わせて、水やり、置き場所、肥料を調整する方法を紹介します。"
   },
   "ko": {
-    "description": "줄어든 빛, 난방으로 건조한 공기, 느린 생장에 맞춰 겨울철 실내식물의 빛과 물주기, 비료를 조정하는 방법입니다. 남반구에도 적용됩니다."
+    "description": "겨울에는 물 주기 전에 흙이 얼마나 말랐는지 확인하세요. 햇빛과 실내 온도에 맞춰 화분 위치, 물 주기, 비료를 조절하는 방법을 알아보세요."
   },
   "it": {
-    "description": "In inverno adatta luce, acqua e concime alla crescita più lenta. Proteggi le piante da termosifoni, correnti e vetri freddi e controlla il substrato."
+    "description": "Controlla il terriccio prima di annaffiare in inverno. Adatta luce, annaffiature e concime ai giorni più corti e alle condizioni di casa."
   },
   "zh-Hant": {
-    "description": "冬季室內植物照護指南：改善光線、避開暖氣與冷風，依介質決定澆水並暫緩施肥換盆，兼顧不同半球與氣候。"
+    "description": "冬天澆水前先摸摸表土下方是否還濕。依家中日照、室溫和盆土乾燥速度，調整植物擺放位置、澆水和施肥。"
   }
 }

@@ -14,7 +14,7 @@ Jemand anderes möchte vielleicht mehrere Werkzeuge in einer App ausprobieren: P
 
 ## Was die Apps beschreiben
 
-Lilora beschreibt Fotos, Notizen und Pflegeverlauf, optionale Bestimmung mit Pl@ntNet, Erinnerungen zum Nachsehen und einen privaten Haushalt mit gemeinsamen Einträgen. Die erste Version konzentriert sich auf Bestand, Pflege und Bestimmung; Lichtmesser und Krankheitsdiagnose gehören nicht dazu. Die App ist auf Englisch und Türkisch verfügbar. [Lilora im Überblick](https://lilora.app/de/) · [Lilora-Hilfe](https://lilora.app/de/support/)
+Lilora beschreibt Fotos, Notizen und Pflegeverlauf, optionale Bestimmung mit Pl@ntNet, Erinnerungen zum Nachsehen und einen privaten Haushalt mit gemeinsamen Einträgen. Die erste Version konzentriert sich auf Bestand, Pflege und Bestimmung; Lichtmesser und Krankheitsdiagnose gehören nicht dazu. Die App ist in zehn Sprachen verfügbar. [Lilora im Überblick](https://lilora.app/de/) · [Lilora-Hilfe](https://lilora.app/de/support/)
 
 Planta beschreibt Pflanzenverwaltung, ein Tagebuch, Fotobestimmung, persönliche Pflegepläne, einen Lichtmesser und Symptomhilfe mit Dr. Planta. Außerdem gibt es Care Share für Familienmitglieder und Pflanzensitter. Die Verfügbarkeit hängt von Funktion und Tarif ab. [Offizielle Funktionsübersicht von Planta](https://getplanta.com/)
 
@@ -41,7 +41,7 @@ Prüf auf dem Kaufbildschirm den Gesamtbetrag, die Verlängerung und die enthalt
 ## Welcher Ansatz gehört auf deine Liste?
 
 - Willst du jetzt einen breiten Werkzeugkasten prüfen, sieh dir den aktuellen Planta-Eintrag und die für dich verfügbaren Funktionen an.
-- Passen ein Haushaltsnotizbuch, eine Routine „erst prüfen“ und ein gemeinsamer Verlauf zu dir, schau dir den beschriebenen Ablauf von Lilora an (die App ist auf Englisch und Türkisch).
+- Passen ein Haushaltsnotizbuch, eine Routine „erst prüfen“ und ein gemeinsamer Verlauf zu dir, schau dir den beschriebenen Ablauf von Lilora an.
 - Schreib drei unverzichtbare Aufgaben auf, bevor du Bezahltarife vergleichst. Gewichte sie stärker als Funktionen, die du kaum nutzen wirst.
 
 ## Häufige Fragen
@@ -56,4 +56,4 @@ Beide Produkte beschreiben das Teilen. Vergleich die tatsächlichen Mitgliedsreg
 
 ### Kann ich Lilora heute herunterladen?
 
-Lilora ist seit dem 30. Oktober 2026 im App Store erhältlich. Die App ist derzeit auf Englisch und Türkisch verfügbar. [Die aktuelle Beschreibung von Lilora ansehen](https://lilora.app/de/support/).
+Lilora ist seit dem 30. Oktober 2026 im App Store erhältlich. Die App ist in zehn Sprachen verfügbar. [Die aktuelle Beschreibung von Lilora ansehen](https://lilora.app/de/support/).

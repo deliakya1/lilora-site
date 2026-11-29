@@ -10,12 +10,17 @@ Le même guide énumère les conditions qui les favorisent : beaucoup d’humidi
 
 ## Moisissure ou croûte de sel ?
 
-Les deux sont faciles à confondre :
+<div class="soil-comparison">
+  <figure><img src="/assets/images/guides/soil-fuzz-comparison.webp" width="768" height="512" alt="De fins filaments blancs forment des plaques duveteuses sur le terreau sombre" loading="lazy" decoding="async"><figcaption>Moisissure duveteuse en surface. Illustration générée par IA. <a href="/fr/editorial/#imagery">À propos de nos images</a></figcaption></figure>
+  <figure><img src="/assets/images/guides/soil-mineral-crust.webp" width="768" height="512" alt="Un dépôt blanc, sec et crayeux adhère au rebord du pot et à la lisière du terreau" loading="lazy" decoding="async"><figcaption>Croûte de sels minéraux. Illustration générée par IA. <a href="/fr/editorial/#imagery">À propos de nos images</a></figcaption></figure>
+</div>
 
-- **La moisissure** est douce et duveteuse ou en forme de toile, apparaît souvent par plaques et s’enlève d’un geste. Elle se montre en général sur un terreau qui reste humide.
-- **La croûte de sel** est dure, blanche à grise et cristalline. Elle se forme à la surface du terreau et sur le bord du pot quand l’eau s’évapore en laissant les sels dissous. [Colorado State University Extension : lessiver les sels du terreau](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
+- Des plaques souples, duveteuses ou en forme de toile sur un terreau qui reste humide évoquent une **moisissure de surface**.
+- Un dépôt blanc, sec, dur ou cristallin à la surface du terreau ou le long du rebord du pot évoque une **accumulation de sels**. Les sels de l’eau d’arrosage ou de l’engrais peuvent rester sur place quand l’eau s’évapore. [Colorado State University Extension : lessiver les sels du terreau](https://planttalk.colostate.edu/topics/houseplants/1339-leaching-salts-potting-mixes/)
 
-S’il s’agit de croûte, la solution est de rincer le terreau à grande eau, pas de le laisser sécher. Notre article sur [les pointes de feuilles brunes](/fr/blog/brown-leaf-tips/) explique comment faire.
+Observe ensemble la texture, l’emplacement du dépôt et l’humidité du terreau. Une couche de champignons peut aussi former une croûte en séchant. [Université du Maryland Extension : champignons à la surface du terreau](https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants)
+
+Si les indices évoquent une accumulation de sels, vérifie que l’eau s’écoule librement du pot avant de rincer le terreau. L’article sur [les pointes de feuilles brunes](/fr/blog/brown-leaf-tips/) explique comment procéder.
 
 ## Que faire contre la moisissure
 

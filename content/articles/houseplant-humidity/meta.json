@@ -3,7 +3,7 @@
   "type": "guide",
   "category": "environment",
   "published": "2026-10-22",
-  "reviewed": "2026-10-22",
+  "reviewed": "2026-11-29",
   "sources": [
     {
       "name": "Penn State Extension: humidity and houseplants",
@@ -37,35 +37,35 @@
     "spathiphyllum"
   ],
   "en": {
-    "description": "Misting barely changes humidity. What pebble trays, grouping, humidifiers and a better spot can and cannot do for houseplants."
+    "description": "Check the air near your houseplants with a hygrometer. Learn when a humidifier helps, how pebble trays work and how long misting lasts."
   },
   "tr": {
-    "description": "Su püskürtmek nemi neredeyse değiştirmez. Çakıllı tepsi, gruplama, nemlendirici ve doğru yerin ev bitkilerine neler katıp neler katamayacağı."
+    "description": "Bitkinin yanına bir nemölçer koy. Hava kuruysa nemlendiricinin ne zaman işe yaradığını, çakıllı tepsinin ve su püskürtmenin etkisini öğren."
   },
   "es": {
-    "description": "Pulverizar apenas cambia la humedad. Lo que pueden y no pueden hacer las bandejas con guijarros, agrupar plantas, un humidificador y un buen sitio."
+    "description": "Mide la humedad junto a la planta. Descubre cuándo usar un humidificador, qué aporta una bandeja con guijarros y cuánto dura la pulverización."
   },
   "de": {
-    "description": "Besprühen ändert die Luftfeuchtigkeit kaum. Was Kiesschalen, Gruppieren, Luftbefeuchter und der richtige Platz bewirken können und was nicht."
+    "description": "Miss die Luftfeuchtigkeit in Pflanzennähe. Erfahre, wann ein Luftbefeuchter hilft und was Kiesschalen, Pflanzengruppen und Besprühen bewirken."
   },
   "pt": {
-    "description": "Borrifar quase não muda a umidade. O que bandejas com pedriscos, agrupar plantas, umidificador e um bom lugar conseguem ou não fazer.",
-    "seoTitle": "Umidade para plantas de interior: o que ajuda de verdade"
+    "description": "Meça a umidade perto da planta. Saiba quando vale usar um umidificador, o que a bandeja com pedriscos faz e quanto tempo dura o efeito de borrifar água.",
+    "seoTitle": "Como aumentar a umidade para plantas de interior"
   },
   "fr": {
-    "description": "Brumiser change à peine l’humidité. Ce que plateaux de galets, regroupement, humidificateur et bon emplacement peuvent ou non apporter.",
-    "seoTitle": "Humidité de l’air pour plantes d’intérieur : ce qui aide"
+    "description": "Mesurez l’humidité près de la plante. Voyez quand utiliser un humidificateur, ce qu’apporte un plateau de galets et combien de temps dure la brumisation.",
+    "seoTitle": "Comment augmenter l’humidité pour les plantes d’intérieur"
   },
   "ja": {
-    "description": "霧吹きでは湿度はほとんど変わりません。小石のトレー、寄せ置き、加湿器、置き場所の変更でできることと、できないことを説明します。"
+    "description": "まず鉢の近くの湿度を測りましょう。加湿器が役立つ場合や、小石を敷いたトレー、鉢の寄せ置き、霧吹きで期待できる効果を紹介します。"
   },
   "ko": {
-    "description": "분무는 습도를 거의 바꾸지 못합니다. 자갈 받침, 식물 모아 두기, 가습기, 자리 변경이 할 수 있는 일과 한계를 알아보세요."
+    "description": "식물 옆에 습도계를 두고 먼저 측정하세요. 가습기가 필요한 때와 자갈 받침, 화분을 모아 두기, 분무가 습도에 미치는 영향을 알아보세요."
   },
   "it": {
-    "description": "Nebulizzare e usare ciottoli modifica poco l’umidità. Scopri quando servono misurazioni, una posizione diversa o un umidificatore per le piante."
+    "description": "Misura l’umidità vicino alla pianta. Scopri quando serve un umidificatore, come funziona un vassoio con ciottoli e quanto dura la nebulizzazione."
   },
   "zh-Hant": {
-    "description": "了解室內植物濕度需求：先測量，再評估噴霧、卵石托盤、集中擺放與加濕器，並排查褐尖的其他原因。"
+    "description": "先在植物旁用濕度計量一量。了解什麼時候適合用加濕器，以及卵石托盤、把盆栽擺在一起和噴霧各有什麼效果。"
   }
 }

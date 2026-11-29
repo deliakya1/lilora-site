@@ -41,7 +41,7 @@ Un peu de jaunissement ou de chute de feuilles les premières semaines est coura
 
 Si les plantes restent quelque temps chez quelqu’un ou voyagent séparément, laissez des notes claires : le nom de la plante, comment vérifier le substrat, la date du dernier arrosage et que faire si elle flétrit. La RHS donne des conseils pratiques pour organiser l’entretien pendant votre absence. [RHS : soins pendant les vacances](https://www.rhs.org.uk/plants/types/houseplants/holiday-care) Notre guide [partager l’entretien des plantes](/fr/guides/shared-plant-care/) propose une liste de passation simple.
 
-Dans Lilora, vous pouvez renommer les pièces et déplacer les plantes de l’une à l’autre, et chaque déplacement apparaît dans l’historique de la plante. Plus facile, ensuite, de se rappeler quelle fenêtre chaque plante appréciait dans l’ancien appartement. L’app est actuellement proposée en anglais et en turc.
+Dans Lilora, vous pouvez renommer les pièces et déplacer les plantes de l’une à l’autre, et chaque déplacement apparaît dans l’historique de la plante. Plus facile, ensuite, de se rappeler quelle fenêtre chaque plante appréciait dans l’ancien appartement. L’app est disponible en dix langues.
 
 ## Questions fréquentes
 

@@ -60,7 +60,7 @@ Les feuilles qui changent de couleur ont leur propre liste : [feuilles jaunes de
 
 Une plante qui reçoit la faible lumière d’hiver ou vit dans une pièce fraîche consomme moins d’eau : une routine adaptée à l’été peut alors laisser le substrat mouillé plus longtemps. Dans l’hémisphère Nord, ce ralentissement va en général de la fin de l’automne à la fin de l’hiver ; dans l’hémisphère Sud, à peu près de juin à août. Le chauffage peut au contraire dessécher les pots plus vite. Voilà pourquoi vérifier vaut mieux que compter les jours. Voir [les soins d’hiver](/fr/guides/winter-houseplant-care/) et [l’humidité de l’air pour les plantes d’intérieur](/fr/guides/houseplant-humidity/).
 
-<p>Lilora enregistre une vérification et un arrosage comme deux entrées distinctes : « <span lang="en">Checked, no water needed</span> » (vérifiée, pas besoin d’eau) et « <span lang="en">Watered</span> » (arrosée). Au bout de quelques semaines, vous voyez à quelle fréquence une plante a réellement eu besoin d’eau, et non à quelle fréquence un rappel est arrivé. L’app est actuellement proposée en anglais et en turc.</p>
+<p>Lilora enregistre une vérification et un arrosage comme deux entrées distinctes : « <span lang="en">Checked, no water needed</span> » (vérifiée, pas besoin d’eau) et « <span lang="en">Watered</span> » (arrosée). Au bout de quelques semaines, vous voyez à quelle fréquence une plante a réellement eu besoin d’eau, et non à quelle fréquence un rappel est arrivé. L’app est disponible en dix langues.</p>
 
 ## Questions fréquentes
 

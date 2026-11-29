@@ -2,7 +2,7 @@
 <header class="promo-header wrap">
   <p class="eyebrow">Consigue Lilora</p>
   <h1>Descarga Lilora</h1>
-  <p class="dek" data-app-language-disclosure>Para iPhone y iPad · La app está en inglés y turco.</p>
+  <p class="dek" data-app-language-disclosure>Para iPhone y iPad · La app está disponible en diez idiomas.</p>
 </header>
 <section class="promo-split wrap" aria-labelledby="download-status">
   <div class="promo-panel">

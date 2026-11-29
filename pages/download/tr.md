@@ -2,7 +2,7 @@
 <header class="promo-header wrap">
   <p class="eyebrow">Bitki bakım uygulaması</p>
   <h1>Lilora’yı indir</h1>
-  <p class="dek">iPhone ve iPad için · Uygulama Türkçe ve İngilizce.</p>
+  <p class="dek">iPhone ve iPad için · Uygulama 10 dilde kullanılabilir.</p>
 </header>
 <section class="promo-split wrap" aria-labelledby="download-status">
   <div class="promo-panel">

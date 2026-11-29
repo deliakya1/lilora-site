@@ -4,8 +4,7 @@ Official Lilora website in ten languages, with English at the site root and
 Turkish under `/tr/`. The current content set contains **560 canonical pages:
 56 pages in each language**. The existing GitHub Pages deployment serves committed
 static files from `main`. `CNAME` stays `lilora.app`; `.nojekyll` stays in place.
-The mobile app supports **English and Turkish only**; additional
-website languages do not imply additional app languages. Lilora is available on the App Store;
+The mobile app is available on the App Store in ten languages.
 `config/app-store.json` owns the verified listing URL.
 
 ## Language and route architecture
@@ -170,7 +169,7 @@ that loader. The shared registry drives generator/importer/checker route lists;
 do not add separate hardcoded language arrays to each test or browser script.
 Rebuild and check native dropdown links, suggestion/storage behavior, consent,
 forms, 404 recovery, reciprocal alternates, feeds, sitemap and promotional assets
-before publication. The app's supported languages remain English and Turkish.
+before publication. Verify app language coverage against the public App Store listing.
 
 ## Change boundaries
 
