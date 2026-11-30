@@ -28,7 +28,7 @@ Mit zunehmendem Abstand vom Fenster nimmt das Licht ab. Vorhänge, Fliegengitter
 
 In weiten Teilen der Nordhalbkugel bekommt ein unverbautes Südfenster viel direkte Sonne, Nordfenster meist weniger. Ost- und Westfenster bekommen oft einen Teil des Tages direkte Sonne. Auf der Südhalbkugel kehrt sich das Verhältnis von Nord und Süd um; in den Tropen muss man jede Jahreszeit eigens beurteilen.
 
-Ein Nachbargebäude, ein Dachvorsprung oder ein Laubbaum können mehr ausmachen als die Richtung. Nimm den Kompass als Hinweis, wo du hinsehen solltest, und prüf dann, was beim Laub ankommt. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+Ein Nachbargebäude, ein Dachvorsprung oder ein Laubbaum können mehr ausmachen als die Richtung. Nimm den Kompass als Hinweis, wo du hinsehen solltest, und prüf dann, was beim Laub ankommt. [Iowa State University](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Die Art nach deinen Beobachtungen wählen
 

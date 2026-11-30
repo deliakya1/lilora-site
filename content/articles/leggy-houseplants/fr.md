@@ -23,7 +23,7 @@ Tourner le pot d’un quart de tour toutes les une à deux semaines aide aussi l
 
 ## Étape deux : rabattre
 
-Le meilleur moment est le début du printemps, juste avant la reprise de croissance. Le Missouri Botanical Garden décrit comment rabattre les hautes tiges jusqu’à une ramification latérale ou un bourgeon ; de nouvelles pousses apparaissent alors plus bas, et des pousses saines devraient se montrer en trois semaines environ. [Missouri Botanical Garden : rajeunir une plante d’intérieur](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+Au début du printemps, repérez un nœud sous l’extrémité de la tige étiolée et coupez juste au-dessus de ce nœud. À la reprise de la croissance, guettez un départ latéral sous la coupe. [Université de l’Arkansas (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 Comment couper :
 

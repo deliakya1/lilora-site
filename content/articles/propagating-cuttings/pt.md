@@ -8,7 +8,7 @@ Corte uma ponta de caule saudável com alguns nós (os pontos onde as folhas sae
 
 Uma estaca é uma cópia da planta-mãe. Ela precisa de pelo menos um nó, porque é dali que costumam sair as raízes novas, e de algumas folhas para produzir energia. A Universidade de Vermont descreve o nó como a saliência onde a folha encontra o caule e sugere uma estaca de ponta de 8–15 cm com vários nós. [University of Vermont Extension: propagação de plantas de interior](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Escolha ramos firmes e saudáveis, sem pragas. Estacas de caule enraízam melhor a partir de crescimento relativamente novo. [Missouri Botanical Garden: propagação de plantas de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Escolha um ramo saudável, sem pragas e com pelo menos dois nós. Se tirar uma estaca do meio do ramo, observe qual ponta ficava mais perto das raízes. [Universidade Estadual de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Nem toda planta de interior pega por estaca de caule. Algumas se multiplicam por folha, como a estreptocarpo (Streptocarpus), a espada-de-são-jorge (Sansevieria) e algumas peperômias, e certas suculentas enraízam a partir de uma folha só. [RHS: estacas de folha](https://www.rhs.org.uk/propagation/leaf-cuttings) Outras são divididas ou multiplicadas por filhotes. Confira a sua espécie antes de cortar.
 
@@ -28,7 +28,7 @@ A Universidade de Nevada, Reno descreve o mesmo método básico para plantas de 
 
 Coloque a estaca num copo ou pote limpo, com os nós sem folhas dentro da água e as folhas fora. Deixe em lugar claro, sem sol direto forte. Troque a água com regularidade e lave o copo se ela ficar turva ou viscosa.
 
-A água funciona bem para muitas pendentes e trepadeiras, como a jiboia (Epipremnum), o filodendro-cordato e a tradescância. A vantagem é ver as raízes se formando. A desvantagem é que raízes formadas na água estão adaptadas à água e podem estranhar o vaso. [Missouri Botanical Garden: propagação de plantas de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+A água funciona bem para muitas pendentes e trepadeiras, como a jiboia (Epipremnum), o filodendro-cordato e a tradescância. A vantagem é ver as raízes se formando. A desvantagem é que raízes formadas na água estão adaptadas à água e podem estranhar o vaso. [Universidade Estadual de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Plante a estaca quando as raízes tiverem alguns centímetros, sem esperar que virem um emaranhado. Mantenha o substrato levemente úmido nas primeiras semanas, enquanto as raízes se adaptam.
 
@@ -36,7 +36,7 @@ Os cuidados com a jiboia depois de enraizada estão no nosso [perfil da jiboia](
 
 ## Enraizar no substrato
 
-Use um meio leve e bem drenado, como perlita, vermiculita ou uma mistura de substrato com perlita. O Jardim Botânico do Missouri observa que uma mistura assim funciona melhor do que terra comum de vaso. [Missouri Botanical Garden: propagação de plantas de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+A perlita ou a vermiculita mantêm a umidade ao redor do caule e deixam espaço para o ar. Se usar substrato para vasos, misture perlita para facilitar a drenagem. [Universidade Estadual de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Umedeça o substrato e encha um vaso pequeno com furo de drenagem.
 2. Faça um buraco com um lápis e coloque a estaca de modo que os nós sem folhas fiquem cobertos.

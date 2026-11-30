@@ -8,7 +8,7 @@ Prélevez une extrémité de tige saine avec quelques nœuds (les points où les
 
 Une bouture est une copie de la plante mère. Il lui faut au moins un nœud, car c’est en général de là que partent les nouvelles racines, et quelques feuilles pour produire de l’énergie. L’université du Vermont décrit le nœud comme le renflement où la feuille rejoint la tige et suggère une bouture de tête de 8–15 cm comportant plusieurs nœuds. [University of Vermont Extension : multiplier les plantes d’intérieur](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Choisissez des tiges fermes et saines, sans ravageurs. Les boutures de tige s’enracinent mieux à partir de pousses relativement jeunes. [Missouri Botanical Garden : multiplier les plantes d’intérieur](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Choisissez une tige saine, sans ravageurs, portant au moins deux nœuds. Si vous prélevez un tronçon au milieu de la tige, repérez l’extrémité qui était la plus proche des racines. [Université d’État de l’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Toutes les plantes d’intérieur ne se bouturent pas par la tige. Certaines se multiplient par les feuilles, comme le streptocarpus, la langue de belle-mère (Sansevieria) et certains peperomias, et quelques succulentes s’enracinent à partir d’une seule feuille. [RHS : boutures de feuilles](https://www.rhs.org.uk/propagation/leaf-cuttings) D’autres se divisent ou se multiplient par rejets. Vérifiez votre espèce avant de couper.
 
@@ -28,7 +28,7 @@ L’université du Nevada à Reno décrit la même méthode de base pour les pla
 
 Placez la bouture dans un verre ou un bocal propre, nœuds dénudés dans l’eau et feuilles au-dessus. Gardez-la dans un endroit lumineux sans soleil direct brûlant. Changez l’eau régulièrement et rincez le verre s’il se trouble ou devient visqueux.
 
-L’eau convient à beaucoup de plantes retombantes et grimpantes, comme le pothos (Epipremnum), le philodendron à feuilles en cœur et le tradescantia. L’avantage : on voit les racines se former. L’inconvénient : les racines formées dans l’eau sont adaptées à l’eau et peuvent avoir du mal une fois en pot. [Missouri Botanical Garden : multiplier les plantes d’intérieur](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+L’eau convient à beaucoup de plantes retombantes et grimpantes, comme le pothos (Epipremnum), le philodendron à feuilles en cœur et le tradescantia. L’avantage : on voit les racines se former. L’inconvénient : les racines formées dans l’eau sont adaptées à l’eau et peuvent avoir du mal une fois en pot. [Université d’État de l’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Mettez la bouture en pot quand les racines font quelques centimètres, sans attendre un gros enchevêtrement. Gardez le substrat légèrement humide les premières semaines, le temps que les racines s’adaptent.
 
@@ -36,7 +36,7 @@ L’entretien d’un pothos enraciné est détaillé dans notre [fiche pothos](/
 
 ## Raciner dans le substrat
 
-Utilisez un milieu léger et drainant, comme de la perlite, de la vermiculite ou un mélange de terreau et de perlite. Le jardin botanique du Missouri note qu’un tel mélange donne de meilleurs résultats qu’un terreau ordinaire. [Missouri Botanical Garden : multiplier les plantes d’intérieur](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+La perlite et la vermiculite retiennent de l’humidité autour de la tige tout en laissant circuler l’air. Si vous utilisez du terreau, mélangez-y de la perlite pour améliorer le drainage. [Université d’État de l’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Humidifiez le substrat et remplissez un petit pot percé.
 2. Faites un trou avec un crayon et insérez la bouture pour que les nœuds dénudés soient couverts.

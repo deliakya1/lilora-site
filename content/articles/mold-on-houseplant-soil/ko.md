@@ -35,7 +35,7 @@
 
 곰팡이 자체가 식물을 해치는 경우는 드물지만, 그 배경의 습한 조건은 해로울 수 있습니다. 흙이 젖었는데도 시들거나, 아래쪽부터 잎이 노랗게 변하거나, 줄기 밑동이 무르다면 뿌리를 확인하세요. [실내 식물 뿌리썩음](/ko/guides/root-rot/)을 참고하세요. 두꺼운 균사층은 표면이 물을 튕기게 해서 물이 스며들지 않고 화분 옆으로 흐르게 할 수도 있습니다. [UF/IFAS: 화분에서 흔히 만나는 버섯](https://doi.org/10.32473/edis-PP377-2024) 이 경우 윗흙을 바꾸거나 새 흙으로 분갈이하세요. [분갈이 흙과 배수](/ko/guides/potting-mix-and-drainage/)에서 기본을 설명합니다.
 
-밝은 노란색의 끈적한 덩어리는 대개 점균입니다. 미주리 식물원은 점균이 식물에 기생하지 않고 저절로 사라지며, 심한 경우 작은 식물을 덮는 정도라고 설명합니다. [미주리 식물원: 점균](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+축축한 나무껍질 위에 말랑한 노란 덩어리가 보인다면 점균류일 수 있습니다. 점균류는 나무껍질 속 미생물을 먹고 살며, 잎까지 덮으면 빛을 가릴 수 있습니다. [위스콘신 대학교 매디슨](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## 화분의 작은 버섯
 

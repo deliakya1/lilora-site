@@ -23,7 +23,7 @@ Girar la maceta un cuarto de vuelta cada una o dos semanas también ayuda a que 
 
 ## Paso dos: poda
 
-El mejor momento es a principios de primavera, justo antes de que empiece el crecimiento nuevo. El Missouri Botanical Garden describe cómo cortar los tallos altos hasta una rama lateral o una yema; así salen brotes nuevos desde más abajo, y deberían verse brotes sanos en unas tres semanas. [Missouri Botanical Garden: renovar una planta de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+A principios de primavera, busca un nudo por debajo de la punta del tallo alargado y corta justo por encima de ese nudo. Cuando se reanude el crecimiento, fíjate si aparece un brote lateral debajo del corte. [Universidad de Arkansas (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 Cómo cortar:
 

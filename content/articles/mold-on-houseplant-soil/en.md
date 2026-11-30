@@ -35,7 +35,7 @@ Our guide to [watering houseplants without a rigid schedule](/guides/watering-ho
 
 Mould itself rarely harms the plant, but the wet conditions behind it can. If the plant wilts while the mix is wet, leaves yellow from the bottom up or the stem feels soft at the base, check the roots; see [root rot in houseplants](/guides/root-rot/). A heavy mat of fungus can also make the surface repel water, so water runs down the sides of the pot instead of soaking in. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024) In that case, replace the top layer or repot into fresh mix; [potting mix and drainage](/guides/potting-mix-and-drainage/) covers the basics.
 
-Bright yellow, slimy blobs are usually slime moulds. The Missouri Botanical Garden notes that they are not plant parasites and disappear on their own; at most they smother small plants. [Missouri Botanical Garden: slime molds](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+A soft yellow patch on damp bark can be a slime mould. It feeds on microorganisms in the bark. If it spreads across a leaf, it can block the light. [University of Wisconsin–Madison Extension](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Little mushrooms in the pot
 

@@ -4,7 +4,7 @@
 
 ## 빛
 
-중간 정도의 빛을 좋아하며 매우 약한 빛에서도 오랫동안 견딥니다. 미주리 식물원은 밝은 간접광과 강한 직사광을 피할 것을 권합니다. 너무 어두우면 줄기가 가늘어지고 잎 사이가 길어집니다. [NC 주립대 익스텐션](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [미주리 식물원](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+하트잎 필로덴드론은 중간 정도에서 밝은 간접광에서 잘 자라며 그늘도 견딥니다. 새로 나는 잎 사이 간격이 점점 벌어지면 직사광선이 들지 않는 조금 더 밝은 자리로 옮겨 보세요. [NC 주립대 익스텐션](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [플로리다 대학교 IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 [실내 빛 안내](/ko/guides/indoor-plant-light-guide/)를 참고하세요.
 
@@ -16,7 +16,7 @@
 
 ## 배양토와 화분
 
-미주리 식물원은 토양 기반 배양토를 권합니다. 배수구가 있는 화분을 사용하고 늘어지는 식물에는 걸이 화분을, 타고 오르게 하려면 수태봉을 마련하세요. [미주리 식물원](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+가볍고 물이 잘 빠지는 흙과 바닥에 배수 구멍이 있는 화분을 쓰세요. 줄기는 걸이 화분에서 늘어뜨리거나 지지대나 격자를 타고 오르도록 할 수 있습니다. [플로리다 대학교 IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## 습도와 온도
 
@@ -36,7 +36,7 @@
 
 ## 번식
 
-봄에 마디가 최소 하나 있는 줄기 삽수를 채취하여 물이나 촉촉한 흙에서 뿌리내리세요. [NC 주립대 익스텐션](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [미주리 식물원](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+봄에 마디가 두 개 달린 줄기를 자르세요. 아래쪽 잎을 떼고 그 마디를 물이나 촉촉한 삽목용 흙에 넣으세요. 위쪽 잎은 물이나 흙 위에 남겨 두세요. [NC 주립대 익스텐션](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [아이오와 주립대학교](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## 반려동물과 사람
 

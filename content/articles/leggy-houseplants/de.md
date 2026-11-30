@@ -23,7 +23,7 @@ Den Topf alle ein bis zwei Wochen um eine Vierteldrehung zu drehen, hilft der Pf
 
 ## Schritt zwei: zurückschneiden
 
-Am besten ist das zeitige Frühjahr, kurz bevor der Neuaustrieb beginnt. Der Missouri Botanical Garden beschreibt, wie hohe Stängel bis zu einem Seitentrieb oder einer Knospe zurückgeschnitten werden; dann kommen weiter unten neue Triebe, und gesunde Triebe sollten sich nach etwa drei Wochen zeigen. [Missouri Botanical Garden: eine Zimmerpflanze verjüngen](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+Suche im zeitigen Frühjahr unterhalb der langen Triebspitze einen Blattknoten und schneide den Trieb knapp darüber ab. Sobald das Wachstum wieder einsetzt, kannst du unterhalb der Schnittstelle nach einem neuen Seitentrieb schauen. [University of Arkansas (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 So schneidest du:
 

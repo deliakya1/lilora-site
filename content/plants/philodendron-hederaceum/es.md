@@ -4,7 +4,7 @@ El filodendro trepador (*Philodendron hederaceum*) es una arácea de México y l
 
 ## Luz
 
-Prefiere luz media y aguanta mucho tiempo con muy poca luz. El Missouri Botanical Garden recomienda luz indirecta brillante y evitar el sol directo; si el sitio es demasiado oscuro, los tallos se ahílan y las hojas quedan muy separadas. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Al filodendro trepador le va bien la luz indirecta de intensidad media a alta. También tolera la sombra. Si las hojas nuevas salen cada vez más separadas, prueba un lugar más luminoso sin sol directo. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Universidad de Florida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 Consulta la [guía de luz](/es/guides/indoor-plant-light-guide/).
 
@@ -16,7 +16,7 @@ La [guía de riego](/es/guides/watering-houseplants/) explica otras pistas de hu
 
 ## Sustrato y maceta
 
-El Missouri Botanical Garden propone un sustrato a base de tierra. Usa una maceta con agujeros y dale una cesta colgante para que caiga o un tutor de musgo para trepar. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Usa un sustrato ligero y una maceta con orificios de drenaje. Puedes dejar que los tallos cuelguen de una cesta o guiarlos por un tutor o una celosía. [Universidad de Florida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Humedad y temperatura
 
@@ -36,7 +36,7 @@ Lee las [comprobaciones para hojas amarillas](/es/guides/yellow-houseplant-leave
 
 ## Multiplicación
 
-En primavera, toma esquejes de tallo con al menos un nudo y enraízalos en agua o en sustrato húmedo. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+En primavera, corta un tramo de tallo con dos nudos. Quita la hoja inferior y coloca ese nudo en agua o en sustrato de enraizamiento húmedo. Deja la hoja superior por encima de la superficie. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Universidad Estatal de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Mascotas y personas
 

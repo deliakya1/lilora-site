@@ -35,7 +35,7 @@ Nosso guia para [regar plantas de interior sem um calendário fixo](/pt/guides/w
 
 O mofo em si raramente prejudica a planta, mas a umidade por trás dele pode prejudicar. Se a planta murchar com o substrato molhado, as folhas amarelarem de baixo para cima ou o caule ficar mole na base, confira as raízes; veja [podridão das raízes em plantas de interior](/pt/guides/root-rot/). Uma camada grossa de fungo também pode fazer a superfície repelir a água, que então escorre pelas laterais do vaso em vez de penetrar. [UF/IFAS: cogumelos comuns em plantas de vaso](https://doi.org/10.32473/edis-PP377-2024) Nesse caso, troque a camada de cima ou passe a planta para substrato novo; [substrato e drenagem](/pt/guides/potting-mix-and-drainage/) explica o básico.
 
-Bolhas amarelo-vivas e gosmentas geralmente são mixomicetos (bolores limosos). O Missouri Botanical Garden observa que eles não são parasitas de plantas e desaparecem sozinhos; no máximo abafam plantas pequenas. [Missouri Botanical Garden: bolores limosos](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+Uma mancha amarela e macia sobre casca de árvore úmida pode ser um mixomiceto. Ele se alimenta de microrganismos presentes na casca. Se cobrir uma folha, pode bloquear a luz. [Universidade de Wisconsin–Madison](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Cogumelinhos no vaso
 

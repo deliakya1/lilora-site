@@ -8,7 +8,7 @@ Birkaç boğumu (yaprağın gövdeye bağlandığı noktaları) olan sağlıklı
 
 Çelik, ana bitkinin bir kopyasıdır. En az bir boğum gerekir, çünkü yeni kökler genellikle oradan çıkar; enerji üretmesi için de birkaç yaprak gerekir. Vermont Üniversitesi boğumu yaprağın gövdeyle birleştiği kabarıklık olarak tarif ediyor ve birkaç boğum içeren yaklaşık 8–15 cm’lik bir uç çeliği öneriyor. [Vermont Üniversitesi Extension: ev bitkilerini çoğaltma](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Zararlı taşımayan, sağlam ve sağlıklı bir sürgün seç. Gövde çelikleri görece genç sürgünlerden daha iyi köklenir. [Missouri Botanik Bahçesi: ev bitkilerini çoğaltma](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+En az iki boğumu olan, sağlıklı ve üzerinde zararlı bulunmayan bir gövde seç. Sürgünün ortasından bir parça alırsan hangi ucunun köklere baktığına dikkat et. [Iowa Eyalet Üniversitesi](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Her ev bitkisi gövde çeliğiyle çoğalmaz. Bazıları yapraktan çoğaltılır: Streptocarpus, paşa kılıcı (Sansevieria) ve bazı peperomyalar gibi; bazı sukulentler de tek bir yapraktan köklenir. [RHS: yaprak çelikleri](https://www.rhs.org.uk/propagation/leaf-cuttings) Diğerleri bölünerek veya yavrularından çoğaltılır. Kesmeden önce türünü kontrol et.
 
@@ -28,7 +28,7 @@ Nevada Reno Üniversitesi Extension, filodendron ve mum çiçeği (Hoya) gibi yu
 
 Çeliği temiz bir bardağa veya kavanoza, çıplak boğumlar suyun içinde ve yapraklar suyun dışında kalacak şekilde koy. Doğrudan sıcak güneşin vurmadığı aydınlık bir yerde tut. Suyu düzenli olarak değiştir; bulanıklaşır veya kayganlaşırsa bardağı da yıka.
 
-Suda köklendirme, salon sarmaşığı (Epipremnum), kalp yapraklı filodendron ve telgraf çiçeği (Tradescantia) gibi sarkan ve tırmanan birçok bitkiye uygundur. Avantajı, köklerin oluşumunu görebilmendir. Dezavantajı ise suda gelişen köklerin suya uyum sağlamış olması ve saksıya geçince zorlanabilmesidir. [Missouri Botanik Bahçesi: ev bitkilerini çoğaltma](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Suda köklendirme, salon sarmaşığı (Epipremnum), kalp yapraklı filodendron ve telgraf çiçeği (Tradescantia) gibi sarkan ve tırmanan birçok bitkiye uygundur. Avantajı, köklerin oluşumunu görebilmendir. Dezavantajı ise suda gelişen köklerin suya uyum sağlamış olması ve saksıya geçince zorlanabilmesidir. [Iowa Eyalet Üniversitesi](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Kökler büyük bir yumak olmasını beklemeden, birkaç santimetre uzadığında çeliği saksıya al. Kökler alışırken ilk haftalarda yeni saksının harcını hafif nemli tut.
 
@@ -36,7 +36,7 @@ Köklenen salon sarmaşığının bakımını [salon sarmaşığı profilimizde]
 
 ## Harçta köklendirme
 
-Perlit, vermikülit veya saksı harcıyla perlit karışımı gibi hafif, suyu iyi geçiren bir köklendirme ortamı kullan. Missouri Botanik Bahçesi böyle bir karışımın sıradan saksı toprağından daha iyi sonuç verdiğini belirtiyor. [Missouri Botanik Bahçesi: ev bitkilerini çoğaltma](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Perlit veya vermikülit, gövdenin çevresinde nem tutarken hava boşlukları da bırakır. Saksı harcı kullanacaksan suyun süzülebilmesi için harca perlit karıştır. [Iowa Eyalet Üniversitesi](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Harcı nemlendir ve drenaj delikli küçük bir saksıyı doldur.
 2. Bir kalemle delik aç ve çeliği çıplak boğumlar harcın içinde kalacak şekilde yerleştir.

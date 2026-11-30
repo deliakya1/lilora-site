@@ -8,7 +8,7 @@ Preleva una punta sana con alcuni nodi, i punti in cui le foglie si uniscono al 
 
 Una talea è una copia della pianta madre. Richiede almeno un nodo, perché di solito le nuove radici partono da lì, e qualche foglia per produrre energia. University of Vermont descrive il nodo come il rigonfiamento in cui la foglia incontra il fusto e suggerisce una talea apicale di circa 8–15 cm con più nodi. [University of Vermont Extension: propagating houseplants](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Scegli tessuti sodi, sani e senza parassiti. Le talee di fusto radicano meglio da crescita relativamente giovane. [Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Scegli un fusto sano, privo di parassiti e con almeno due nodi. Se prelevi un tratto dalla parte centrale, tieni a mente quale estremità era più vicina alle radici. [Università statale dell’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Non tutte le piante si moltiplicano da fusto. Alcune usano talee di foglia, come lo streptocarpo (*Streptocarpus*), la sansevieria (*Sansevieria*) e alcune peperomie; certe succulente radicano da una sola foglia. [RHS: leaf cuttings](https://www.rhs.org.uk/propagation/leaf-cuttings) Altre si dividono o producono polloni. Verifica la specie prima di tagliare.
 
@@ -28,7 +28,7 @@ University of Nevada, Reno Extension descrive lo stesso metodo di base per piant
 
 Metti la talea in un bicchiere o barattolo pulito: i nodi nudi devono stare sott’acqua e le foglie sopra. Tienila in buona luce, fuori dal sole diretto caldo. Cambia l’acqua regolarmente e risciacqua il contenitore se diventa torbido o viscido.
 
-Questo metodo è adatto a molte ricadenti e rampicanti, come pothos (*Epipremnum*), filodendro a foglia di cuore e tradescantia. Il vantaggio è vedere le radici. Lo svantaggio è che le radici nate in acqua sono adattate a quell’ambiente e possono faticare nel passaggio al vaso. [Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Questo metodo è adatto a molte ricadenti e rampicanti, come pothos (*Epipremnum*), filodendro a foglia di cuore e tradescantia. Il vantaggio è vedere le radici. Lo svantaggio è che le radici nate in acqua sono adattate a quell’ambiente e possono faticare nel passaggio al vaso. [Università statale dell’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Invasa quando le radici sono lunghe pochi centimetri, senza aspettare un grande groviglio. Nelle prime settimane mantieni il nuovo vaso leggermente umido mentre si adattano.
 
@@ -36,7 +36,7 @@ Le cure del pothos radicato sono nella [scheda del pothos](/it/plants/epipremnum
 
 ## Radicare nel substrato
 
-Usa un mezzo leggero e drenante, come perlite, vermiculite o terriccio mescolato con perlite. Il Missouri Botanical Garden osserva che una miscela del genere funziona meglio del normale terriccio. [Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+La perlite e la vermiculite trattengono l’umidità intorno al fusto e lasciano spazio all’aria. Se usi un terriccio per vasi, mescolalo con perlite per favorire il drenaggio. [Università statale dell’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Inumidisci la miscela e riempi un piccolo vaso forato.
 2. Fai un foro con una matita e inserisci la talea coprendo i nodi nudi.

@@ -35,7 +35,7 @@ Toprağın gerçekten ne zaman suya ihtiyaç duyduğuna karar vermek için [ev b
 
 Küfün kendisi bitkiye nadiren zarar verir, ama arkasındaki ıslak koşullar verebilir. Toprak ıslakken bitki pörsüyorsa, yapraklar alttan yukarıya sararıyorsa ya da gövdenin dibi yumuşaksa köklere bak; bkz. [ev bitkilerinde kök çürüklüğü](/tr/guides/root-rot/). Yoğun bir mantar tabakası yüzeyin suyu itmesine de yol açabilir; su toprağa işlemek yerine saksının kenarlarından akar. [UF/IFAS: saksı bitkilerinde sık görülen mantarlar](https://doi.org/10.32473/edis-PP377-2024) Bu durumda üst tabakayı değiştir ya da bitkiyi taze toprağa al; temel bilgiler [saksı toprağı ve drenaj](/tr/guides/potting-mix-and-drainage/) rehberinde.
 
-Parlak sarı, sümüksü kümeler genellikle cıvık mantarlardır (miksomisetler). Missouri Botanik Bahçesi bunların bitki paraziti olmadığını ve kendiliğinden kaybolduğunu, en fazla küçük bitkileri örtebileceğini belirtiyor. [Missouri Botanik Bahçesi: cıvık mantarlar](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+Nemli ağaç kabuğunun üzerindeki yumuşak, sarı bir leke cıvık mantar olabilir. Kabuktaki mikroorganizmalarla beslenir. Bir yaprağın üzerine yayılırsa ışığı kesebilir. [Wisconsin–Madison Üniversitesi](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Saksıda küçük şapkalı mantarlar
 

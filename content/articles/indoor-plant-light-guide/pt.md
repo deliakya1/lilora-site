@@ -28,7 +28,7 @@ A luz diminui à medida que você se afasta da janela. Cortinas, telas, árvores
 
 Em boa parte do Hemisfério Norte, uma janela voltada para o sul e sem obstáculos recebe muito sol direto; as voltadas para o norte costumam receber menos. As de leste e oeste costumam receber sol direto em parte do dia. No Hemisfério Sul essa relação se inverte: no Brasil, em geral é a janela voltada para o norte que recebe mais sol. Em regiões tropicais, vale avaliar cada estação.
 
-Um prédio vizinho, um beiral ou uma árvore podem pesar mais do que a orientação. Use a bússola para saber onde olhar e depois confira o que chega à folhagem. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+Um prédio vizinho, um beiral ou uma árvore podem pesar mais do que a orientação. Use a bússola para saber onde olhar e depois confira o que chega à folhagem. [Universidade Estadual de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Escolha a espécie pelo que você observou
 

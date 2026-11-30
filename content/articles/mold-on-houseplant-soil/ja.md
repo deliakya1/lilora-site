@@ -35,7 +35,7 @@
 
 カビ自体が植物を傷めることはまれですが、その背景にある過湿は害になることがあります。土がぬれているのにしおれる、下葉から黄色くなる、茎の根元が軟らかい場合は根を確かめましょう。[観葉植物の根腐れ](/ja/guides/root-rot/)をご覧ください。菌が厚いマット状になると、表面が水をはじき、水が染み込まず鉢の脇へ流れることもあります。[UF/IFAS：鉢植えでよく見られるキノコ](https://doi.org/10.32473/edis-PP377-2024) その場合は表土を替えるか、新しい土に植え替えます。基本は[培養土と排水](/ja/guides/potting-mix-and-drainage/)で説明しています。
 
-鮮やかな黄色でぬめりのある固まりは、多くの場合、変形菌です。ミズーリ植物園は、植物に寄生するものではなく自然に消え、影響があっても小さな植物を覆ってしまう程度だと説明しています。[ミズーリ植物園：変形菌](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+湿った樹皮に現れる黄色く柔らかな塊は、粘菌のことがあります。樹皮にいる微生物を餌にしていて、葉の上に広がると光を遮ることがあります。 [ウィスコンシン大学マディソン校](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## 鉢に生える小さなキノコ
 

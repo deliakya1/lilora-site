@@ -4,7 +4,7 @@ Der Kletter-Philodendron (*Philodendron hederaceum*) ist ein Aronstabgewächs au
 
 ## Licht
 
-Er mag mittleres Licht und überlebt lange Zeit bei sehr wenig Licht. Der Missouri Botanical Garden empfiehlt helles, indirektes Licht und keine volle Sonne; ist es zu dunkel, werden die Triebe dünn und die Blätter stehen weit auseinander. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Der Kletter-Philodendron gedeiht bei mittlerem bis hellem, indirektem Licht und verträgt auch Schatten. Werden die Abstände zwischen den neuen Blättern größer, versuche einen helleren Platz ohne direkte Sonne. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [University of Florida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 Siehe den [Lichtratgeber](/de/guides/indoor-plant-light-guide/).
 
@@ -16,7 +16,7 @@ Der [Gießratgeber](/de/guides/watering-houseplants/) erklärt weitere Feuchtehi
 
 ## Substrat und Topf
 
-Der Missouri Botanical Garden schlägt eine erdhaltige Mischung vor. Nimm einen Topf mit Abzugslöchern und gib der Pflanze eine Ampel zum Hängen oder einen Moosstab zum Klettern. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Verwende lockere Blumenerde und einen Topf mit Abzugslöchern. Die Triebe können aus einer Hängeampel herabhängen oder an einem Stab oder Rankgitter hochwachsen. [University of Florida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Luftfeuchtigkeit und Temperatur
 
@@ -36,7 +36,7 @@ Lies die [Prüfschritte bei gelben Blättern](/de/guides/yellow-houseplant-leave
 
 ## Vermehrung
 
-Schneide im Frühjahr Triebstecklinge mit mindestens einem Knoten und bewurzle sie in Wasser oder feuchtem Substrat. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Schneide im Frühjahr einen Trieb mit zwei Knoten ab. Entferne das untere Blatt und setze diesen Knoten in Wasser oder feuchtes Anzuchtsubstrat. Das obere Blatt bleibt über der Oberfläche. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Iowa State University](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Haustiere und Menschen
 

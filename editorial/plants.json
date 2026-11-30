@@ -5336,7 +5336,7 @@
     "botanicalName": "Philodendron hederaceum",
     "family": "Araceae",
     "published": "2026-10-22",
-    "reviewed": "2026-10-22",
+    "reviewed": "2026-12-01",
     "tags": [
       "lowLight",
       "beginner"
@@ -5358,8 +5358,12 @@
         "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87797-1"
       },
       {
-        "name": "Missouri Botanical Garden Plant Finder: Philodendron hederaceum",
-        "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611"
+        "name": "University of Florida IFAS · Heartleaf Philodendron",
+        "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/"
+      },
+      {
+        "name": "Iowa State University Extension · How to Propagate Houseplants by Stem Tip Cuttings",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings"
       },
       {
         "name": "ASPCA Animal Poison Control Center",
@@ -5385,7 +5389,7 @@
       "sections": [
         {
           "title": "Işık",
-          "html": "<p>Orta ışığı sever ve çok az ışıkta uzun süre yaşayabilir. Missouri Botanik Bahçesi parlak dolaylı ışık öneriyor ve tam güneşten kaçınmayı söylüyor; ortam fazla karanlıksa gövdeler incelir, yapraklar seyrekleşir. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanik Bahçesi</a></p>\n<p><a href=\"/tr/guides/indoor-plant-light-guide/\">Işık rehberine</a> bak.</p>"
+          "html": "<p>Kalp yapraklı filodendron, orta ya da yüksek şiddette dolaylı ışıkta iyi gelişir. Gölgeye de dayanır. Yeni yaprakların arası açılıyorsa doğrudan güneş almayan, daha aydınlık bir yer dene. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Florida Üniversitesi IFAS</a></p>\n<p><a href=\"/tr/guides/indoor-plant-light-guide/\">Işık rehberine</a> bak.</p>"
         },
         {
           "title": "Sulamadan önce kontrol",
@@ -5393,7 +5397,7 @@
         },
         {
           "title": "Harç ve saksı",
-          "html": "<p>Missouri Botanik Bahçesi toprak bazlı bir saksı harcı öneriyor. Drenaj delikli bir saksı kullan; sarkan bitkiye asma saksı ya da tırmanacağı bir yosun çubuğu ver. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanik Bahçesi</a></p>"
+          "html": "<p>Hafif bir saksı harcı ve altında drenaj delikleri olan bir saksı seç. Dalları asılı saksıdan aşağı sarkıtabilir veya tırmanmaları için bir sırık ya da kafes kullanabilirsin. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Florida Üniversitesi IFAS</a></p>"
         },
         {
           "title": "Nem ve sıcaklık",
@@ -5409,7 +5413,7 @@
         },
         {
           "title": "Çoğaltma",
-          "html": "<p>İlkbaharda en az bir boğumlu gövde çelikleri al ve suda ya da nemli harçta köklendir. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanik Bahçesi</a></p>"
+          "html": "<p>İlkbaharda iki boğumlu bir gövde çeliği al. Alt yaprağı çıkar ve o boğumu suya veya nemli köklendirme harcına yerleştir. Üst yaprak yüzeyin üzerinde kalsın. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa Eyalet Üniversitesi</a></p>"
         },
         {
           "title": "Evcil hayvanlar ve insanlar",
@@ -5440,7 +5444,7 @@
       "sections": [
         {
           "title": "Light",
-          "html": "<p>It prefers medium light and survives long periods in very low light. The Missouri Botanical Garden suggests bright indirect light and avoiding full sun; in conditions that are too dark, stems become spindly with widely spaced leaves. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>See the <a href=\"/guides/indoor-plant-light-guide/\">indoor light guide</a>.</p>"
+          "html": "<p>Medium to bright indirect light suits heartleaf philodendron. It tolerates shade. If the gaps between new leaves grow longer, try a brighter spot out of direct sun. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">University of Florida IFAS Extension</a></p>\n<p>See the <a href=\"/guides/indoor-plant-light-guide/\">indoor light guide</a>.</p>"
         },
         {
           "title": "How to check before watering",
@@ -5448,7 +5452,7 @@
         },
         {
           "title": "Potting mix and pot",
-          "html": "<p>The Missouri Botanical Garden suggests a soil-based potting mix. Use a pot with drainage holes, and give a trailing plant a hanging basket or a moss pole to climb. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Use a light potting mix and a pot with drainage holes. Let the stems trail from a hanging basket, or give them a pole or trellis to climb. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">University of Florida IFAS Extension</a></p>"
         },
         {
           "title": "Humidity and temperature",
@@ -5464,7 +5468,7 @@
         },
         {
           "title": "Propagation",
-          "html": "<p>Take stem cuttings with at least one node in spring, and root them in water or moist mix. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>In spring, take a stem cutting with two nodes. Remove the lower leaf and put its node in water or moist rooting mix. Keep the upper leaf above the surface. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
         },
         {
           "title": "Pets and people",
@@ -5495,7 +5499,7 @@
       "sections": [
         {
           "title": "Luz",
-          "html": "<p>Prefiere luz media y aguanta mucho tiempo con muy poca luz. El Missouri Botanical Garden recomienda luz indirecta brillante y evitar el sol directo; si el sitio es demasiado oscuro, los tallos se ahílan y las hojas quedan muy separadas. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>Consulta la <a href=\"/es/guides/indoor-plant-light-guide/\">guía de luz</a>.</p>"
+          "html": "<p>Al filodendro trepador le va bien la luz indirecta de intensidad media a alta. También tolera la sombra. Si las hojas nuevas salen cada vez más separadas, prueba un lugar más luminoso sin sol directo. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Universidad de Florida, IFAS</a></p>\n<p>Consulta la <a href=\"/es/guides/indoor-plant-light-guide/\">guía de luz</a>.</p>"
         },
         {
           "title": "Cómo comprobar antes de regar",
@@ -5503,7 +5507,7 @@
         },
         {
           "title": "Sustrato y maceta",
-          "html": "<p>El Missouri Botanical Garden propone un sustrato a base de tierra. Usa una maceta con agujeros y dale una cesta colgante para que caiga o un tutor de musgo para trepar. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Usa un sustrato ligero y una maceta con orificios de drenaje. Puedes dejar que los tallos cuelguen de una cesta o guiarlos por un tutor o una celosía. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Universidad de Florida, IFAS</a></p>"
         },
         {
           "title": "Humedad y temperatura",
@@ -5519,7 +5523,7 @@
         },
         {
           "title": "Multiplicación",
-          "html": "<p>En primavera, toma esquejes de tallo con al menos un nudo y enraízalos en agua o en sustrato húmedo. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>En primavera, corta un tramo de tallo con dos nudos. Quita la hoja inferior y coloca ese nudo en agua o en sustrato de enraizamiento húmedo. Deja la hoja superior por encima de la superficie. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Universidad Estatal de Iowa</a></p>"
         },
         {
           "title": "Mascotas y personas",
@@ -5550,7 +5554,7 @@
       "sections": [
         {
           "title": "Licht",
-          "html": "<p>Er mag mittleres Licht und überlebt lange Zeit bei sehr wenig Licht. Der Missouri Botanical Garden empfiehlt helles, indirektes Licht und keine volle Sonne; ist es zu dunkel, werden die Triebe dünn und die Blätter stehen weit auseinander. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>Siehe den <a href=\"/de/guides/indoor-plant-light-guide/\">Lichtratgeber</a>.</p>"
+          "html": "<p>Der Kletter-Philodendron gedeiht bei mittlerem bis hellem, indirektem Licht und verträgt auch Schatten. Werden die Abstände zwischen den neuen Blättern größer, versuche einen helleren Platz ohne direkte Sonne. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">University of Florida, IFAS</a></p>\n<p>Siehe den <a href=\"/de/guides/indoor-plant-light-guide/\">Lichtratgeber</a>.</p>"
         },
         {
           "title": "Vor dem Gießen prüfen",
@@ -5558,7 +5562,7 @@
         },
         {
           "title": "Substrat und Topf",
-          "html": "<p>Der Missouri Botanical Garden schlägt eine erdhaltige Mischung vor. Nimm einen Topf mit Abzugslöchern und gib der Pflanze eine Ampel zum Hängen oder einen Moosstab zum Klettern. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Verwende lockere Blumenerde und einen Topf mit Abzugslöchern. Die Triebe können aus einer Hängeampel herabhängen oder an einem Stab oder Rankgitter hochwachsen. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">University of Florida, IFAS</a></p>"
         },
         {
           "title": "Luftfeuchtigkeit und Temperatur",
@@ -5574,7 +5578,7 @@
         },
         {
           "title": "Vermehrung",
-          "html": "<p>Schneide im Frühjahr Triebstecklinge mit mindestens einem Knoten und bewurzle sie in Wasser oder feuchtem Substrat. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Schneide im Frühjahr einen Trieb mit zwei Knoten ab. Entferne das untere Blatt und setze diesen Knoten in Wasser oder feuchtes Anzuchtsubstrat. Das obere Blatt bleibt über der Oberfläche. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University</a></p>"
         },
         {
           "title": "Haustiere und Menschen",
@@ -5605,7 +5609,7 @@
       "sections": [
         {
           "title": "Luz",
-          "html": "<p>Prefere luz média e sobrevive muito tempo com pouquíssima luz. O Missouri Botanical Garden recomenda luz indireta clara e evitar sol pleno; em lugares escuros demais, os caules ficam finos e as folhas, muito espaçadas. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>Veja o <a href=\"/pt/guides/indoor-plant-light-guide/\">guia de luz</a>.</p>"
+          "html": "<p>O filodendro-cordato cresce bem sob luz indireta de intensidade média a alta e tolera sombra. Se as folhas novas nascerem cada vez mais afastadas, experimente um lugar mais claro, sem sol direto. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Universidade da Flórida, IFAS</a></p>\n<p>Veja o <a href=\"/pt/guides/indoor-plant-light-guide/\">guia de luz</a>.</p>"
         },
         {
           "title": "Como conferir antes de regar",
@@ -5613,7 +5617,7 @@
         },
         {
           "title": "Substrato e vaso",
-          "html": "<p>O Missouri Botanical Garden sugere um substrato à base de terra. Use um vaso com furos e dê à planta um vaso suspenso para pender ou um tutor de musgo para subir. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Use um substrato leve e um vaso com furos de drenagem. Deixe os ramos caírem de um vaso suspenso ou ofereça um tutor ou uma treliça para eles subirem. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Universidade da Flórida, IFAS</a></p>"
         },
         {
           "title": "Umidade e temperatura",
@@ -5629,7 +5633,7 @@
         },
         {
           "title": "Propagação",
-          "html": "<p>Na primavera, faça estacas de caule com pelo menos um nó e enraíze na água ou em substrato úmido. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Na primavera, retire uma estaca de caule com dois nós. Remova a folha de baixo e coloque esse nó na água ou em substrato úmido para enraizamento. Deixe a folha de cima acima da superfície. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Universidade Estadual de Iowa</a></p>"
         },
         {
           "title": "Animais e pessoas",
@@ -5660,7 +5664,7 @@
       "sections": [
         {
           "title": "Lumière",
-          "html": "<p>Il préfère une lumière moyenne et survit longtemps avec très peu de lumière. Le Missouri Botanical Garden conseille une lumière vive et indirecte, sans plein soleil ; dans un endroit trop sombre, les tiges s’allongent et les feuilles s’espacent. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>Voir le <a href=\"/fr/guides/indoor-plant-light-guide/\">guide de la lumière</a>.</p>"
+          "html": "<p>Le philodendron grimpant apprécie une lumière indirecte moyenne à vive et tolère l’ombre. Si les nouvelles feuilles sont de plus en plus espacées, essayez un emplacement plus lumineux à l’abri du soleil direct. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Université de Floride, IFAS</a></p>\n<p>Voir le <a href=\"/fr/guides/indoor-plant-light-guide/\">guide de la lumière</a>.</p>"
         },
         {
           "title": "Vérifier avant d’arroser",
@@ -5668,7 +5672,7 @@
         },
         {
           "title": "Terreau et pot",
-          "html": "<p>Le Missouri Botanical Garden propose un terreau à base de terre. Utilisez un pot percé et donnez à la plante une suspension pour retomber ou un tuteur en mousse pour grimper. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Choisissez un terreau léger et un pot percé au fond. Laissez les tiges retomber d’une suspension ou guidez-les sur un tuteur ou un treillis. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Université de Floride, IFAS</a></p>"
         },
         {
           "title": "Humidité et température",
@@ -5684,7 +5688,7 @@
         },
         {
           "title": "Multiplication",
-          "html": "<p>Au printemps, prélevez des boutures de tige avec au moins un nœud et enracinez-les dans l’eau ou un terreau humide. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Au printemps, prélevez une bouture de tige portant deux nœuds. Retirez la feuille du bas et placez son nœud dans l’eau ou dans un substrat de bouturage humide. Gardez la feuille du haut au-dessus de la surface. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Université d’État de l’Iowa</a></p>"
         },
         {
           "title": "Animaux et humains",
@@ -5715,7 +5719,7 @@
       "sections": [
         {
           "title": "光",
-          "html": "<p>中程度の明るさを好み、非常に弱い光でも長期間生きられます。ミズーリ植物園は、明るい間接光を与え、強い直射日光を避けるよう提案しています。暗すぎると茎が細長くなり、葉と葉の間が大きく開きます。<a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">ノースカロライナ州立大学エクステンション</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">ミズーリ植物園</a></p>\n<p><a href=\"/ja/guides/indoor-plant-light-guide/\">室内の光のガイド</a>をご覧ください。</p>"
+          "html": "<p>ヒメカズラは、直射日光の当たらない明るい場所を好み、やや暗い場所にも耐えます。新しく出る葉の間隔が広がってきたら、直射を避けてもう少し明るい場所に移してみましょう。 <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">ノースカロライナ州立大学エクステンション</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">フロリダ大学 IFAS</a></p>\n<p><a href=\"/ja/guides/indoor-plant-light-guide/\">室内の光のガイド</a>をご覧ください。</p>"
         },
         {
           "title": "水やり前の確認",
@@ -5723,7 +5727,7 @@
         },
         {
           "title": "用土と鉢",
-          "html": "<p>ミズーリ植物園は、土壌を主体とする培養土を提案しています。排水穴のある鉢を使い、つるを垂らすならハンギングバスケット、登らせるならモスポールを用意します。<a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">ミズーリ植物園</a></p>"
+          "html": "<p>軽くて水はけのよい培養土と、底穴のある鉢を使います。つるを吊り鉢から垂らしても、支柱やトレリスに沿わせても育ちます。 <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">フロリダ大学 IFAS</a></p>"
         },
         {
           "title": "湿度と温度",
@@ -5739,7 +5743,7 @@
         },
         {
           "title": "増やし方",
-          "html": "<p>春に少なくとも一つの節を含む茎の挿し穂を取り、水か湿った用土で発根させます。<a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">ノースカロライナ州立大学エクステンション</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">ミズーリ植物園</a></p>"
+          "html": "<p>春に節を二つ含む茎を切り取ります。下の葉を取り、その節を水か湿らせた挿し木用土に入れます。上の葉は水面や土の上に出しておきます。 <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">ノースカロライナ州立大学エクステンション</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">アイオワ州立大学</a></p>"
         },
         {
           "title": "ペットと人への注意",
@@ -5770,7 +5774,7 @@
       "sections": [
         {
           "title": "빛",
-          "html": "<p>중간 정도의 빛을 좋아하며 매우 약한 빛에서도 오랫동안 견딥니다. 미주리 식물원은 밝은 간접광과 강한 직사광을 피할 것을 권합니다. 너무 어두우면 줄기가 가늘어지고 잎 사이가 길어집니다. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC 주립대 익스텐션</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">미주리 식물원</a></p>\n<p><a href=\"/ko/guides/indoor-plant-light-guide/\">실내 빛 안내</a>를 참고하세요.</p>"
+          "html": "<p>하트잎 필로덴드론은 중간 정도에서 밝은 간접광에서 잘 자라며 그늘도 견딥니다. 새로 나는 잎 사이 간격이 점점 벌어지면 직사광선이 들지 않는 조금 더 밝은 자리로 옮겨 보세요. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC 주립대 익스텐션</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">플로리다 대학교 IFAS</a></p>\n<p><a href=\"/ko/guides/indoor-plant-light-guide/\">실내 빛 안내</a>를 참고하세요.</p>"
         },
         {
           "title": "물을 주기 전에 확인하는 방법",
@@ -5778,7 +5782,7 @@
         },
         {
           "title": "배양토와 화분",
-          "html": "<p>미주리 식물원은 토양 기반 배양토를 권합니다. 배수구가 있는 화분을 사용하고 늘어지는 식물에는 걸이 화분을, 타고 오르게 하려면 수태봉을 마련하세요. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">미주리 식물원</a></p>"
+          "html": "<p>가볍고 물이 잘 빠지는 흙과 바닥에 배수 구멍이 있는 화분을 쓰세요. 줄기는 걸이 화분에서 늘어뜨리거나 지지대나 격자를 타고 오르도록 할 수 있습니다. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">플로리다 대학교 IFAS</a></p>"
         },
         {
           "title": "습도와 온도",
@@ -5794,7 +5798,7 @@
         },
         {
           "title": "번식",
-          "html": "<p>봄에 마디가 최소 하나 있는 줄기 삽수를 채취하여 물이나 촉촉한 흙에서 뿌리내리세요. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC 주립대 익스텐션</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">미주리 식물원</a></p>"
+          "html": "<p>봄에 마디가 두 개 달린 줄기를 자르세요. 아래쪽 잎을 떼고 그 마디를 물이나 촉촉한 삽목용 흙에 넣으세요. 위쪽 잎은 물이나 흙 위에 남겨 두세요. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC 주립대 익스텐션</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">아이오와 주립대학교</a></p>"
         },
         {
           "title": "반려동물과 사람",
@@ -5825,7 +5829,7 @@
       "sections": [
         {
           "title": "Luce",
-          "html": "<p>Preferisce luce media e sopravvive a lunghi periodi di luce molto scarsa. Il Missouri Botanical Garden suggerisce luce intensa indiretta, evitando il pieno sole; al buio i fusti diventano esili, con foglie molto distanziate. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>Consulta la <a href=\"/it/guides/indoor-plant-light-guide/\">guida alla luce in casa</a>.</p>"
+          "html": "<p>Il filodendro a foglia di cuore cresce bene con luce indiretta da media a intensa e tollera anche l’ombra. Se le nuove foglie spuntano sempre più distanti tra loro, prova un posto più luminoso, al riparo dal sole diretto. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Università della Florida, IFAS</a></p>\n<p>Consulta la <a href=\"/it/guides/indoor-plant-light-guide/\">guida alla luce in casa</a>.</p>"
         },
         {
           "title": "Cosa controllare prima di annaffiare",
@@ -5833,7 +5837,7 @@
         },
         {
           "title": "Substrato e vaso",
-          "html": "<p>Il Missouri Botanical Garden suggerisce un terriccio a base di terra. Usa un vaso con fori di drenaggio e offri alla pianta un cestino sospeso per ricadere oppure un tutore muschiato su cui arrampicarsi. <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>Usa un terriccio leggero e un vaso con fori di drenaggio. Puoi lasciare ricadere i fusti da un vaso sospeso o farli salire su un tutore o un graticcio. <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">Università della Florida, IFAS</a></p>"
         },
         {
           "title": "Umidità e temperatura",
@@ -5849,7 +5853,7 @@
         },
         {
           "title": "Moltiplicazione",
-          "html": "<p>In primavera preleva talee di fusto con almeno un nodo e falle radicare in acqua o substrato umido. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>In primavera preleva una talea di fusto con due nodi. Rimuovi la foglia inferiore e metti quel nodo in acqua o in un substrato umido per talee. Lascia la foglia superiore al di sopra della superficie. <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Università statale dell’Iowa</a></p>"
         },
         {
           "title": "Animali e persone",
@@ -5880,7 +5884,7 @@
       "sections": [
         {
           "title": "光線",
-          "html": "<p>偏好中等光線，也能在很低光下存活很久。Missouri Botanical Garden 建議明亮間接光、避免全日照；過暗時莖會細長，葉距拉大。<a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>\n<p>詳見<a href=\"/zh-hant/guides/indoor-plant-light-guide/\">室內光線指南</a>。</p>"
+          "html": "<p>心葉蔓綠絨適合中等至明亮的散射光，也能耐陰。如果新葉之間的距離越拉越長，可以試著移到更明亮、沒有陽光直射的位置。 <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">佛羅里達大學 IFAS</a></p>\n<p>詳見<a href=\"/zh-hant/guides/indoor-plant-light-guide/\">室內光線指南</a>。</p>"
         },
         {
           "title": "澆水前如何檢查",
@@ -5888,7 +5892,7 @@
         },
         {
           "title": "介質與花盆",
-          "html": "<p>Missouri Botanical Garden 建議以土壤為基礎的盆栽介質。使用有排水孔的盆，可用吊籃讓枝條下垂，或給水苔柱攀爬。<a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>選用質地輕、排水良好的介質，搭配底部有排水孔的盆器。枝條可以從吊盆垂下，也能沿著支柱或格架向上攀爬。 <a href=\"https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/\">佛羅里達大學 IFAS</a></p>"
         },
         {
           "title": "濕度與溫度",
@@ -5904,7 +5908,7 @@
         },
         {
           "title": "繁殖",
-          "html": "<p>春季取至少帶一個節點的莖段，在水中或濕潤介質中生根。<a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611\">Missouri Botanical Garden</a></p>"
+          "html": "<p>春季剪下一段帶有兩個節的莖。摘掉下方的葉片，把那個節放進水裡或濕潤的扦插介質，上方的葉片要留在水面或介質表面之上。 <a href=\"https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/\">NC State Extension</a> · <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">愛荷華州立大學</a></p>"
         },
         {
           "title": "寵物與人",

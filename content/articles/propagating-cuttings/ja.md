@@ -8,7 +8,7 @@
 
 挿し木でできる株は、親株と同じ性質を持ちます。新しい根は通常、節から出るため、少なくとも一つの節と、エネルギーを作るための数枚の葉が必要です。バーモント大学は、節を葉と茎が接するふくらみと説明し、節をいくつか含む長さ約8〜15cmの先端を挿し穂にするよう勧めています。[バーモント大学エクステンション：観葉植物を増やす](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-害虫がいない、しっかりした健康な部分を選びます。茎の挿し木は、比較的新しい成長部分から取ると発根しやすくなります。[ミズーリ植物園：室内植物を増やす](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+害虫のいない元気な茎を選び、節を二つ以上含むように切ります。茎の途中から挿し穂を取るときは、どちらの端が株元に向いていたか覚えておきましょう。 [アイオワ州立大学](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 どの観葉植物も茎の挿し木で増やせるわけではありません。ストレプトカーパス（Streptocarpus）、サンスベリア（Sansevieria）、一部のペペロミアは葉挿しで増やせ、多肉植物の中には葉1枚から発根するものもあります。[RHS：葉挿し](https://www.rhs.org.uk/propagation/leaf-cuttings) 株分けや子株で増やす種類もあります。切る前に、その植物に合う方法を確認しましょう。
 
@@ -28,7 +28,7 @@
 
 清潔なコップや瓶に挿し穂を入れ、葉を取った節が水につかり、葉は水面より上に出るようにします。強く暑い直射日光を避け、明るい場所に置きます。定期的に水を替え、濁りやぬめりが出たら容器を洗います。
 
-水での発根は、ポトス（Epipremnum）、ヒメカズラ、トラデスカンチアなど、多くのつる性・下垂性植物に向いています。利点は、根が育つ様子を見られることです。一方、水中で育った根は水に適応しているため、鉢へ移した際になじみにくいことがあります。[ミズーリ植物園：室内植物を増やす](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+水での発根は、ポトス（Epipremnum）、ヒメカズラ、トラデスカンチアなど、多くのつる性・下垂性植物に向いています。利点は、根が育つ様子を見られることです。一方、水中で育った根は水に適応しているため、鉢へ移した際になじみにくいことがあります。[アイオワ州立大学](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 根が大きく絡まるまで待たず、数cm伸びたら鉢に植えます。根がなじむ最初の数週間は、新しい鉢の用土に軽い湿り気を保ちます。
 
@@ -36,7 +36,7 @@
 
 ## 用土で発根させる
 
-パーライト、バーミキュライト、または培養土にパーライトを混ぜたものなど、軽く水はけのよい挿し木用の培地を使います。ミズーリ植物園は、このような配合が一般的な培養土だけの場合より適しているとしています。[ミズーリ植物園：室内植物を増やす](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+パーライトやバーミキュライトは、茎の周りの湿り気を保ちながら空気の通り道も確保します。鉢植え用の培養土を使うなら、パーライトを混ぜて水はけをよくします。 [アイオワ州立大学](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. 用土を湿らせ、排水穴のある小さな鉢に入れます。
 2. 鉛筆などで穴を作り、葉を取った節が隠れる深さに挿し穂を入れます。

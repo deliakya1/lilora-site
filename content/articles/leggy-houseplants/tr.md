@@ -23,7 +23,7 @@ Saksıyı bir iki haftada bir çeyrek tur çevirmek de bitkinin tek tarafa eğil
 
 ## İkinci adım: geri budama
 
-En iyi zaman, yeni büyüme başlamadan hemen önce, ilkbahar başıdır. Missouri Botanik Bahçesi uzun gövdelerin bir yan dala ya da tomurcuğa kadar kesilmesini anlatıyor; ardından daha aşağıdan yeni sürgünler çıkar ve sağlıklı sürgünler yaklaşık üç hafta içinde görünür. [Missouri Botanik Bahçesi: bir iç mekân bitkisini yenilemek](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+İlkbahar başında, uzayıp incelmiş dalın ucundan aşağı doğru bir yaprak boğumu bul ve hemen üzerinden kes. Büyüme yeniden başladığında kesim yerinin altında yeni bir yan sürgün ara. [Arkansas Üniversitesi (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 Nasıl kesilir:
 

@@ -4,7 +4,7 @@ Kalp yapraklı filodendron, Meksika ve tropik Amerika kökenli, parlak kalp biç
 
 ## Işık
 
-Orta ışığı sever ve çok az ışıkta uzun süre yaşayabilir. Missouri Botanik Bahçesi parlak dolaylı ışık öneriyor ve tam güneşten kaçınmayı söylüyor; ortam fazla karanlıksa gövdeler incelir, yapraklar seyrekleşir. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanik Bahçesi](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Kalp yapraklı filodendron, orta ya da yüksek şiddette dolaylı ışıkta iyi gelişir. Gölgeye de dayanır. Yeni yaprakların arası açılıyorsa doğrudan güneş almayan, daha aydınlık bir yer dene. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Florida Üniversitesi IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 [Işık rehberine](/tr/guides/indoor-plant-light-guide/) bak.
 
@@ -16,7 +16,7 @@ Diğer nem ipuçlarını [sulama rehberi](/tr/guides/watering-houseplants/) anla
 
 ## Harç ve saksı
 
-Missouri Botanik Bahçesi toprak bazlı bir saksı harcı öneriyor. Drenaj delikli bir saksı kullan; sarkan bitkiye asma saksı ya da tırmanacağı bir yosun çubuğu ver. [Missouri Botanik Bahçesi](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Hafif bir saksı harcı ve altında drenaj delikleri olan bir saksı seç. Dalları asılı saksıdan aşağı sarkıtabilir veya tırmanmaları için bir sırık ya da kafes kullanabilirsin. [Florida Üniversitesi IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Nem ve sıcaklık
 
@@ -36,7 +36,7 @@ Bakımı değiştirmeden önce [sararan yaprak kontrollerini](/tr/guides/yellow-
 
 ## Çoğaltma
 
-İlkbaharda en az bir boğumlu gövde çelikleri al ve suda ya da nemli harçta köklendir. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanik Bahçesi](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+İlkbaharda iki boğumlu bir gövde çeliği al. Alt yaprağı çıkar ve o boğumu suya veya nemli köklendirme harcına yerleştir. Üst yaprak yüzeyin üzerinde kalsın. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Iowa Eyalet Üniversitesi](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Evcil hayvanlar ve insanlar
 

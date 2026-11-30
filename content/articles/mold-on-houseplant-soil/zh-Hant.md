@@ -35,7 +35,7 @@
 
 黴本身少傷植物，但背後潮濕環境會。若介質濕而植株萎蔫、葉片由下向上變黃，或莖基部軟，請檢查根；詳見[爛根指南](/zh-hant/guides/root-rot/)。厚真菌層也可能讓表面排斥水，水沿盆邊流走而無法滲入。[UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024) 此時更換表層或整盆新介質，[介質與排水](/zh-hant/guides/potting-mix-and-drainage/)介紹基礎。
 
-鮮黃黏滑的團塊通常是黏菌。Missouri Botanical Garden 指出，它們不是植物寄生者，會自行消失，最多覆蓋悶住小株。[Missouri Botanical Garden: slime molds](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+潮濕樹皮上柔軟的黃色斑塊可能是黏菌。它以樹皮裡的微生物為食，如果蔓延到葉片上，就可能遮住光線。 [威斯康辛大學麥迪遜分校](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## 盆裡的小菇
 

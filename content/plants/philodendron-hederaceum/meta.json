@@ -3,7 +3,7 @@
   "botanicalName": "Philodendron hederaceum",
   "family": "Araceae",
   "published": "2026-10-22",
-  "reviewed": "2026-10-22",
+  "reviewed": "2026-12-01",
   "tags": [
     "lowLight",
     "beginner"
@@ -25,8 +25,12 @@
       "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87797-1"
     },
     {
-      "name": "Missouri Botanical Garden Plant Finder: Philodendron hederaceum",
-      "url": "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611"
+      "name": "University of Florida IFAS · Heartleaf Philodendron",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/"
+    },
+    {
+      "name": "Iowa State University Extension · How to Propagate Houseplants by Stem Tip Cuttings",
+      "url": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings"
     },
     {
       "name": "ASPCA Animal Poison Control Center",

@@ -4,7 +4,7 @@ O filodendro-cordato (*Philodendron hederaceum*) é uma arácea trepadeira do M�
 
 ## Luz
 
-Prefere luz média e sobrevive muito tempo com pouquíssima luz. O Missouri Botanical Garden recomenda luz indireta clara e evitar sol pleno; em lugares escuros demais, os caules ficam finos e as folhas, muito espaçadas. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+O filodendro-cordato cresce bem sob luz indireta de intensidade média a alta e tolera sombra. Se as folhas novas nascerem cada vez mais afastadas, experimente um lugar mais claro, sem sol direto. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Universidade da Flórida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 Veja o [guia de luz](/pt/guides/indoor-plant-light-guide/).
 
@@ -16,7 +16,7 @@ O [guia de rega](/pt/guides/watering-houseplants/) explica outras pistas de umid
 
 ## Substrato e vaso
 
-O Missouri Botanical Garden sugere um substrato à base de terra. Use um vaso com furos e dê à planta um vaso suspenso para pender ou um tutor de musgo para subir. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Use um substrato leve e um vaso com furos de drenagem. Deixe os ramos caírem de um vaso suspenso ou ofereça um tutor ou uma treliça para eles subirem. [Universidade da Flórida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Umidade e temperatura
 
@@ -36,7 +36,7 @@ Leia as [verificações para folhas amarelas](/pt/guides/yellow-houseplant-leave
 
 ## Propagação
 
-Na primavera, faça estacas de caule com pelo menos um nó e enraíze na água ou em substrato úmido. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Na primavera, retire uma estaca de caule com dois nós. Remova a folha de baixo e coloque esse nó na água ou em substrato úmido para enraizamento. Deixe a folha de cima acima da superfície. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Universidade Estadual de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Animais e pessoas
 
