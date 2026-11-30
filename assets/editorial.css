@@ -113,10 +113,18 @@
   margin: 0;
 }
 .article-lead h1,
+.specimen-lead h1,
 .field-heading h1,
 .hub-opening h1 {
   text-wrap: balance;
   overflow-wrap: anywhere;
+}
+.specimen-lead .specimen-header,
+.specimen-lead figcaption,
+.post-card h2,
+.post-card h3 {
+  overflow-wrap: anywhere;
+  hyphens: auto;
 }
 .article-lead .dek,
 .field-heading .dek,
@@ -226,7 +234,7 @@
   .article-lead,
   .specimen-lead,
   .hub-opening {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
   }
   .article-lead .article-heading h1 { font-size: clamp(2rem, 6.3vw, 3rem); margin-block-end: 12px; }
