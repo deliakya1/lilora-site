@@ -12,7 +12,7 @@ Dünger ist Nahrung fürs Wachstum, keine Medizin. Eine Pflanze, die wegen nasse
 
 ## Wann du düngst und wann du aufhörst
 
-Dünge während des aktiven Wachstums. Das Merkblatt der University of Connecticut nennt dafür meist März bis Oktober und rät, im Winter nicht zu düngen, wenn weniger Licht und kühlere Temperaturen viele Pflanzen fast ruhen lassen. [UConn Home and Garden Education Center: Zimmerpflanzen düngen](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Dünge während des aktiven Wachstums. Das Merkblatt der University of Connecticut nennt dafür meist März bis Oktober und rät, im Winter nicht zu düngen, wenn weniger Licht und kühlere Temperaturen viele Pflanzen fast ruhen lassen. [UConn Home and Garden Education Center: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Diese Monate gelten für die Nordhalbkugel. Auf der Südhalbkugel verschiebt sich die Wachstumszeit um etwa sechs Monate. In tropischem Klima oder unter starken Pflanzenlampen können Pflanzen das ganze Jahr wachsen; richte dich nach dem Neuaustrieb, nicht nach dem Kalender.
 
@@ -27,7 +27,7 @@ Manche Pflanzen haben eigene Regeln. Orchideen etwa bekommen in der Regel einen 
 
 ## Wie viel du nimmst
 
-Die Dosierung steht auf der Packung. Nicht schätzen und nicht „einen Schuss mehr“ dazugeben. Die University of Connecticut erklärt, dass viele wasserlösliche Dünger eine monatliche Gabe empfehlen und man dieselbe Gesamtmenge auch in kleineren, stärker verdünnten Portionen häufiger geben kann. [UConn Home and Garden Education Center: Zimmerpflanzen düngen](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Die Dosierung steht auf der Packung. Nicht schätzen und nicht „einen Schuss mehr“ dazugeben. Die University of Connecticut erklärt, dass viele wasserlösliche Dünger eine monatliche Gabe empfehlen und man dieselbe Gesamtmenge auch in kleineren, stärker verdünnten Portionen häufiger geben kann. [UConn Home and Garden Education Center: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Ein einfacher Ablauf:
 
@@ -43,7 +43,7 @@ Langzeitdünger in Form von Granulat oder Stäbchen gibt Nährstoffe über Woche
 
 Dünger löst sich als Salz. Verdunstet Wasser, bleiben die Salze zurück und können sich in der Erde anreichern, manchmal sichtbar als gelbe oder weiße Kruste auf der Oberfläche oder am Topfrand. [University of California: lösliche Salze](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Mögliche Anzeichen sind braune Blattspitzen und -ränder, Welken, verformte Blätter, geschädigte Wurzelspitzen und eben diese weiße Kruste. Sie können auch andere Ursachen haben; betrachte sie deshalb zusammen mit Erde und Wurzeln. [UConn: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Mögliche Anzeichen sind braune Blattspitzen und -ränder, Welken, verformte Blätter, geschädigte Wurzelspitzen und eben diese weiße Kruste. Sie können auch andere Ursachen haben; betrachte sie deshalb zusammen mit Erde und Wurzeln. [UConn: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## So spülst du überschüssige Salze aus
 
@@ -53,7 +53,7 @@ Mögliche Anzeichen sind braune Blattspitzen und -ränder, Welken, verformte Bl�
 4. Vollständig abtropfen lassen, bevor der Topf zurück in den Untersetzer kommt.
 5. Bei starker Salzansammlung stattdessen in frische Erde umtopfen.
 
-Die University of Connecticut empfiehlt, mit viel Wasser durchzuspülen und dabei auf freien Abfluss zu achten, oder in frische Erde umzutopfen. [UConn: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) Danach eine Weile nicht düngen.
+Die University of Connecticut empfiehlt, mit viel Wasser durchzuspülen und dabei auf freien Abfluss zu achten, oder in frische Erde umzutopfen. [UConn: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) Danach eine Weile nicht düngen.
 
 Hat der Topf kein Abzugsloch, ist Durchspülen nicht möglich; siehe [Blumenerde und Drainage](/de/guides/potting-mix-and-drainage/).
 

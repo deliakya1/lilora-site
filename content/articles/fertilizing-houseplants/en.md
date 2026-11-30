@@ -12,7 +12,7 @@ Fertiliser is food for growth, not medicine. A plant that is struggling because 
 
 ## When to feed, and when to stop
 
-Feed during active growth. UConn's fact sheet describes this as usually March to October, and recommends not feeding in winter, when reduced light and cooler temperatures leave many plants nearly inactive. [UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Feed during active growth. UConn's fact sheet describes this as usually March to October, and recommends not feeding in winter, when reduced light and cooler temperatures leave many plants nearly inactive. [UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Those months are for the Northern Hemisphere. In the Southern Hemisphere the growing season shifts by about six months. In tropical climates, or under strong grow lights, plants can keep growing all year; let new growth guide you rather than the calendar.
 
@@ -27,7 +27,7 @@ Some plants have their own rules. Orchids, for example, are usually fed with a s
 
 ## How much to use
 
-The label is the dose. Do not guess and do not add "a bit extra". UConn notes that many water-soluble fertiliser labels suggest a monthly feed, and that you can instead give the same total amount in smaller, more diluted doses more often. [UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+The label is the dose. Do not guess and do not add "a bit extra". UConn notes that many water-soluble fertiliser labels suggest a monthly feed, and that you can instead give the same total amount in smaller, more diluted doses more often. [UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 A simple routine:
 
@@ -43,7 +43,7 @@ Slow-release granules or sticks release nutrients over weeks or months. Follow t
 
 Fertiliser dissolves as salts. When water evaporates, those salts stay behind and can build up in the mix, sometimes as a yellow or white crust on the surface or the rim of the pot. [University of California: soluble salts](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Possible signs include browning leaf tips and edges, wilting, poorly formed leaves, damaged root tips and that white crust. These can also come from other causes, so read them together with the mix and roots. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Possible signs include browning leaf tips and edges, wilting, poorly formed leaves, damaged root tips and that white crust. These can also come from other causes, so read them together with the mix and roots. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## How to flush out excess salts
 
@@ -53,7 +53,7 @@ Possible signs include browning leaf tips and edges, wilting, poorly formed leav
 4. Let it drain completely before returning it to its saucer.
 5. If the salt build-up is heavy, repot into fresh mix instead.
 
-UConn suggests leaching with plenty of water, making sure it drains freely, or repotting into fresh mix. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) Pause feeding for a while afterwards.
+UConn suggests leaching with plenty of water, making sure it drains freely, or repotting into fresh mix. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) Pause feeding for a while afterwards.
 
 If the pot has no drainage hole, flushing is not possible; see [potting mix and drainage](/guides/potting-mix-and-drainage/).
 

@@ -12,7 +12,7 @@ Il fertilizzante sostiene la crescita, non è una medicina. Non salva una pianta
 
 ## Quando concimare e quando interrompere
 
-Concima durante la crescita attiva. La scheda UConn indica generalmente il periodo da marzo a ottobre e raccomanda di non concimare in inverno, quando minore luce e temperature più basse rendono molte piante quasi inattive. [UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Concima durante la crescita attiva. La scheda UConn indica generalmente il periodo da marzo a ottobre e raccomanda di non concimare in inverno, quando minore luce e temperature più basse rendono molte piante quasi inattive. [UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Questi mesi si riferiscono all’emisfero nord. Nell’emisfero sud la stagione di crescita si sposta di circa sei mesi. Nei climi tropicali o sotto lampade intense le piante possono crescere tutto l’anno: lascia che ti guidi la nuova crescita, non il calendario.
 
@@ -27,7 +27,7 @@ Alcune piante hanno esigenze particolari. Le orchidee, per esempio, vengono di s
 
 ## Quanto usarne
 
-La dose è quella in etichetta. Non stimarla a occhio e non aggiungerne “un po’ di più”. UConn osserva che molte etichette di fertilizzanti idrosolubili suggeriscono una somministrazione mensile; in alternativa si può distribuire la stessa quantità totale in dosi più piccole e diluite, più spesso. [UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+La dose è quella in etichetta. Non stimarla a occhio e non aggiungerne “un po’ di più”. UConn osserva che molte etichette di fertilizzanti idrosolubili suggeriscono una somministrazione mensile; in alternativa si può distribuire la stessa quantità totale in dosi più piccole e diluite, più spesso. [UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Una routine semplice:
 
@@ -43,7 +43,7 @@ Granuli o bastoncini a lenta cessione rilasciano nutrienti per settimane o mesi.
 
 Il fertilizzante si dissolve sotto forma di sali. Quando l’acqua evapora, i sali restano e possono accumularsi, a volte come una crosta gialla o bianca sulla superficie o sul bordo del vaso. [University of California: soluble salts](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Possibili segnali sono punte e margini marroni, appassimento, foglie malformate, estremità radicali danneggiate e la crosta bianca. Possono dipendere anche da altre cause: interpretali insieme alle condizioni di substrato e radici. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Possibili segnali sono punte e margini marroni, appassimento, foglie malformate, estremità radicali danneggiate e la crosta bianca. Possono dipendere anche da altre cause: interpretali insieme alle condizioni di substrato e radici. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## Come eliminare i sali in eccesso
 
@@ -53,7 +53,7 @@ Possibili segnali sono punte e margini marroni, appassimento, foglie malformate,
 4. Lascia scolare completamente prima di rimetterlo sul sottovaso.
 5. Se l’accumulo è consistente, rinvasa invece in substrato nuovo.
 
-UConn suggerisce il lavaggio con molta acqua, assicurando un drenaggio libero, oppure il rinvaso in substrato nuovo. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) In seguito sospendi per un po’ la concimazione.
+UConn suggerisce il lavaggio con molta acqua, assicurando un drenaggio libero, oppure il rinvaso in substrato nuovo. [UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) In seguito sospendi per un po’ la concimazione.
 
 Se il vaso non ha un foro di drenaggio, il lavaggio non è possibile; consulta [substrato e drenaggio](/it/guides/potting-mix-and-drainage/).
 

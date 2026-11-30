@@ -19,7 +19,7 @@ Las plantas que han pasado el verano con mucha luz exterior notan la habitación
 5. **Despeja el paso del calor.** Antes de encender la calefacción, mira dónde están radiadores, estufas y rejillas y aparta el follaje de su corriente.
 6. **Anota el cambio.** Apunta dónde queda cada planta, para poder relacionar más tarde un problema con el cambio de sitio.
 7. **Prepárate para regar menos.** En otoño las plantas crecen más despacio dentro y suelen necesitar menos agua; sigue comprobando el sustrato antes de cada riego. [Illinois Extension: pasar las plantas al interior](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Reduce el abono.** La mayoría de las plantas de interior no se abonan en invierno. [UConn Home and Garden Education Center: abonar plantas de interior](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Reduce el abono.** La mayoría de las plantas de interior no se abonan en invierno. [UConn Home and Garden Education Center: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Deja los trasplantes para la primavera,** salvo que una planta tenga un problema de raíces que no pueda esperar.
 
 ## Qué vigilar las primeras semanas

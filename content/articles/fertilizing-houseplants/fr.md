@@ -12,7 +12,7 @@ L’engrais nourrit la croissance ; ce n’est pas un médicament. Une plante qu
 
 ## Quand nourrir, et quand s’arrêter
 
-Fertilisez pendant la croissance active. La fiche de l’université du Connecticut situe cette période en général de mars à octobre et conseille de ne pas fertiliser en hiver, quand moins de lumière et des températures plus fraîches mettent beaucoup de plantes presque au repos. [UConn Home and Garden Education Center : fertiliser les plantes d’intérieur](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Fertilisez pendant la croissance active. La fiche de l’université du Connecticut situe cette période en général de mars à octobre et conseille de ne pas fertiliser en hiver, quand moins de lumière et des températures plus fraîches mettent beaucoup de plantes presque au repos. [UConn Home and Garden Education Center : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Ces mois valent pour l’hémisphère Nord. Dans l’hémisphère Sud, la saison de croissance est décalée d’environ six mois. Sous climat tropical, ou sous des lampes de culture puissantes, les plantes peuvent pousser toute l’année : fiez-vous aux nouvelles pousses plutôt qu’au calendrier.
 
@@ -27,7 +27,7 @@ Certaines plantes ont leurs propres règles. Les orchidées, par exemple, reçoi
 
 ## Quelle quantité
 
-La dose, c’est celle de l’étiquette. Pas d’estimation à l’œil, pas de « petit supplément ». L’université du Connecticut explique que beaucoup d’engrais solubles préconisent un apport mensuel et qu’on peut répartir la même quantité totale en doses plus petites et plus diluées, plus fréquentes. [UConn Home and Garden Education Center : fertiliser les plantes d’intérieur](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+La dose, c’est celle de l’étiquette. Pas d’estimation à l’œil, pas de « petit supplément ». L’université du Connecticut explique que beaucoup d’engrais solubles préconisent un apport mensuel et qu’on peut répartir la même quantité totale en doses plus petites et plus diluées, plus fréquentes. [UConn Home and Garden Education Center : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Une routine simple :
 
@@ -43,7 +43,7 @@ Les engrais à libération lente en granulés ou en bâtonnets diffusent les nut
 
 L’engrais se dissout sous forme de sels. Quand l’eau s’évapore, ces sels restent et peuvent s’accumuler dans le substrat, parfois sous la forme d’une croûte jaune ou blanche en surface ou sur le bord du pot. [University of California : sels solubles](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Parmi les signes possibles : pointes et bords des feuilles bruns, flétrissement, feuilles mal formées, extrémités des racines abîmées et cette croûte blanche. Ils peuvent aussi avoir d’autres causes ; interprétez-les avec le substrat et les racines. [UConn : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Parmi les signes possibles : pointes et bords des feuilles bruns, flétrissement, feuilles mal formées, extrémités des racines abîmées et cette croûte blanche. Ils peuvent aussi avoir d’autres causes ; interprétez-les avec le substrat et les racines. [UConn : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## Comment rincer l’excès de sels
 
@@ -53,7 +53,7 @@ Parmi les signes possibles : pointes et bords des feuilles bruns, flétrissement
 4. Laissez égoutter complètement avant de remettre la plante dans sa soucoupe.
 5. Si l’accumulation de sels est importante, rempotez plutôt dans un substrat neuf.
 
-L’université du Connecticut propose de rincer avec beaucoup d’eau, en veillant à ce qu’elle s’écoule librement, ou de rempoter dans un substrat neuf. [UConn : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) Faites ensuite une pause dans les apports.
+L’université du Connecticut propose de rincer avec beaucoup d’eau, en veillant à ce qu’elle s’écoule librement, ou de rempoter dans un substrat neuf. [UConn : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) Faites ensuite une pause dans les apports.
 
 Si le pot n’a pas de trou de drainage, le rinçage est impossible ; voir [substrat et drainage](/fr/guides/potting-mix-and-drainage/).
 

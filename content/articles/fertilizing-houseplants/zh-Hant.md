@@ -12,7 +12,7 @@
 
 ## 何時施肥，何時停
 
-積極生長時施肥。UConn 資料通常指三月至十月，並建議冬季不施；低光和較低溫使許多植物近乎停止活動。[UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+積極生長時施肥。UConn 資料通常指三月至十月，並建議冬季不施；低光和較低溫使許多植物近乎停止活動。[UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 這些月份適用北半球；南半球生長季約錯開半年。熱帶或強植物燈下，植物可能全年生長，應看新生長，不只看日曆。
 
@@ -27,7 +27,7 @@
 
 ## 用多少
 
-標籤就是劑量依據。不要猜，也不要「再多一點」。UConn 指出，許多水溶肥標籤建議每月施用，也可把同樣總量分成更稀、更小的份量，較常施用。[UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+標籤就是劑量依據。不要猜，也不要「再多一點」。UConn 指出，許多水溶肥標籤建議每月施用，也可把同樣總量分成更稀、更小的份量，較常施用。[UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 簡單流程：
 
@@ -43,7 +43,7 @@
 
 肥料以鹽的形式溶解。水蒸發後鹽留下，可能在介質中累積，有時在表面或盆緣形成黃白硬殼。[University of California: soluble salts](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-可能症狀包括葉尖葉緣變褐、萎蔫、葉片發育不良、根尖受損和白殼。但其他原因也會造成，應連同介質與根判斷。[UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+可能症狀包括葉尖葉緣變褐、萎蔫、葉片發育不良、根尖受損和白殼。但其他原因也會造成，應連同介質與根判斷。[UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## 如何沖掉多餘鹽分
 
@@ -53,7 +53,7 @@
 4. 完全瀝乾才放回托盤。
 5. 鹽分累積嚴重時，改換新介質。
 
-UConn 建議大量淋洗並確保排水順暢，或換新介質。[UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) 之後暫停施肥一段時間。
+UConn 建議大量淋洗並確保排水順暢，或換新介質。[UConn: houseplant fertilization](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) 之後暫停施肥一段時間。
 
 沒有排水孔就無法沖洗；詳見[介質與排水](/zh-hant/guides/potting-mix-and-drainage/)。
 

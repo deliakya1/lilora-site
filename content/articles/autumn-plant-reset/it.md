@@ -19,7 +19,7 @@ Le piante che hanno passato l’estate nella luce intensa all’aperto troverann
 5. **Libera le zone del riscaldamento.** Prima di accenderlo, verifica dove si trovano termosifoni, stufe e bocchette e tieni il fogliame fuori dai loro flussi d’aria.
 6. **Annota i cambiamenti.** Scrivi dove si trova ora ogni pianta, per poter collegare eventuali problemi successivi allo spostamento.
 7. **Prevedi annaffiature meno frequenti.** In autunno la crescita in casa rallenta e in genere le piante richiedono meno acqua; continua a controllare il substrato prima di ogni annaffiatura. [Illinois Extension: moving houseplants indoors](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Riduci la concimazione.** La maggior parte delle piante da appartamento non va concimata durante l’inverno. [UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Riduci la concimazione.** La maggior parte delle piante da appartamento non va concimata durante l’inverno. [UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Rimanda il rinvaso alla primavera**, salvo problemi alle radici che non possono aspettare.
 
 ## Cosa osservare nelle prime settimane

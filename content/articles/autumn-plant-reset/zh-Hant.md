@@ -19,7 +19,7 @@
 5. **避開熱風路徑。**供暖開始前，確認暖氣、電暖器和出風口的位置，讓葉片遠離氣流。
 6. **記下習慣變動。**記錄每株植物的新位置，之後出問題時才可回溯搬動。
 7. **準備降低澆水頻率。**秋季移入室內後生長變慢，通常需水較少；每次仍先檢查介質。[Illinois Extension: moving houseplants indoors](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **逐步停肥。**大多數室內植物冬季不施肥。[UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **逐步停肥。**大多數室內植物冬季不施肥。[UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **換盆留到春季，**除非根系出了不能等待的問題。
 
 ## 前幾週觀察什麼

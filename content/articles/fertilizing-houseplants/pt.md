@@ -12,7 +12,7 @@ Adubo é alimento para o crescimento, não remédio. Uma planta sofrendo com ra�
 
 ## Quando adubar e quando parar
 
-Adube durante o crescimento ativo. A ficha da Universidade de Connecticut situa esse período, no Hemisfério Norte, mais ou menos de março a outubro, e recomenda não adubar no inverno, quando menos luz e temperaturas mais baixas deixam muitas plantas quase paradas. [UConn Home and Garden Education Center: adubação de plantas de interior](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Adube durante o crescimento ativo. A ficha da Universidade de Connecticut situa esse período, no Hemisfério Norte, mais ou menos de março a outubro, e recomenda não adubar no inverno, quando menos luz e temperaturas mais baixas deixam muitas plantas quase paradas. [UConn Home and Garden Education Center: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 No Hemisfério Sul a estação de crescimento se desloca uns seis meses: em grande parte do Brasil, isso significa adubar mais da primavera ao fim do verão e reduzir no inverno. Em clima tropical, ou sob lâmpadas de cultivo fortes, as plantas podem crescer o ano todo; guie-se pelos brotos novos, não pelo calendário.
 
@@ -27,7 +27,7 @@ Algumas plantas têm regras próprias. Orquídeas, por exemplo, costumam receber
 
 ## Quanto usar
 
-A dose é a do rótulo. Não calcule no olho nem coloque “só um pouquinho a mais”. A Universidade de Connecticut explica que muitos rótulos de adubo solúvel indicam uma aplicação por mês e que dá para dividir a mesma quantidade total em doses menores e mais diluídas, com mais frequência. [UConn Home and Garden Education Center: adubação de plantas de interior](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+A dose é a do rótulo. Não calcule no olho nem coloque “só um pouquinho a mais”. A Universidade de Connecticut explica que muitos rótulos de adubo solúvel indicam uma aplicação por mês e que dá para dividir a mesma quantidade total em doses menores e mais diluídas, com mais frequência. [UConn Home and Garden Education Center: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Uma rotina simples:
 
@@ -43,7 +43,7 @@ Adubos de liberação lenta em grânulos ou bastões liberam nutrientes por sema
 
 O adubo se dissolve na forma de sais. Quando a água evapora, esses sais ficam e podem se acumular no substrato, às vezes como uma crosta amarela ou branca na superfície ou na borda do vaso. [University of California: sais solúveis](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Entre os sinais possíveis estão pontas e bordas das folhas marrons, murcha, folhas malformadas, pontas de raiz danificadas e a crosta branca. Eles também podem ter outras causas, então avalie junto com o substrato e as raízes. [UConn: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Entre os sinais possíveis estão pontas e bordas das folhas marrons, murcha, folhas malformadas, pontas de raiz danificadas e a crosta branca. Eles também podem ter outras causas, então avalie junto com o substrato e as raízes. [UConn: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## Como lavar o excesso de sais
 
@@ -53,7 +53,7 @@ Entre os sinais possíveis estão pontas e bordas das folhas marrons, murcha, fo
 4. Deixe escorrer totalmente antes de voltar para o pratinho.
 5. Se o acúmulo de sais for grande, é melhor trocar o substrato.
 
-A Universidade de Connecticut sugere lavar com bastante água, garantindo que ela escorra livremente, ou trocar o substrato. [UConn: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) Depois, fique um tempo sem adubar.
+A Universidade de Connecticut sugere lavar com bastante água, garantindo que ela escorra livremente, ou trocar o substrato. [UConn: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) Depois, fique um tempo sem adubar.
 
 Se o vaso não tiver furo de drenagem, não dá para lavar; veja [substrato e drenagem](/pt/guides/potting-mix-and-drainage/).
 

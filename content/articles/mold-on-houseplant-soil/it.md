@@ -4,9 +4,9 @@ Uno strato bianco e lanuginoso sul substrato è di solito un fungo innocuo che v
 
 ## Di cosa si tratta
 
-La maggior parte dei funghi che compare sul substrato si nutre di materiale organico morto, come corteccia, fibra di legno e torba, non di radici vive. La guida di University of Florida sui funghi nei vasi spiega che non sono necessariamente dannosi e che la maggior parte dei funghi che produce corpi fruttiferi non è patogena per le piante in vaso. [UF/IFAS: mushrooms commonly encountered in potted plants](https://ask.ifas.ufl.edu/publication/PP377)
+La maggior parte dei funghi che compare sul substrato si nutre di materiale organico morto, come corteccia, fibra di legno e torba, non di radici vive. La guida di University of Florida sui funghi nei vasi spiega che non sono necessariamente dannosi e che la maggior parte dei funghi che produce corpi fruttiferi non è patogena per le piante in vaso. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 
-La stessa guida elenca le condizioni favorevoli: molta acqua, umidità elevata, scarso drenaggio, abbondante materia organica, poca luce e calore. L’eccesso di annaffiature può incoraggiarne la crescita. [UF/IFAS: mushrooms commonly encountered in potted plants](https://ask.ifas.ufl.edu/publication/PP377)
+La stessa guida elenca le condizioni favorevoli: molta acqua, umidità elevata, scarso drenaggio, abbondante materia organica, poca luce e calore. L’eccesso di annaffiature può incoraggiarne la crescita. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 
 ## Muffa o crosta di sali?
 
@@ -26,26 +26,26 @@ Se gli indizi fanno pensare a un accumulo di sali, controlla che l’acqua possa
 
 1. Rimuovi lo strato con un cucchiaio e gettalo. Se è colpito più di uno strato sottile, sostituisci i primi 1–2 cm con substrato nuovo.
 2. Lascia asciugare la parte superiore prima di annaffiare di nuovo. Iowa State osserva che la muffa può indicare umidità eccessiva e raccomanda di lasciare asciugare in parte tra le annaffiature. [Iowa State University Extension: mould on peat pots](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
-3. Dai al vaso più luce e aria. University of Florida suggerisce di smuovere la superficie per farla asciugare e spostare i vasi in un luogo meno umido o più fresco. [UF/IFAS: mushrooms commonly encountered in potted plants](https://ask.ifas.ufl.edu/publication/PP377)
+3. Dai al vaso più luce e aria. University of Florida suggerisce di smuovere la superficie per farla asciugare e spostare i vasi in un luogo meno umido o più fresco. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 4. Svuota il sottovaso dopo l’annaffiatura e verifica che il foro di drenaggio sia libero.
 
 La guida [annaffiare senza un calendario rigido](/it/guides/watering-houseplants/) aiuta a capire quando il substrato richiede realmente acqua.
 
 ## Quando non è soltanto estetica
 
-La muffa in sé raramente danneggia la pianta, ma le condizioni umide che la favoriscono possono farlo. Se la pianta appassisce nel substrato bagnato, ingiallisce dal basso o ha la base del fusto molle, controlla le radici; leggi [il marciume radicale](/it/guides/root-rot/). Un tappeto fungino spesso può anche rendere idrorepellente la superficie, facendo scorrere l’acqua lungo i lati anziché assorbirla. [UF/IFAS: mushrooms commonly encountered in potted plants](https://ask.ifas.ufl.edu/publication/PP377) In quel caso sostituisci lo strato superiore o rinvasa in substrato nuovo; [substrato e drenaggio](/it/guides/potting-mix-and-drainage/) ne spiega le basi.
+La muffa in sé raramente danneggia la pianta, ma le condizioni umide che la favoriscono possono farlo. Se la pianta appassisce nel substrato bagnato, ingiallisce dal basso o ha la base del fusto molle, controlla le radici; leggi [il marciume radicale](/it/guides/root-rot/). Un tappeto fungino spesso può anche rendere idrorepellente la superficie, facendo scorrere l’acqua lungo i lati anziché assorbirla. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024) In quel caso sostituisci lo strato superiore o rinvasa in substrato nuovo; [substrato e drenaggio](/it/guides/potting-mix-and-drainage/) ne spiega le basi.
 
 Le masse viscide giallo acceso sono generalmente mixomiceti. Il Missouri Botanical Garden osserva che non sono parassiti delle piante e scompaiono da soli; al massimo possono ricoprire e soffocare piante piccole. [Missouri Botanical Garden: slime molds](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
 
 ## Piccoli funghi nel vaso
 
-Dopo un periodo umido possono spuntare piccoli funghi. Raccoglili e gettali, soprattutto se bambini o animali possono raggiungerli. Toccarli non è pericoloso, ma i funghi sconosciuti non vanno mai mangiati e alcune specie presenti nei vasi sono velenose. [UF/IFAS: mushrooms commonly encountered in potted plants](https://ask.ifas.ufl.edu/publication/PP377)
+Dopo un periodo umido possono spuntare piccoli funghi. Raccoglili e gettali, soprattutto se bambini o animali possono raggiungerli. Toccarli non è pericoloso, ma i funghi sconosciuti non vanno mai mangiati e alcune specie presenti nei vasi sono velenose. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 
 ## Domande frequenti
 
 ### Devo usare un fungicida?
 
-Di solito no. Superficie più asciutta e migliore aerazione risolvono la maggior parte dei casi. University of Florida consiglia di rivolgersi al servizio locale di divulgazione prima di usare fungicidi. [UF/IFAS: mushrooms commonly encountered in potted plants](https://ask.ifas.ufl.edu/publication/PP377)
+Di solito no. Superficie più asciutta e migliore aerazione risolvono la maggior parte dei casi. University of Florida consiglia di rivolgersi al servizio locale di divulgazione prima di usare fungicidi. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 
 ### La cannella sul terriccio aiuta?
 

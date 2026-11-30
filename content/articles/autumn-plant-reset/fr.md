@@ -19,7 +19,7 @@ Les plantes qui ont profité de la forte lumière extérieure trouvent une pièc
 5. **Dégagez le passage de la chaleur.** Avant de rallumer le chauffage, repérez radiateurs, chauffages d’appoint et bouches d’aération, et tenez le feuillage hors de leur souffle.
 6. **Notez le changement.** Écrivez où se trouve désormais chaque plante, pour relier plus tard un problème à un déplacement.
 7. **Préparez-vous à arroser moins souvent.** À l’automne, les plantes poussent plus lentement à l’intérieur et ont en général besoin de moins d’eau ; continuez à vérifier le substrat avant chaque arrosage. [Illinois Extension : rentrer les plantes d’intérieur](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Diminuez l’engrais.** La plupart des plantes d’intérieur ne sont pas nourries en hiver. [UConn Home and Garden Education Center : fertiliser les plantes d’intérieur](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Diminuez l’engrais.** La plupart des plantes d’intérieur ne sont pas nourries en hiver. [UConn Home and Garden Education Center : fertiliser les plantes d’intérieur](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Gardez le rempotage pour le printemps,** sauf si une plante a un problème de racines qui ne peut pas attendre.
 
 ## Ce qu’il faut surveiller les premières semaines
