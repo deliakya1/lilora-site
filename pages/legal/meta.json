@@ -38,5 +38,9 @@
   "zh-Hant": {
     "title": "法律聲明",
     "description": "Lilora 網站的發行者、聯絡方式及託管資訊：了解網站由誰負責、使用哪些服務，以及相關法律聲明與隱私資訊。"
+  },
+  "fieldImage": {
+    "key": "plant-notebook",
+    "size": "compact"
   }
 }

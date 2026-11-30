@@ -12,7 +12,7 @@ El abono es alimento para crecer, no una medicina. A una planta que sufre por ra
 
 ## Cuándo abonar y cuándo parar
 
-Abona durante el crecimiento activo. La ficha de la Universidad de Connecticut lo sitúa normalmente entre marzo y octubre y recomienda no abonar en invierno, cuando la menor luz y el fresco dejan muchas plantas casi en reposo. [UConn Home and Garden Education Center: abonar plantas de interior](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Abona durante el crecimiento activo. La ficha de la Universidad de Connecticut lo sitúa normalmente entre marzo y octubre y recomienda no abonar en invierno, cuando la menor luz y el fresco dejan muchas plantas casi en reposo. [UConn Home and Garden Education Center: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Esos meses son del hemisferio norte. En el hemisferio sur la temporada de crecimiento se desplaza unos seis meses. En climas tropicales o bajo lámparas de cultivo potentes, las plantas pueden crecer todo el año; guíate por los brotes nuevos, no por el calendario.
 
@@ -27,7 +27,7 @@ Algunas plantas tienen sus propias reglas. Las orquídeas, por ejemplo, suelen a
 
 ## Cuánto usar
 
-La dosis es la de la etiqueta. No la calcules a ojo ni añadas «un poquito más». La Universidad de Connecticut explica que muchas etiquetas de abonos solubles proponen un aporte mensual y que puedes repartir esa misma cantidad total en dosis más pequeñas y diluidas, con más frecuencia. [UConn Home and Garden Education Center: abonar plantas de interior](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+La dosis es la de la etiqueta. No la calcules a ojo ni añadas «un poquito más». La Universidad de Connecticut explica que muchas etiquetas de abonos solubles proponen un aporte mensual y que puedes repartir esa misma cantidad total en dosis más pequeñas y diluidas, con más frecuencia. [UConn Home and Garden Education Center: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Una rutina sencilla:
 
@@ -43,7 +43,7 @@ Los abonos de liberación lenta en gránulos o barritas liberan nutrientes duran
 
 El abono se disuelve en forma de sales. Cuando el agua se evapora, esas sales se quedan y pueden acumularse en el sustrato, a veces como una costra amarilla o blanca en la superficie o en el borde de la maceta. [University of California: sales solubles](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Entre las señales posibles están las puntas y bordes de las hojas marrones, el marchitamiento, hojas mal formadas, puntas de raíz dañadas y esa costra blanca. También pueden tener otras causas, así que valóralas junto con el sustrato y las raíces. [UConn: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Entre las señales posibles están las puntas y bordes de las hojas marrones, el marchitamiento, hojas mal formadas, puntas de raíz dañadas y esa costra blanca. También pueden tener otras causas, así que valóralas junto con el sustrato y las raíces. [UConn: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## Cómo lavar el exceso de sales
 
@@ -53,7 +53,7 @@ Entre las señales posibles están las puntas y bordes de las hojas marrones, el
 4. Deja que escurra por completo antes de volver a ponerla en su plato.
 5. Si la acumulación de sales es fuerte, mejor trasplanta con sustrato nuevo.
 
-La Universidad de Connecticut propone lavar con abundante agua, asegurándote de que drene bien, o trasplantar con sustrato nuevo. [UConn: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) Después, deja de abonar durante un tiempo.
+La Universidad de Connecticut propone lavar con abundante agua, asegurándote de que drene bien, o trasplantar con sustrato nuevo. [UConn: abonar plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) Después, deja de abonar durante un tiempo.
 
 Si la maceta no tiene agujero de drenaje, no se puede lavar; consulta [sustrato y drenaje](/es/guides/potting-mix-and-drainage/).
 

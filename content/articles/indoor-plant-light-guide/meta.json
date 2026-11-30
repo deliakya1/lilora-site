@@ -23,9 +23,9 @@
     }
   ],
   "related": [
+    "low-light-houseplants",
     "watering-houseplants",
-    "yellow-houseplant-leaves",
-    "when-to-repot-houseplants"
+    "yellow-houseplant-leaves"
   ],
   "plants": [
     "dracaena-trifasciata",
@@ -65,5 +65,6 @@
   },
   "zh-Hant": {
     "description": "依葉片實際受光選位置：了解直射光、明亮間接光與低光，觀察窗向、遮蔭和季節，必要時評估植物燈。"
-  }
+  },
+  "fieldImage": "window-light"
 }

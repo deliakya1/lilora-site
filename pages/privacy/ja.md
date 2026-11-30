@@ -1,4 +1,4 @@
-<section class="document-heading wrap"><p class="eyebrow">LILORA / プライバシー</p><h1>プライバシーポリシー</h1><p class="intro">Liloraにおける利用者情報の取り扱い。</p></section><article class="document wrap"><p><time datetime="2026-12-01">2026-12-01</time></p>
+<section class="document-heading wrap field-heading compact-heading"><div><h1>プライバシーポリシー</h1><p class="intro">Liloraにおける利用者情報の取り扱い。</p></div>{{FIELD_IMAGE}}</section><article class="document wrap"><p><time datetime="2026-12-01">2026-12-01</time></p>
 <section aria-labelledby="summary"><h2 id="summary">概要</h2>
 <ul><li>アカウントなしで、端末内にゲストの植物ノートを保存できます。</li><li>アカウントにはメールアドレスが必要です。世帯の記録は、そのメンバーだけと共有されます。</li><li>写真と写真識別は任意です。識別では、続行を選んだ後に、メタデータを取り除いた写真をフランスのPl@ntNetへ送ります。</li><li>購入はAppleが処理します。私たちが受け取るのは取引記録であり、決済カードの詳細ではありません。</li><li>サインイン用メールにはResendを使います。一部の提供事業者は、トルコおよびEUの外でデータを処理します。</li><li>ウェブサイトのアクセス解析は、許可するまでオフのままです。許可は取り消せます。</li><li>設定からアカウントを削除でき、プライバシーに関する権利の行使について私たちに連絡できます。</li><li>ウェブサイトのお問い合わせフォームから送信されたメッセージは、12か月保存した後、自動的に削除します。</li></ul></section>
 <section aria-labelledby="controller"><h2 id="controller">責任を負う者</h2>

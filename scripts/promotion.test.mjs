@@ -41,7 +41,12 @@ test("All offline QR SVGs decode to stable, language-matched URLs with four-modu
           () =>
             document.images[0].complete && document.images[0].naturalWidth > 0,
         );
-        const png = PNG.sync.read(await page.screenshot());
+        const qrImage = page.locator('img');
+        await qrImage.evaluate(async image => {
+          await image.decode();
+          await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        });
+        const png = PNG.sync.read(await qrImage.screenshot());
         const result = jsQR(
           new Uint8ClampedArray(png.data),
           png.width,

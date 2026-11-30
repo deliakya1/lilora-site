@@ -19,7 +19,7 @@ Plantas que passaram meses sob a luz forte de fora estranham um cômodo bem mais
 5. **Libere o caminho do calor ou do ar-condicionado.** Veja onde ficam aquecedores e saídas de ar e mantenha as folhas fora do fluxo.
 6. **Anote a mudança.** Registre onde cada planta ficou, para depois relacionar um problema à mudança de lugar.
 7. **Prepare-se para regar menos.** No outono as plantas crescem mais devagar dentro de casa e costumam precisar de menos água; continue verificando o substrato antes de cada rega. [Illinois Extension: levando as plantas para dentro](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Diminua o adubo.** A maioria das plantas de interior não é adubada no inverno. [UConn Home and Garden Education Center: adubação de plantas de interior](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Diminua o adubo.** A maioria das plantas de interior não é adubada no inverno. [UConn Home and Garden Education Center: adubação de plantas de interior](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Deixe a troca de vaso para a primavera,** a não ser que uma planta tenha um problema de raiz que não possa esperar.
 
 ## O que observar nas primeiras semanas

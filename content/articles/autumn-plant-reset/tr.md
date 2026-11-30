@@ -19,7 +19,7 @@ Yazı dışarıdaki parlak ışıkta geçiren bitkiler için oda çok daha karan
 5. **Isının yolunu aç.** Kalorifer yanmadan önce peteklerin, ısıtıcıların ve hava çıkışlarının yerine bak ve yaprakları onların hava akımından uzak tut.
 6. **Düzendeki değişikliği not et.** Her bitkinin şimdi nerede durduğunu yaz; sonradan çıkan bir sorunu bu yer değişikliğine bağlayabilirsin.
 7. **Daha seyrek sulamaya hazırlan.** Sonbaharda içeride büyüme yavaşlar, bitkiler genellikle daha az suya ihtiyaç duyar; her sulamadan önce harcı kontrol etmeyi sürdür. [Illinois Üniversitesi Extension: bitkileri içeri taşımak](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Beslemeyi azalt.** Ev bitkilerinin çoğu kış boyunca beslenmez. [UConn Ev ve Bahçe Eğitim Merkezi: ev bitkilerini gübreleme](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Beslemeyi azalt.** Ev bitkilerinin çoğu kış boyunca beslenmez. [UConn Ev ve Bahçe Eğitim Merkezi: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Saksı değişimini ilkbahara bırak;** bekleyemeyecek bir kök sorunu yoksa.
 
 ## İlk haftalarda nelere dikkat etmeli

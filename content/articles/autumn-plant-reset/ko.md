@@ -19,7 +19,7 @@
 5. **난방 바람의 길을 비우세요.** 난방을 시작하기 전에 라디에이터, 히터, 송풍구의 위치를 확인하고 잎이 바람을 직접 맞지 않게 하세요.
 6. **관리 변화도 적어 두세요.** 식물별 새 위치를 기록하면 나중에 문제가 생겼을 때 이동과 연결해 볼 수 있습니다.
 7. **물주기 간격을 늘릴 준비를 하세요.** 가을 실내에서는 생장이 느려져 대개 물이 덜 필요합니다. 매번 물주기 전에 흙을 확인하세요. [일리노이 익스텐션: 식물 들이기](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **비료를 줄여 가세요.** 대부분의 실내식물은 겨울 동안 비료를 주지 않습니다. [코네티컷 대학교 가정·정원 교육센터: 실내식물 비료](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **비료를 줄여 가세요.** 대부분의 실내식물은 겨울 동안 비료를 주지 않습니다. [코네티컷 대학교 가정·정원 교육센터: 실내식물 비료](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **분갈이는 봄으로 미루세요.** 기다릴 수 없는 뿌리 문제가 있는 경우는 예외입니다.
 
 ## 첫 몇 주에 살펴볼 것

@@ -10,6 +10,7 @@ import {
 import { dirname } from "node:path";
 import { execFileSync } from "node:child_process";
 import { sharedCareDiagram } from "./shared-care-diagram.mjs";
+import { fieldImage, fieldImagePath, fieldFigure } from "./field-images.mjs";
 import { readingMinutes } from "./reading-time.mjs";
 import {
   promotionCopy,
@@ -53,7 +54,7 @@ const plantBrowser = (l) => {
     .filter(([, , list]) => list.length);
   const count = (n) => escape(f.count.replace("{n}", n));
   const plantCard = (p) => `<li class="plant-card" data-tags="${escape((p.tags || []).join(" "))}"><a href="${plantPath(p, l)}"><span class="plant-card-photo"><img src="${p.image}" width="${p.imageWidth}" height="${p.imageHeight}" alt="${escape(p[l].imageAlt || "")}" loading="lazy" decoding="async"></span><span class="plant-card-name">${escape(p[l].title)}</span><em class="plant-card-botanical">${escape(p.botanicalName)}</em>${(p.tags || []).length ? `<span class="plant-card-tags">${p.tags.filter((t) => f.short[t]).map((t) => `<span class="plant-tag plant-tag-${t}">${escape(f.short[t])}</span>`).join("")}</span>` : ""}</a></li>`;
-  return `${finderHubLink(l)}<div class="plant-browser" data-count-template="${escape(f.count)}"><nav class="plant-chips" aria-label="${escape(f.title)}"><a href="#plant-grid" class="plant-chip" data-filter="all" aria-current="true">${escape(f.all)}</a>${groups.map(([id]) => `<a href="#${id}" class="plant-chip" data-filter="${id}">${escape(f.short[id])}</a>`).join("")}</nav>${f.note ? `<p class="plant-note">${f.note}</p>` : ""}<p class="plant-count" aria-live="polite">${count(own.length)}</p><ul class="plant-grid" id="plant-grid">${own.map(plantCard).join("")}</ul>${groups.map(([id, label, list]) => `<section id="${id}" class="plant-filter"><h2>${escape(label)}</h2><ul class="plant-filter-links">${list.map((p) => `<li><a href="${plantPath(p, l)}">${escape(p[l].title)}</a> <em>${escape(p.botanicalName)}</em></li>`).join("")}</ul></section>`).join("")}</div>`;
+  return `<div class="plant-browser" data-count-template="${escape(f.count)}"><nav class="plant-chips" aria-label="${escape(f.title)}"><a href="#plant-grid" class="plant-chip" data-filter="all" aria-current="true">${escape(f.all)}</a>${groups.map(([id]) => `<a href="#${id}" class="plant-chip" data-filter="${id}">${escape(f.short[id])}</a>`).join("")}</nav>${f.note ? `<p class="plant-note">${f.note}</p>` : ""}<p class="plant-count" aria-live="polite">${count(own.length)}</p><ul class="plant-grid" id="plant-grid">${own.map(plantCard).join("")}</ul>${groups.map(([id, label, list]) => `<section id="${id}" class="plant-filter"><h2>${escape(label)}</h2><ul class="plant-filter-links">${list.map((p) => `<li><a href="${plantPath(p, l)}">${escape(p[l].title)}</a> <em>${escape(p.botanicalName)}</em></li>`).join("")}</ul></section>`).join("")}</div>`;
 };
 // Sitemap lastmod comes from the last commit that touched a page's sources, never
 // the build time. Files changed but not yet committed take today's date, which is
@@ -141,7 +142,7 @@ const plantGuides = (l) => {
     .map((slug) => articles.find((x) => x.slug === slug && x[l]))
     .filter(Boolean);
   return picks.length
-    ? `<section class="related wrap"><h2>${locales[l].related}</h2><div class="story-grid">${picks.map((x) => card(x, l)).join("")}</div></section>`
+    ? `<section class="related wrap"><h2>${locales[l].related}</h2><div class="post-grid">${picks.map((x) => postCard(x, l)).join("")}</div></section>`
     : "";
 };
 // Guides name the species profiles that genuinely apply (meta.json "plants"); plant pages list the same pairing in reverse.
@@ -157,7 +158,7 @@ const topicLabels = {
 const guidePlants = (a, l) => {
   const list = (a.plants || []).map((slug) => plants.find((p) => p.slug === slug && p[l])).filter(Boolean);
   return list.length
-    ? `<section class="topic-links"><h2>${topicLabels[l][0]}</h2><ul class="plant-filter-links">${list.map((p) => `<li><a href="${plantPath(p, l)}">${escape(p[l].title)}</a> <em>${escape(p.botanicalName)}</em></li>`).join("")}</ul></section>`
+    ? `<section class="topic-links"><h2>${topicLabels[l][0]}</h2><ul class="profile-tiles">${list.map((p) => `<li><a href="${plantPath(p, l)}"><img src="${p.image}" alt="" width="${p.imageWidth}" height="${p.imageHeight}" loading="lazy" decoding="async"><span>${escape(p[l].title)}<em>${escape(p.botanicalName)}</em></span></a></li>`).join("")}</ul></section>`
     : "";
 };
 const plantTopics = (p, l) => {
@@ -194,16 +195,37 @@ const homeEditorial = (l) => {
 // It shares the clean canonical URL of this language, never the current address with query strings.
 const shareTools = (path, title, t) =>
   `<div class="share-tools" data-share-url="${origin}${path}" data-share-title="${escape(title)}" data-label-share="${escape(t.share)}" data-label-copy="${escape(t.copyLink)}" data-label-copied="${escape(t.linkCopied)}" data-label-failed="${escape(t.copyFailed)}" hidden><button type="button" class="share-button">${escape(t.copyLink)}</button><span class="share-status" role="status" aria-live="polite"></span></div>`;
-// Posts and guides carry a drawn herbarium cover (scripts/covers.mjs) and a topic label.
-const coverOf = (a) =>
-  a.type !== "comparison" && existsSync(`assets/images/covers/${a.slug}.svg`)
-    ? `/assets/images/covers/${a.slug}.svg`
-    : "";
-const topicLabel = (a, t) => (a.type === "post" ? t.blogCategories : t.guideCategories)[a.category] || "";
-const postCard = (a, l, size = "card") => {
-  const c = a[l], t = locales[l], cover = coverOf(a), h = size === "feature" ? "h2" : "h3";
-  return `<article class="post-card post-card-${size}" lang="${htmlLang(l)}"><a href="${articlePath(a, l)}">${cover ? `<span class="post-cover"><img src="${cover}" width="1200" height="675" alt="" aria-hidden="true" ${size === "feature" ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></span>` : ""}<span class="post-meta">${topicLabel(a, t) ? `<span class="post-topic">${escape(topicLabel(a, t))}</span>` : ""}<span>${escape(t.minRead.replace("{n}", readingMinutes(c, l)))}</span></span><${h}>${escape(c.title)}</${h}>${size === "mini" ? "" : `<span class="post-excerpt">${escape(c.description)}</span>`}</a></article>`;
+// Use the article's generated illustration where available, then its drawn cover.
+const coverOf = (article) => {
+  if (article.fieldImage) return fieldImagePath(article.fieldImage);
+  const svg = `/assets/images/covers/${article.slug}.svg`;
+  return article.type !== "comparison" && existsSync(`.${svg}`) ? svg : null;
 };
+const topicLabel = (a, t) => (a.type === "post" ? t.blogCategories : t.guideCategories)[a.category] || "";
+const coverImage = (article, lang, size) => {
+  const placement = size === "feature" ? "lead" : size;
+  if (article.fieldImage) return fieldImage(article.fieldImage, lang, placement, placement === "mini");
+  const cover = coverOf(article);
+  if (!cover) return "";
+  const loading = placement === "lead" ? 'fetchpriority="high"' : 'loading="lazy"';
+  return `<img src="${cover}" width="1200" height="675" alt="" aria-hidden="true" ${loading} decoding="async">`;
+};
+const postCard = (a, l, size = "card") => {
+  const c = a[l], t = locales[l], h = size === "feature" ? "h2" : "h3";
+  const image = coverImage(a, l, size);
+  const topic = topicLabel(a, t);
+  return `<article class="post-card post-card-${size}" lang="${htmlLang(l)}"><a href="${articlePath(a, l)}">${image ? `<span class="post-cover">${image}</span>` : ""}<span class="post-meta">${topic ? `<span class="post-topic">${escape(topic)}</span>` : ""}<span>${escape(t.minRead.replace("{n}", readingMinutes(c, l)))}</span></span><${h}>${escape(c.title)}</${h}>${size === "mini" ? "" : `<span class="post-excerpt">${escape(c.description)}</span>`}</a></article>`;
+};
+const articleFigure = (article, lang) => {
+  const copy = article[lang];
+  if (article.image) {
+    return `<figure class="article-image"><img src="${copy.image || article.image}" width="${article.imageWidth || 553}" height="${article.imageHeight || 1200}" alt="${escape(copy.imageAlt || "")}" fetchpriority="high"><figcaption>${copy.caption || ""}</figcaption></figure>`;
+  }
+  if (article.fieldImage) return fieldFigure(article.fieldImage, lang);
+  const image = coverImage(article, lang, "lead");
+  return image ? `<figure class="post-hero-cover">${image}</figure>` : "";
+};
+
 // "Summarize with" row: plain links that open each assistant with a visible prompt
 // naming the canonical URL. No script, no tracking, nothing hidden in the page.
 const assistants = [
@@ -252,6 +274,7 @@ for (const a of articles)
     if (hasLightCheck) inlineImages.push(lightCheckImage);
     const images = [c.image || a.image || coverOf(a), ...inlineImages].filter(Boolean).map(absolute);
     const sources = [...contentSources("articles", a.slug, l), ...inlineImages.map((image) => image.slice(1))];
+    if (a.fieldImage) sources.push(fieldImagePath(a.fieldImage).slice(1), "content/field-images.json");
     if (hasLightCheck) sources.push("scripts/light-check.mjs", lightCheckCopyPath, "assets/light-check.css", "assets/light-check.js");
     if (hasWateringCheck) sources.push("scripts/watering-check.mjs", wateringCheckCopyPath, "assets/watering-check.css", "assets/watering-check.js");
     const schema = [
@@ -285,7 +308,7 @@ for (const a of articles)
       schema,
       sources,
       images: images,
-      body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p>${checkLink}<p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p>${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</header>${a.image ? `<figure class="article-image"><img src="${c.image || a.image}" width="${a.imageWidth || 553}" height="${a.imageHeight || 1200}" alt="${escape(c.imageAlt || "")}" fetchpriority="high"><figcaption>${c.caption || ""}</figcaption></figure>` : coverOf(a) ? `<figure class="post-hero-cover"><img src="${coverOf(a)}" width="1200" height="675" alt="" aria-hidden="true" fetchpriority="high"></figure>` : ""}<div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${hasWateringCheck ? `<li><a href="#watering-check">${escape(wateringCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${hasWateringCheck ? wateringCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${a.sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
+      body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><div class="article-lead"><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p>${checkLink}<p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p></header>${articleFigure(a, l)}</div><div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${hasWateringCheck ? `<li><a href="#watering-check">${escape(wateringCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${hasWateringCheck ? wateringCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${a.sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}<div class="reading-tools">${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</div>${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
         .map((x) => (coverOf(x) ? postCard(x, l) : card(x, l, "articles", "h3")))
         .join("")}</div></section></div>`,
     });
@@ -327,7 +350,7 @@ for (const a of plants)
           [c.title, path],
         ]),
       ],
-      body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><header class="specimen-header"><p>${escape(a.family)}</p><h1>${escape(c.title)}</h1><p class="botanical-name"><em>${escape(a.botanicalName)}</em></p><p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p></header>${a.image ? `<figure class="article-image plant-image"><img src="${a.image}" width="${a.imageWidth}" height="${a.imageHeight}" alt="${escape(c.imageAlt || "")}" fetchpriority="high"><figcaption>${c.caption || ""}</figcaption></figure>` : ""}<section class="at-a-glance"><h2>${t.atAGlance}</h2><dl>${["light", "watering", "humidity", "temperature", "petSafety", "careLevel"].map((k) => `<div><dt>${t[k]}</dt><dd>${escape(g[k])}${k === "petSafety" && g.petSafetySource ? ` <a href="${escape(g.petSafetySource)}">${t.sources}</a>` : ""}</dd></div>`).join("")}</dl></section><article class="prose">${c.answerHtml}${c.sections.map((s) => `<section><h2>${escape(s.title)}</h2>${s.html}</section>`).join("")}<section id="sources"><h2>${t.sources}</h2><ul>${(a.sources || []).map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a></li>`).join("")}</ul></section>${appNote(l)}</article></div>${plantGuides(l)}${plantTopics(a, l)}`,
+      body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><div class="specimen-lead"><header class="specimen-header"><p>${escape(a.family)}</p><h1>${escape(c.title)}</h1><p class="botanical-name"><em>${escape(a.botanicalName)}</em></p><p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p></header>${a.image ? `<figure class="article-image plant-image"><img src="${a.image}" width="${a.imageWidth}" height="${a.imageHeight}" alt="${escape(c.imageAlt || "")}" fetchpriority="high"><figcaption>${c.caption || ""}</figcaption></figure>` : ""}</div><section class="at-a-glance"><h2>${t.atAGlance}</h2><dl>${["light", "watering", "humidity", "temperature", "petSafety", "careLevel"].map((k) => `<div><dt>${t[k]}</dt><dd>${escape(g[k])}${k === "petSafety" && g.petSafetySource ? ` <a href="${escape(g.petSafetySource)}">${t.sources}</a>` : ""}</dd></div>`).join("")}</dl></section><article class="prose">${c.answerHtml}${c.sections.map((s) => `<section><h2>${escape(s.title)}</h2>${s.html}</section>`).join("")}<section id="sources"><h2>${t.sources}</h2><ul>${(a.sources || []).map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a></li>`).join("")}</ul></section>${appNote(l)}</article></div>${plantGuides(l)}${plantTopics(a, l)}`,
     });
   }
 // One plant-finder page per language; answers are matched in the browser, so no per-answer pages.
@@ -344,7 +367,8 @@ for (const l of finderLanguages) {
     alternates: Object.fromEntries(finderLanguages.map((x) => [x, finderPath(x)])),
     sources: ["scripts/plant-finder.mjs", "assets/plant-finder.js", ...plants.flatMap((p) => contentSources("plants", p.slug, l))],
     schema: [breadcrumbs([[t.home, prefix(l)], [t.plants, prefix(l) + "plants/"], [c.title, path]])],
-    body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><header class="article-heading"><h1>${escape(c.title)}</h1></header>${plantFinder(l, plants, articles, plantFilters[l])}</div>`,
+    images: [absolute(fieldImagePath("low-light-plants"))],
+    body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><header class="article-heading field-heading compact-heading"><h1>${escape(c.title)}</h1>${fieldImage("low-light-plants", l, "compact", true)}</header>${plantFinder(l, plants, articles, plantFilters[l])}</div>`,
   });
 }
 const wateringReminderSources = [
@@ -387,6 +411,7 @@ for (const slug of staticSlugs) {
       ...meta[l],
       alternates,
       sources: [`pages/${slug}/meta.json`, `pages/${slug}/${l}.md`, ...(slug === "home" ? ["pages/home/copy.json", "scripts/home-promotion.mjs"] : [])],
+      images: meta.fieldImage?.size === "document" ? [absolute(fieldImagePath(meta.fieldImage.key))] : [],
       storeRedirect: slug === "download",
       schema:
         slug === "home"
@@ -408,6 +433,9 @@ for (const slug of staticSlugs) {
               ...(slug === "download" ? [mobileApplication(l, origin, meta[l].description)] : []),
             ],
       body: readFileSync(`pages/${slug}/${l}.md`, "utf8")
+        .replace("{{FIELD_IMAGE}}", () => meta.fieldImage.size === "compact"
+          ? fieldImage(meta.fieldImage.key, l, "compact", true)
+          : fieldFigure(meta.fieldImage.key, l, "document"))
         .replace("{{HOME_EDITORIAL}}", () => homeEditorial(l))
         .replace(/\{\{APP_STORE_BADGE:([a-z-]+)\}\}/g, (_, place) => appStoreBadge(l, locales[l], place))
         .replaceAll("{{APP_STORE_URL}}", appStore.url)
@@ -434,7 +462,13 @@ const visualHub = (kind, l, selection, english) => {
   const otherSection = other.length
     ? `<section class="hub-other"><h2>${escape(blog ? t.blogGuidesTitle : t.blogFrom)}</h2>${blog ? `<p>${escape(t.blogGuidesIntro)}</p>` : ""}<ul>${other.sort((a, b) => a[l].title.localeCompare(b[l].title, htmlLang(l))).map((a) => `<li><a href="${articlePath(a, l)}">${escape(a[l].title)}</a></li>`).join("")}</ul><a class="text-link" href="${prefix(l)}${blog ? "guides" : "blog"}/">${escape(blog ? t.guides : t.blog)}</a></section>`
     : "";
-  return `<section class="hub-hero wrap"><div class="hub-hero-intro"><p class="eyebrow">LILORA / ${escape(t[kind])}</p><h1>${escape(t[kind])}</h1><p class="dek">${escape(t.hubDescription[kind])}</p>${starterCheck}${topics.length ? `<nav class="hub-topics" aria-label="${escape(t.blogTopics)}">${topics.map((id) => `<a href="#topic-${id}">${escape(labels[id])}</a>`).join("")}</nav>` : ""}</div>${featured ? `<div class="hub-hero-grid">${postCard(featured, l, "feature")}${side.length ? `<div class="hub-hero-side"><h2>${escape(blog ? t.blogLatest : t.guidesStart)}</h2>${side.map((a) => postCard(a, l, "mini")).join("")}</div>` : ""}</div>` : `<p>${t.empty}</p>`}</section><div class="wrap collection hub-collection">${topics.map((id) => `<section class="hub-section" id="topic-${id}"><h2>${escape(labels[id])}</h2><div class="post-grid">${items.filter((a) => a.category === id).map((a) => postCard(a, l)).join("")}</div></section>`).join("")}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="post-grid">${english.map((a) => postCard(a, "en")).join("")}</div></section>` : ""}${otherSection}${appNote(l)}</div>`;
+  const topicNav = topics.length
+    ? `<nav class="hub-topics" aria-label="${escape(t.blogTopics)}">${topics.map((id) => `<a href="#topic-${id}">${escape(labels[id])}</a>`).join("")}</nav>`
+    : "";
+  const startingPoints = side.length
+    ? `<section class="hub-start"><h2>${escape(blog ? t.blogLatest : t.guidesStart)}</h2><div class="hub-start-list">${side.map((a) => postCard(a, l, "mini")).join("")}</div></section>`
+    : "";
+  return `<section class="hub-hero wrap"><div class="hub-opening"><div class="hub-hero-intro"><h1>${escape(t[kind])}</h1><p class="dek">${escape(t.hubDescription[kind])}</p>${starterCheck}</div>${featured ? postCard(featured, l, "feature") : `<p>${t.empty}</p>`}${topicNav}</div>${startingPoints}</section><div class="wrap collection hub-collection">${topics.map((id) => `<section class="hub-section" id="topic-${id}"><h2>${escape(labels[id])}</h2><div class="post-grid">${items.filter((a) => a.category === id).map((a) => postCard(a, l)).join("")}</div></section>`).join("")}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="post-grid">${english.map((a) => postCard(a, "en")).join("")}</div></section>` : ""}${otherSection}${appNote(l)}</div>`;
 };
 for (const kind of ["guides", "plants", "blog", "compare"])
   for (const l of languages) {
@@ -457,6 +491,9 @@ for (const kind of ["guides", "plants", "blog", "compare"])
     render({
       lang: l,
       path: prefix(l) + kind + "/",
+      images: kind === "plants" || kind === "compare"
+        ? [absolute(fieldImagePath(kind === "plants" ? "low-light-plants" : "plant-notebook"))]
+        : selection.filter((article) => article.fieldImage).map((article) => absolute(coverOf(article))),
       title: t.hubTitles[kind],
       description: t.hubDescription[kind],
       alternates: Object.fromEntries(
@@ -467,7 +504,7 @@ for (const kind of ["guides", "plants", "blog", "compare"])
         ...selection.flatMap((a) => contentSources(kind === "plants" ? "plants" : "articles", a.slug, l)),
       ],
       schema: [breadcrumbs([[t.home, prefix(l)], [t[kind], prefix(l) + kind + "/"]])],
-      body: kind === "blog" || kind === "guides" ? visualHub(kind, l, selection, english) : `<section class="collection-heading wrap"><p class="eyebrow">LILORA / ${escape(title)}</p><h1>${escape(title)}</h1><p class="dek">${escape(t.hubDescription[kind])}</p></section><div class="wrap collection">${kind === "plants" && plantBrowser(l) ? plantBrowser(l) : `<div class="story-grid">${selection.map((a) => card(a, l, kind === "plants" ? "plants" : "articles")).join("")}</div>`}${!selection.length ? `<p>${t.empty}</p>` : ""}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="story-grid">${english.map((a) => card(a, "en", kind === "plants" ? "plants" : "articles")).join("")}</div></section>` : ""}${kind === "compare" && existsSync(`pages/compare/${l}.html`) ? readFileSync(`pages/compare/${l}.html`, "utf8") : ""}${appNote(l)}</div>`,
+      body: kind === "blog" || kind === "guides" ? visualHub(kind, l, selection, english) : `<section class="collection-heading wrap field-heading"><div><h1>${escape(title)}</h1><p class="dek">${escape(t.hubDescription[kind])}</p>${kind === "plants" ? finderHubLink(l) : ""}</div>${fieldFigure(kind === "plants" ? "low-light-plants" : "plant-notebook", l, "document")}</section><div class="wrap collection">${kind === "plants" && plantBrowser(l) ? plantBrowser(l) : `<div class="story-grid">${selection.map((a) => card(a, l, kind === "plants" ? "plants" : "articles")).join("")}</div>`}${!selection.length ? `<p>${t.empty}</p>` : ""}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="story-grid">${english.map((a) => card(a, "en", kind === "plants" ? "plants" : "articles")).join("")}</div></section>` : ""}${kind === "compare" && existsSync(`pages/compare/${l}.html`) ? readFileSync(`pages/compare/${l}.html`, "utf8") : ""}${appNote(l)}</div>`,
     });
   }
 const notFound = {

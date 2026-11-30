@@ -19,7 +19,7 @@ Plants that spent summer in bright outdoor light will find a room much darker. M
 5. **Clear the heat paths.** Check where radiators, heaters and vents are before the heating starts, and keep foliage out of their airflow.
 6. **Note the change in routine.** Write down where each plant now stands, so later problems can be traced to a move.
 7. **Plan to water less often.** Growth slows indoors in autumn, so plants generally need less water; keep checking the mix before each watering. [Illinois Extension: moving houseplants indoors](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Wind down feeding.** Most houseplants are not fed through winter. [UConn Home and Garden Education Center: fertilizing houseplants](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Wind down feeding.** Most houseplants are not fed through winter. [UConn Home and Garden Education Center: fertilizing houseplants](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Leave repotting for spring,** unless a plant has a root problem that cannot wait.
 
 ## What to watch in the first weeks

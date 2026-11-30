@@ -12,7 +12,7 @@
 
 ## 비료를 줄 때와 멈출 때
 
-활발히 자랄 때 비료를 주세요. 코네티컷 대학교(UConn) 자료는 보통 3월부터 10월까지를 이 시기로 설명하며, 빛이 줄고 기온이 낮아져 많은 식물이 거의 자라지 않는 겨울에는 비료를 주지 않도록 권합니다. [UConn 가정·정원 교육 센터: 실내 식물에 비료 주기](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+활발히 자랄 때 비료를 주세요. 코네티컷 대학교(UConn) 자료는 보통 3월부터 10월까지를 이 시기로 설명하며, 빛이 줄고 기온이 낮아져 많은 식물이 거의 자라지 않는 겨울에는 비료를 주지 않도록 권합니다. [UConn 가정·정원 교육 센터: 실내 식물에 비료 주기](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 이 달력은 북반구 기준입니다. 남반구의 생장기는 약 6개월 뒤로 옮겨집니다. 열대 기후나 강한 식물등 아래에서는 일 년 내내 자랄 수 있으므로, 날짜보다 새로 자라는 모습을 기준으로 삼으세요.
 
@@ -27,7 +27,7 @@
 
 ## 얼마나 주어야 할까요?
 
-제품 표시가 사용량의 기준입니다. 눈대중으로 넣거나 ‘조금 더’ 추가하지 마세요. UConn은 수용성 비료 중에는 한 달에 한 번 주도록 표시된 제품이 많으며, 같은 총량을 더 묽고 적은 양으로 나누어 자주 주는 방법도 있다고 설명합니다. [UConn 가정·정원 교육 센터: 실내 식물에 비료 주기](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+제품 표시가 사용량의 기준입니다. 눈대중으로 넣거나 ‘조금 더’ 추가하지 마세요. UConn은 수용성 비료 중에는 한 달에 한 번 주도록 표시된 제품이 많으며, 같은 총량을 더 묽고 적은 양으로 나누어 자주 주는 방법도 있다고 설명합니다. [UConn 가정·정원 교육 센터: 실내 식물에 비료 주기](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 간단한 순서는 다음과 같습니다.
 
@@ -43,7 +43,7 @@
 
 비료는 염류 형태로 녹습니다. 물이 증발해도 염류는 남아서 흙에 쌓일 수 있고, 때로는 흙 표면이나 화분 가장자리에 노란색 또는 흰색 딱지로 나타납니다. [캘리포니아 대학교: 수용성 염류](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-잎 끝과 가장자리가 갈변하거나, 시들거나, 잎이 제대로 형성되지 않거나, 뿌리 끝이 손상되거나, 흰 딱지가 생길 수 있습니다. 다른 원인으로도 생기는 증상이므로 흙과 뿌리 상태를 함께 살피세요. [UConn: 실내 식물 비료 관리](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+잎 끝과 가장자리가 갈변하거나, 시들거나, 잎이 제대로 형성되지 않거나, 뿌리 끝이 손상되거나, 흰 딱지가 생길 수 있습니다. 다른 원인으로도 생기는 증상이므로 흙과 뿌리 상태를 함께 살피세요. [UConn: 실내 식물 비료 관리](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## 쌓인 염류를 씻어 내는 방법
 
@@ -53,7 +53,7 @@
 4. 물이 완전히 빠진 뒤 받침에 다시 놓습니다.
 5. 염류가 많이 쌓였다면 새 흙으로 분갈이합니다.
 
-UConn은 충분한 물을 주어 염류를 씻어 내되 물이 잘 빠지게 하거나, 새 흙으로 분갈이할 것을 권합니다. [UConn: 실내 식물 비료 관리](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) 이후 한동안은 비료를 쉬세요.
+UConn은 충분한 물을 주어 염류를 씻어 내되 물이 잘 빠지게 하거나, 새 흙으로 분갈이할 것을 권합니다. [UConn: 실내 식물 비료 관리](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) 이후 한동안은 비료를 쉬세요.
 
 배수 구멍이 없는 화분에서는 이 방법을 쓸 수 없습니다. [분갈이 흙과 배수](/ko/guides/potting-mix-and-drainage/)를 참고하세요.
 

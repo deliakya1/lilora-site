@@ -12,7 +12,7 @@ Gübre büyüme için besindir, ilaç değildir. Islak kökler, yetersiz ışık
 
 ## Ne zaman beslemeli, ne zaman durmalı
 
-Aktif büyüme döneminde besle. UConn’un bilgi notu bu dönemi genellikle mart–ekim olarak tanımlıyor ve az ışık ile serin sıcaklıkların birçok bitkiyi neredeyse durgun bıraktığı kışın beslememeyi öneriyor. [UConn Ev ve Bahçe Eğitim Merkezi: ev bitkilerini gübreleme](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Aktif büyüme döneminde besle. UConn’un bilgi notu bu dönemi genellikle mart–ekim olarak tanımlıyor ve az ışık ile serin sıcaklıkların birçok bitkiyi neredeyse durgun bıraktığı kışın beslememeyi öneriyor. [UConn Ev ve Bahçe Eğitim Merkezi: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Bu aylar Kuzey Yarımküre içindir. Güney Yarımküre’de büyüme mevsimi yaklaşık altı ay kayar. Tropik iklimlerde veya güçlü bitki lambaları altında bitkiler tüm yıl büyüyebilir; takvime değil yeni sürgünlere bak.
 
@@ -27,7 +27,7 @@ Bazı bitkilerin kendi kuralları vardır. Örneğin orkideler genellikle özel 
 
 ## Ne kadar kullanmalı
 
-Doz etikette yazandır. Tahmin etme, “biraz daha” ekleme. UConn, suda çözünen birçok gübrenin etiketinde aylık besleme önerildiğini, aynı toplam miktarı daha küçük ve daha seyreltik dozlarla daha sık da verebileceğini belirtiyor. [UConn Ev ve Bahçe Eğitim Merkezi: ev bitkilerini gübreleme](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+Doz etikette yazandır. Tahmin etme, “biraz daha” ekleme. UConn, suda çözünen birçok gübrenin etiketinde aylık besleme önerildiğini, aynı toplam miktarı daha küçük ve daha seyreltik dozlarla daha sık da verebileceğini belirtiyor. [UConn Ev ve Bahçe Eğitim Merkezi: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 Basit bir düzen:
 
@@ -43,7 +43,7 @@ Yavaş salınımlı granüller veya çubuklar besinleri haftalar ya da aylar boy
 
 Gübre tuz olarak çözünür. Su buharlaştığında bu tuzlar geride kalır ve harçta birikebilir; bazen harcın yüzeyinde veya saksı ağzında sarı ya da beyaz bir kabuk olarak görünür. [Kaliforniya Üniversitesi: çözünür tuzlar](https://ucanr.edu/blog/stanislaus-sprout/article/leach-your-houseplants-avoid-salt-problems)
 
-Olası belirtiler arasında kahverengileşen yaprak uçları ve kenarları, pörsüme, şekli bozuk yapraklar, hasarlı kök uçları ve o beyaz kabuk var. Bunların başka nedenleri de olabilir; harç ve köklerle birlikte değerlendir. [UConn: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf)
+Olası belirtiler arasında kahverengileşen yaprak uçları ve kenarları, pörsüme, şekli bozuk yapraklar, hasarlı kök uçları ve o beyaz kabuk var. Bunların başka nedenleri de olabilir; harç ve köklerle birlikte değerlendir. [UConn: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 
 ## Biriken tuzları nasıl yıkarsın
 
@@ -53,7 +53,7 @@ Olası belirtiler arasında kahverengileşen yaprak uçları ve kenarları, pör
 4. Tabağına geri koymadan önce tamamen süzülmesini bekle.
 5. Tuz birikimi çok fazlaysa bunun yerine taze harçla yeniden saksıla.
 
-UConn, suyun serbestçe akabildiğinden emin olarak bol suyla yıkamayı ya da taze harçla yeniden saksılamayı öneriyor. [UConn: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/wp-content/uploads/sites/3479/2022/08/Houseplant-Fertilization.pdf) Sonrasında bir süre beslemeye ara ver.
+UConn, suyun serbestçe akabildiğinden emin olarak bol suyla yıkamayı ya da taze harçla yeniden saksılamayı öneriyor. [UConn: ev bitkilerini gübreleme](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/) Sonrasında bir süre beslemeye ara ver.
 
 Saksının drenaj deliği yoksa yıkama yapılamaz; [saksı harcı ve drenaj](/tr/guides/potting-mix-and-drainage/) rehberine bak.
 

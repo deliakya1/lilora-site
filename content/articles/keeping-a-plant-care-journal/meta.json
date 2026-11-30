@@ -60,5 +60,6 @@
   },
   "zh-Hant": {
     "description": "用簡短日期、觀察和行動建立植物照護日誌，記下檢查、澆水與環境變化，並比較紙本及共同照護應用程式。"
-  }
+  },
+  "fieldImage": "plant-notebook"
 }

@@ -4,9 +4,9 @@ Eine weiße, flaumige Schicht auf der Blumenerde ist meist ein harmloser Pilz, d
 
 ## Was es ist
 
-Die meisten Pilze, die auf Blumenerde erscheinen, ernähren sich von abgestorbenem organischem Material wie Rinde, Holzfasern und Torf, nicht von lebenden Wurzeln. Der Leitfaden der University of Florida zu Pilzen in Topfpflanzen sagt, dass diese Pilze Pflanzen nicht unbedingt schaden und dass die meisten Hutpilze keine Krankheitserreger von Topfpflanzen sind. [UF/IFAS: häufige Pilze in Topfpflanzen](https://ask.ifas.ufl.edu/publication/PP377)
+Die meisten Pilze, die auf Blumenerde erscheinen, ernähren sich von abgestorbenem organischem Material wie Rinde, Holzfasern und Torf, nicht von lebenden Wurzeln. Der Leitfaden der University of Florida zu Pilzen in Topfpflanzen sagt, dass diese Pilze Pflanzen nicht unbedingt schaden und dass die meisten Hutpilze keine Krankheitserreger von Topfpflanzen sind. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024)
 
-Derselbe Leitfaden nennt die Bedingungen, die sie begünstigen: viel Nässe, hohe Luftfeuchtigkeit, schlechte Drainage, viel organisches Material, wenig Licht und Wärme. Zu viel Gießen, heißt es dort, kann Pilzwachstum fördern. [UF/IFAS: häufige Pilze in Topfpflanzen](https://ask.ifas.ufl.edu/publication/PP377)
+Derselbe Leitfaden nennt die Bedingungen, die sie begünstigen: viel Nässe, hohe Luftfeuchtigkeit, schlechte Drainage, viel organisches Material, wenig Licht und Wärme. Zu viel Gießen, heißt es dort, kann Pilzwachstum fördern. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024)
 
 ## Schimmel oder Salzkruste?
 
@@ -26,26 +26,26 @@ Deuten die Anzeichen auf Salzablagerungen hin, prüfe vor dem Durchspülen, ob W
 
 1. Kratz die schimmelige Schicht mit einem Löffel ab und wirf sie weg. Wenn mehr als eine dünne Schicht betroffen ist, ersetze die oberen 1–2 cm durch frische Erde.
 2. Lass die obere Erdschicht abtrocknen, bevor du wieder gießt. Die Iowa State University weist darauf hin, dass Schimmel auf zu viel Feuchtigkeit hindeuten kann, und empfiehlt, die Erde zwischen dem Gießen etwas abtrocknen zu lassen. [Iowa State University Extension: Schimmel auf Torftöpfen](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
-3. Gib dem Topf mehr Licht und Luft. Die University of Florida empfiehlt, die Oberfläche aufzulockern, damit sie abtrocknet, und Töpfe drinnen an einen weniger feuchten oder kühleren Platz zu stellen. [UF/IFAS: häufige Pilze in Topfpflanzen](https://ask.ifas.ufl.edu/publication/PP377)
+3. Gib dem Topf mehr Licht und Luft. Die University of Florida empfiehlt, die Oberfläche aufzulockern, damit sie abtrocknet, und Töpfe drinnen an einen weniger feuchten oder kühleren Platz zu stellen. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024)
 4. Leer den Untersetzer nach dem Gießen und prüf, ob das Abzugsloch frei ist.
 
 Unser Ratgeber zum [Gießen von Zimmerpflanzen ohne starren Plan](/de/guides/watering-houseplants/) hilft dir zu entscheiden, wann die Erde wirklich Wasser braucht.
 
 ## Wenn es mehr als ein Schönheitsfehler ist
 
-Der Schimmel selbst schadet der Pflanze selten, die nassen Bedingungen dahinter aber schon. Wenn die Pflanze in nasser Erde welkt, die Blätter von unten nach oben gelb werden oder sich der Stängel am Grund weich anfühlt, prüf die Wurzeln; siehe [Wurzelfäule bei Zimmerpflanzen](/de/guides/root-rot/). Ein dichter Pilzfilz kann außerdem dafür sorgen, dass die Oberfläche Wasser abweist und es an den Topfseiten herunterläuft, statt einzusickern. [UF/IFAS: häufige Pilze in Topfpflanzen](https://ask.ifas.ufl.edu/publication/PP377) Ersetze dann die obere Schicht oder topf in frische Erde um; [Blumenerde und Drainage](/de/guides/potting-mix-and-drainage/) erklärt die Grundlagen.
+Der Schimmel selbst schadet der Pflanze selten, die nassen Bedingungen dahinter aber schon. Wenn die Pflanze in nasser Erde welkt, die Blätter von unten nach oben gelb werden oder sich der Stängel am Grund weich anfühlt, prüf die Wurzeln; siehe [Wurzelfäule bei Zimmerpflanzen](/de/guides/root-rot/). Ein dichter Pilzfilz kann außerdem dafür sorgen, dass die Oberfläche Wasser abweist und es an den Topfseiten herunterläuft, statt einzusickern. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024) Ersetze dann die obere Schicht oder topf in frische Erde um; [Blumenerde und Drainage](/de/guides/potting-mix-and-drainage/) erklärt die Grundlagen.
 
 Leuchtend gelbe, schleimige Klumpen sind meist Schleimpilze. Der Missouri Botanical Garden weist darauf hin, dass sie keine Pflanzenparasiten sind und von selbst verschwinden; schlimmstenfalls ersticken sie kleine Pflanzen. [Missouri Botanical Garden: Schleimpilze](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
 
 ## Kleine Pilze im Topf
 
-Nach einer feuchten Phase tauchen manchmal kleine Pilze auf. Zupf sie heraus und wirf sie weg, besonders wenn Kinder oder Haustiere herankommen. Anfassen ist nicht gefährlich, aber unbekannte Pilze sollten nie gegessen werden, und einige Arten, die in Töpfen vorkommen, sind giftig. [UF/IFAS: häufige Pilze in Topfpflanzen](https://ask.ifas.ufl.edu/publication/PP377)
+Nach einer feuchten Phase tauchen manchmal kleine Pilze auf. Zupf sie heraus und wirf sie weg, besonders wenn Kinder oder Haustiere herankommen. Anfassen ist nicht gefährlich, aber unbekannte Pilze sollten nie gegessen werden, und einige Arten, die in Töpfen vorkommen, sind giftig. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024)
 
 ## Häufige Fragen
 
 ### Soll ich ein Fungizid verwenden?
 
-Meist nicht. Eine trockenere Oberfläche und bessere Luftbewegung lösen die meisten Fälle. Die University of Florida rät, vor dem Einsatz von Fungiziden die örtliche Beratungsstelle zu fragen. [UF/IFAS: häufige Pilze in Topfpflanzen](https://ask.ifas.ufl.edu/publication/PP377)
+Meist nicht. Eine trockenere Oberfläche und bessere Luftbewegung lösen die meisten Fälle. Die University of Florida rät, vor dem Einsatz von Fungiziden die örtliche Beratungsstelle zu fragen. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024)
 
 ### Hilft Zimt auf der Erde?
 

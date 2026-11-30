@@ -405,6 +405,13 @@
       "image": "/assets/brand/share/de-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/de/guides/low-light-houseplants/",
+      "lang": "de",
+      "title": "Drei Zimmerpflanzen für wenig Licht",
+      "description": "Vergleiche Efeutute, Glücksfeder und Bogenhanf für ein Regal, eine breite Ecke oder einen schmalen Platz. Prüfe, wie viel Licht die Blätter erreicht.",
+      "image": "/assets/brand/share/de-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/de/guides/overwatering-vs-underwatering/",
       "lang": "de",
       "title": "Zu viel oder zu wenig gegossen? So erkennst du es, bevor du handelst",
@@ -417,6 +424,13 @@
       "title": "Zimmerpflanzen und Haustiere: was du vor dem Kauf prüfen solltest",
       "description": "Bevor eine Pflanze einzieht: botanischen Namen finden, die ASPCA-Liste prüfen, einen sicheren Platz wählen – und was „ungiftig“ wirklich heißt.",
       "image": "/assets/brand/share/de-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/de/guides/pothos-cuttings-in-water/",
+      "lang": "de",
+      "title": "Efeutute im Wasser vermehren",
+      "description": "Finde den Knoten am Trieb deiner Efeutute, schneide den Steckling und halte seine Blätter über Wasser. So erkennst du den Zeitpunkt zum Eintopfen.",
+      "image": "/assets/brand/share/de-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/de/guides/potting-mix-and-drainage/",
@@ -445,6 +459,13 @@
       "title": "Pflanzenpflege teilen, ohne doppelt zu gießen",
       "description": "Pflanzenpflege mit Partner oder WG teilen: klare Einträge für Prüfen und Gießen, eine einfache Aufteilung und eine Übergabe vor der Reise.",
       "image": "/assets/brand/share/de-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/de/guides/watering-aloe-vera-in-pots/",
+      "lang": "de",
+      "title": "Wann braucht Aloe vera im Topf Wasser?",
+      "description": "Prüfe die Erde bis zum Topfboden, gieße den ganzen Wurzelballen und erkenne, warum eine Aloe vera im kühlen Winterquartier länger feucht bleibt.",
+      "image": "/assets/brand/share/de-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/de/guides/watering-houseplants/",
@@ -818,6 +839,13 @@
       "image": "/assets/brand/share/es-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/es/guides/low-light-houseplants/",
+      "lang": "es",
+      "title": "Tres plantas de interior para espacios con poca luz",
+      "description": "Compara el poto, la zamioculca y la sansevieria para una balda, un rincón ancho o un espacio estrecho. Aprende cuándo ese lugar necesita más luz.",
+      "image": "/assets/brand/share/es-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/es/guides/overwatering-vs-underwatering/",
       "lang": "es",
       "title": "¿Exceso o falta de riego? Cómo saberlo antes de actuar",
@@ -830,6 +858,13 @@
       "title": "Plantas de interior y mascotas: qué comprobar antes de llevar una planta a casa",
       "description": "Antes de llevar una planta a casa, busca su nombre botánico, consulta la lista de la ASPCA y elige un sitio seguro. Qué significa «no tóxica».",
       "image": "/assets/brand/share/es-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/es/guides/pothos-cuttings-in-water/",
+      "lang": "es",
+      "title": "Cómo enraizar un esqueje de poto en agua",
+      "description": "Localiza el nudo del poto, corta el tallo por debajo y deja las hojas fuera del agua. Aprende a reconocer cuándo pasar el esqueje a una maceta.",
+      "image": "/assets/brand/share/es-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/es/guides/potting-mix-and-drainage/",
@@ -858,6 +893,13 @@
       "title": "Compartir el cuidado de las plantas sin regar dos veces",
       "description": "Comparte el cuidado de las plantas en casa: registros claros de comprobación y riego, un reparto sencillo y un relevo práctico antes de viajar.",
       "image": "/assets/brand/share/es-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/es/guides/watering-aloe-vera-in-pots/",
+      "lang": "es",
+      "title": "Cuándo regar el aloe vera en maceta",
+      "description": "Comprueba la humedad en el fondo de la maceta, aprende a mojar todo el cepellón y descubre por qué un aloe vera puede tardar más en secarse en invierno.",
+      "image": "/assets/brand/share/es-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/es/guides/watering-houseplants/",
@@ -1217,6 +1259,13 @@
       "image": "/assets/brand/share/fr-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/fr/guides/low-light-houseplants/",
+      "lang": "fr",
+      "title": "Trois plantes d’intérieur pour un coin peu lumineux",
+      "description": "Comparez pothos, zamioculcas et sansevière pour une étagère, un angle large ou un espace étroit. Vérifiez ensuite la lumière qui atteint les feuilles.",
+      "image": "/assets/brand/share/fr-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/fr/guides/overwatering-vs-underwatering/",
       "lang": "fr",
       "title": "Trop ou pas assez d’eau ? Comment le savoir avant d’agir",
@@ -1229,6 +1278,13 @@
       "title": "Plantes d’intérieur et animaux : ce qu’il faut vérifier avant d’adopter une plante",
       "description": "Avant d’adopter une plante, trouvez son nom botanique, consultez la liste de l’ASPCA et choisissez un endroit sûr. Ce que veut dire « non toxique ».",
       "image": "/assets/brand/share/fr-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/fr/guides/pothos-cuttings-in-water/",
+      "lang": "fr",
+      "title": "Bouturer un pothos dans l’eau",
+      "description": "Repérez le nœud sur une tige de pothos, coupez au bon endroit et gardez les feuilles hors de l’eau. Observez les racines avant de mettre en pot.",
+      "image": "/assets/brand/share/fr-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/fr/guides/potting-mix-and-drainage/",
@@ -1257,6 +1313,13 @@
       "title": "Partager l’entretien des plantes sans arroser deux fois",
       "description": "Partagez l’entretien des plantes à la maison : historique clair des vérifications et arrosages, répartition simple et passation avant un départ.",
       "image": "/assets/brand/share/fr-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/fr/guides/watering-aloe-vera-in-pots/",
+      "lang": "fr",
+      "title": "Quand arroser un aloe vera en pot ?",
+      "description": "Apprenez à vérifier la terre au fond du pot, à arroser toute la motte et à reconnaître un substrat qui reste humide quand la lumière baisse en hiver.",
+      "image": "/assets/brand/share/fr-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/fr/guides/watering-houseplants/",
@@ -1455,6 +1518,13 @@
       "image": "/assets/brand/share/en-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/guides/low-light-houseplants/",
+      "lang": "en",
+      "title": "Low-light houseplants for three different spaces",
+      "description": "Choose between pothos, ZZ plant and snake plant for a dim shelf, a wide corner or a narrow ledge. Learn when the spot itself needs more light.",
+      "image": "/assets/brand/share/en-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/guides/overwatering-vs-underwatering/",
       "lang": "en",
       "title": "Overwatered or underwatered? How to tell before you act",
@@ -1467,6 +1537,13 @@
       "title": "Houseplants and pets: what to check before bringing a plant home",
       "description": "Before a plant comes home, find its botanical name, check the ASPCA list and plan a spot your pet cannot reach. What “non-toxic” really means.",
       "image": "/assets/brand/share/en-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/guides/pothos-cuttings-in-water/",
+      "lang": "en",
+      "title": "How to root a pothos cutting in water",
+      "description": "Find the node on a pothos vine, make the cut in the right place and keep the leaves above water. See when new roots are ready for a small pot.",
+      "image": "/assets/brand/share/en-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/guides/potting-mix-and-drainage/",
@@ -1495,6 +1572,13 @@
       "title": "Share plant care without watering twice",
       "description": "Share plant care with a partner or housemate using clear check and watering records, a simple division of care, and a practical handover before travel.",
       "image": "/assets/brand/share/en-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/guides/watering-aloe-vera-in-pots/",
+      "lang": "en",
+      "title": "When to water aloe vera in a pot",
+      "description": "Check a potted aloe below the dry surface, water the root ball evenly and spot a pot that stays wet too long. Learn what changes beside a winter window.",
+      "image": "/assets/brand/share/en-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/guides/watering-houseplants/",
@@ -1721,6 +1805,13 @@
       "image": "/assets/brand/share/it-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/it/guides/low-light-houseplants/",
+      "lang": "it",
+      "title": "Tre piante da interno adatte a poca luce",
+      "description": "Confronta pothos, zamioculcas e sansevieria per una mensola, un angolo ampio o uno spazio stretto. Verifica quanta luce arriva davvero alle foglie.",
+      "image": "/assets/brand/share/it-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/it/guides/overwatering-vs-underwatering/",
       "lang": "it",
       "title": "Troppa o troppo poca acqua? Controlla prima di agire",
@@ -1733,6 +1824,13 @@
       "title": "Piante e animali: cosa verificare prima dell’acquisto",
       "description": "Verifica il nome botanico e le informazioni ASPCA prima di portare una pianta in una casa con animali. Tossicità, limiti e controlli pratici.",
       "image": "/assets/brand/share/it-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/it/guides/pothos-cuttings-in-water/",
+      "lang": "it",
+      "title": "Come far radicare una talea di pothos in acqua",
+      "description": "Individua il nodo sul tralcio del pothos, taglia nel punto giusto e lascia le foglie fuori dall’acqua. Scopri quando trasferire la talea in vaso.",
+      "image": "/assets/brand/share/it-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/it/guides/potting-mix-and-drainage/",
@@ -1761,6 +1859,13 @@
       "title": "Condividere la cura senza annaffiare due volte",
       "description": "Condividi un solo registro per pianta, distingui controlli e annaffiature e organizza il passaggio di consegne senza ripetere le stesse cure.",
       "image": "/assets/brand/share/it-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/it/guides/watering-aloe-vera-in-pots/",
+      "lang": "it",
+      "title": "Quando annaffiare l’aloe vera in vaso",
+      "description": "Controlla il terriccio sul fondo, bagna tutta la zolla e scopri perché un vaso di aloe vera può rimanere umido più a lungo con la luce invernale.",
+      "image": "/assets/brand/share/it-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/it/guides/watering-houseplants/",
@@ -2120,6 +2225,13 @@
       "image": "/assets/brand/share/ja-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/ja/guides/low-light-houseplants/",
+      "lang": "ja",
+      "title": "光が少ない部屋に合う観葉植物3種",
+      "description": "棚から垂らすポトス、横に広がるザミオクルカス、縦に伸びるサンスベリアを比較し、置き場所の広さと光に合わせて選びましょう。",
+      "image": "/assets/brand/share/ja-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/ja/guides/overwatering-vs-underwatering/",
       "lang": "ja",
       "title": "水のやりすぎ？水不足？対処する前に見分ける方法",
@@ -2132,6 +2244,13 @@
       "title": "観葉植物とペット：家に迎える前に確認したいこと",
       "description": "植物を迎える前に学名とASPCAのリストを確認し、ペットが届かない場所を決めましょう。「無毒」の意味も説明します。",
       "image": "/assets/brand/share/ja-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/ja/guides/pothos-cuttings-in-water/",
+      "lang": "ja",
+      "title": "ポトスを水挿しで増やす方法",
+      "description": "ポトスのつるから根を出す節を見つけ、切る位置と水に入れる部分を確認しましょう。新しい根が伸びてから鉢に移すまでの手順を解説します。",
+      "image": "/assets/brand/share/ja-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/ja/guides/potting-mix-and-drainage/",
@@ -2160,6 +2279,13 @@
       "title": "二重に水を与えずに、植物の世話を分担する",
       "description": "確認と水やりの明確な記録、簡単な担当分け、旅行前の実用的な引き継ぎで、パートナーや同居人と植物のお世話を共有しましょう。",
       "image": "/assets/brand/share/ja-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/ja/guides/watering-aloe-vera-in-pots/",
+      "lang": "ja",
+      "title": "鉢植えのアロエベラに水をやるタイミング",
+      "description": "鉢底近くの土と鉢の重さからアロエベラの水やり時を判断し、根鉢全体に水を通す方法と冬に土が乾きにくいときの確認点を紹介します。",
+      "image": "/assets/brand/share/ja-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/ja/guides/watering-houseplants/",
@@ -2519,6 +2645,13 @@
       "image": "/assets/brand/share/ko-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/ko/guides/low-light-houseplants/",
+      "lang": "ko",
+      "title": "빛이 적은 실내에 어울리는 식물 세 가지",
+      "description": "선반에서 늘어지는 스킨답서스, 옆으로 퍼지는 금전수, 위로 자라는 산세베리아를 비교하고 공간의 너비와 잎에 닿는 빛에 맞춰 고르세요.",
+      "image": "/assets/brand/share/ko-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/ko/guides/overwatering-vs-underwatering/",
       "lang": "ko",
       "title": "과습일까요, 물 부족일까요? 행동하기 전에 구별하기",
@@ -2531,6 +2664,13 @@
       "title": "실내 식물과 반려동물: 새 식물을 들이기 전 확인할 것",
       "description": "식물을 들이기 전에 학명을 확인하고 ASPCA 목록을 살펴본 뒤 반려동물이 닿지 못할 자리를 정하세요. 무독성의 의미도 설명합니다.",
       "image": "/assets/brand/share/ko-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/ko/guides/pothos-cuttings-in-water/",
+      "lang": "ko",
+      "title": "스킨답서스 물꽂이로 뿌리 내리는 법",
+      "description": "스킨답서스 줄기에서 뿌리가 나올 마디를 찾고 잎을 물 위에 둔 채 삽수를 기르는 방법부터 작은 화분으로 옮길 시점까지 알아보세요.",
+      "image": "/assets/brand/share/ko-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/ko/guides/potting-mix-and-drainage/",
@@ -2559,6 +2699,13 @@
       "title": "두 번 물 주지 않고 식물 함께 돌보기",
       "description": "확인과 물주기 기록, 간단한 역할 분담, 여행 전 인계 방법으로 배우자나 동거인과 식물 관리를 나누는 실용적인 안내입니다.",
       "image": "/assets/brand/share/ko-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/ko/guides/watering-aloe-vera-in-pots/",
+      "lang": "ko",
+      "title": "화분에 심은 알로에 베라, 언제 물을 줄까?",
+      "description": "화분 깊숙한 곳의 흙과 무게로 알로에 베라의 물주기 시점을 판단하고, 뿌리 전체를 적시는 방법과 겨울철 흙이 늦게 마르는 이유를 알아보세요.",
+      "image": "/assets/brand/share/ko-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/ko/guides/watering-houseplants/",
@@ -3044,6 +3191,13 @@
       "image": "/assets/brand/share/pt-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/pt/guides/low-light-houseplants/",
+      "lang": "pt",
+      "title": "Três plantas de interior para pouca luz",
+      "description": "Compare jiboia, zamioculca e espada-de-são-jorge para uma prateleira, um canto largo ou uma faixa estreita. Veja quanta luz chega às folhas.",
+      "image": "/assets/brand/share/pt-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/pt/guides/overwatering-vs-underwatering/",
       "lang": "pt",
       "title": "Rega demais ou de menos? Como saber antes de agir",
@@ -3056,6 +3210,13 @@
       "title": "Plantas de interior e pets: o que conferir antes de levar uma planta para casa",
       "description": "Antes de levar uma planta para casa, descubra o nome botânico, confira a lista da ASPCA e escolha um lugar seguro. O que “não tóxica” significa.",
       "image": "/assets/brand/share/pt-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/pt/guides/pothos-cuttings-in-water/",
+      "lang": "pt",
+      "title": "Como enraizar uma muda de jiboia na água",
+      "description": "Identifique o nó da jiboia, corte o ramo no ponto certo e mantenha as folhas fora da água. Veja quando as raízes estão prontas para passar ao vaso.",
+      "image": "/assets/brand/share/pt-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/pt/guides/potting-mix-and-drainage/",
@@ -3084,6 +3245,13 @@
       "title": "Dividir o cuidado das plantas sem regar duas vezes",
       "description": "Divida o cuidado das plantas em casa: registros claros de conferência e rega, uma divisão simples e uma passagem prática antes de viajar.",
       "image": "/assets/brand/share/pt-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/pt/guides/watering-aloe-vera-in-pots/",
+      "lang": "pt",
+      "title": "Quando regar a babosa em vaso",
+      "description": "Veja como testar a umidade no fundo do vaso, molhar todo o torrão da babosa e reconhecer quando o substrato demora a secar em um ambiente mais frio.",
+      "image": "/assets/brand/share/pt-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/pt/guides/watering-houseplants/",
@@ -3450,6 +3618,13 @@
       "image": "/assets/brand/share/tr-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/tr/guides/low-light-houseplants/",
+      "lang": "tr",
+      "title": "Az ışık alan evler için üç salon bitkisi",
+      "description": "Salon sarmaşığı, zamiokulkas ve paşa kılıcını karşılaştır. Raf, geniş bir köşe veya dar bir alan için bitki seçerken yapraklara ulaşan ışığı değerlendir.",
+      "image": "/assets/brand/share/tr-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/tr/guides/overwatering-vs-underwatering/",
       "lang": "tr",
       "title": "Fazla mı suladın, az mı? Harekete geçmeden önce nasıl anlarsın",
@@ -3462,6 +3637,13 @@
       "title": "Ev bitkileri ve evcil hayvanlar: bitkiyi eve getirmeden önce neye bakmalı?",
       "description": "Yeni bir bitkiyi eve getirmeden önce botanik adını bul, ASPCA listesine bak ve hayvanının ulaşamayacağı bir yer seç. “Toksik değil” ne demek?",
       "image": "/assets/brand/share/tr-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/tr/guides/pothos-cuttings-in-water/",
+      "lang": "tr",
+      "title": "Salon sarmaşığı çeliği suda nasıl köklendirilir?",
+      "description": "Salon sarmaşığında kök verecek boğumu bul, çeliği doğru yerden kes ve yaprakları suyun dışında tut. Yeni kökler uzadığında küçük bir saksıya geçir.",
+      "image": "/assets/brand/share/tr-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/tr/guides/potting-mix-and-drainage/",
@@ -3490,6 +3672,13 @@
       "title": "Bitki bakımını paylaşırken aynı bitkiyi iki kez sulama",
       "description": "Partnerin veya ev arkadaşınla bitki bakımını paylaş. Kontrol ile sulamayı ayıran kayıtlar, görev paylaşımı ve seyahat öncesi devir planı oluştur.",
       "image": "/assets/brand/share/tr-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/tr/guides/watering-aloe-vera-in-pots/",
+      "lang": "tr",
+      "title": "Saksıda aloe vera ne zaman sulanır?",
+      "description": "Saksıdaki aloe veranın toprağını derinden kontrol etmeyi, suyu köklere ulaştırmayı ve kışın uzun süre ıslak kalan saksıda neye bakacağını öğren.",
+      "image": "/assets/brand/share/tr-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/tr/guides/watering-houseplants/",
@@ -3849,6 +4038,13 @@
       "image": "/assets/brand/share/zh-Hant-guides--indoor-plant-light-guide.png"
     },
     {
+      "path": "/zh-hant/guides/low-light-houseplants/",
+      "lang": "zh-Hant",
+      "title": "採光較弱的室內適合哪三種植物？",
+      "description": "比較能垂吊的黃金葛、向兩側伸展的金錢樹與直立的虎尾蘭，依層架、寬角落或狹窄地面的空間挑選，再確認葉面能收到足夠的光。",
+      "image": "/assets/brand/share/zh-Hant-guides--low-light-houseplants.png"
+    },
+    {
       "path": "/zh-hant/guides/overwatering-vs-underwatering/",
       "lang": "zh-Hant",
       "title": "水太多還是太少？行動前先分辨",
@@ -3861,6 +4057,13 @@
       "title": "植物與寵物：帶新植物回家前先查什麼",
       "description": "帶植物回家前先核對學名與 ASPCA 貓狗清單，理解有毒、無毒和未列出的差異，並安排位置與誤食時的聯絡方式。",
       "image": "/assets/brand/share/zh-Hant-guides--pet-safe-houseplants.png"
+    },
+    {
+      "path": "/zh-hant/guides/pothos-cuttings-in-water/",
+      "lang": "zh-Hant",
+      "title": "黃金葛水插發根的方法",
+      "description": "找出黃金葛藤蔓上會長根的節點，掌握下剪的位置、葉片與水面的高度，並從根的長度判斷什麼時候適合把插穗移進小盆。",
+      "image": "/assets/brand/share/zh-Hant-guides--pothos-cuttings-in-water.png"
     },
     {
       "path": "/zh-hant/guides/potting-mix-and-drainage/",
@@ -3889,6 +4092,13 @@
       "title": "共同照護植物，避免重複澆水",
       "description": "共同照護植物的實用流程：每株共用紀錄，區分檢查、澆水和延後，約定下次負責人，並在旅行前完成清楚交接。",
       "image": "/assets/brand/share/zh-Hant-guides--shared-plant-care.png"
+    },
+    {
+      "path": "/zh-hant/guides/watering-aloe-vera-in-pots/",
+      "lang": "zh-Hant",
+      "title": "盆栽蘆薈什麼時候該澆水？",
+      "description": "從盆底的濕度和花盆的重量判斷蘆薈何時需要澆水，學會一次澆透整個根團，也知道冬季盆土遲遲不乾時該先檢查哪裡。",
+      "image": "/assets/brand/share/zh-Hant-guides--watering-aloe-vera-in-pots.png"
     },
     {
       "path": "/zh-hant/guides/watering-houseplants/",

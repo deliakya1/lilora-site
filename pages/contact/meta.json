@@ -38,5 +38,9 @@
   "zh-Hant": {
     "title": "聯絡 Lilora",
     "description": "透過表單或 support@lilora.app 聯絡 Lilora，詢問應用程式支援、隱私、媒體、更正或合作事宜。我們以英文或土耳其文回覆。"
+  },
+  "fieldImage": {
+    "key": "plant-notebook",
+    "size": "compact"
   }
 }

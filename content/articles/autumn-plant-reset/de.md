@@ -19,7 +19,7 @@ Pflanzen, die den Sommer im hellen Außenlicht verbracht haben, empfinden einen 
 5. **Wärmewege freihalten.** Vor dem Heizbeginn prüfen, wo Heizkörper, Heizlüfter und Lüftungen sind, und das Laub aus ihrem Luftstrom halten.
 6. **Die Umstellung notieren.** Aufschreiben, wo jede Pflanze jetzt steht, damit spätere Probleme einem Umzug zugeordnet werden können.
 7. **Auf selteneres Gießen einstellen.** Im Herbst wachsen Pflanzen drinnen langsamer und brauchen meist weniger Wasser; vor jedem Gießen weiter die Erde prüfen. [Illinois Extension: Zimmerpflanzen ins Haus holen](https://extension.illinois.edu/blogs/good-growing/2022-09-09-tips-moving-houseplants-indoors-and-overwinter-care)
-8. **Das Düngen auslaufen lassen.** Die meisten Zimmerpflanzen werden über den Winter nicht gedüngt. [UConn Home and Garden Education Center: Zimmerpflanzen düngen](https://soiltesting.cahnr.uconn.edu/fertilizing-houseplants/)
+8. **Das Düngen auslaufen lassen.** Die meisten Zimmerpflanzen werden über den Winter nicht gedüngt. [UConn Home and Garden Education Center: Zimmerpflanzen düngen](https://homegarden.cahnr.uconn.edu/factsheets/houseplant-fertilization/)
 9. **Umtopfen auf den Frühling verschieben,** außer eine Pflanze hat ein Wurzelproblem, das nicht warten kann.
 
 ## Worauf du in den ersten Wochen achtest

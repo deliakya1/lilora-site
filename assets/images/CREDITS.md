@@ -27,3 +27,20 @@ Three images were generated with the built-in OpenAI ImageGen tool on November 2
 ## Real app artwork
 
 The real app compositions and their responsive derivatives are separate from these illustrations. See [the artwork credits](../brand/artwork/CREDITS.md) and [export manifest](../brand/artwork/manifest.json) for the approved Figma nodes, source dimensions and existing photo attribution. App screens show sample records or onboarding illustrations; they are not live customer accounts.
+
+## Plant care field illustrations
+
+Lilora generated the following original illustrations with OpenAI ImageGen on 1 December 2026. Each scene has 360, 720 and 1200 pixel WebP editions in `field/`. The article and document figures link to the imagery policy in the reader’s language. Species profiles use their separately credited observation photographs.
+
+| Image stem | Scene |
+| --- | --- |
+| `aloe-watering` | Aloe rosette, coarse potting mix and a wooden skewer |
+| `pothos-node` | Water roots emerging from a joint on a pothos cutting |
+| `low-light-plants` | Pothos, ZZ plant and snake plant showing three growth habits |
+| `plant-notebook` | An open sketchbook, pencil, vine and hand lens |
+| `repotting-roots` | A root ball being eased out of a pot |
+| `yellow-leaf` | One yellow leaf on a green pothos vine |
+| `window-light` | A rubber plant beside a patch of direct window light |
+| `care-bench` | A watering can, pruning tools and a potted plant |
+| `brown-leaf-tip` | The dry end of a spider plant leaf |
+| `mealybugs` | White mealybugs at a leaf joint |

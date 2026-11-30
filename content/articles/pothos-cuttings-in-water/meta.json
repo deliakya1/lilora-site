@@ -1,0 +1,60 @@
+{
+  "slug": "pothos-cuttings-in-water",
+  "type": "guide",
+  "category": "growth",
+  "fieldImage": "pothos-node",
+  "published": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "sources": [
+    {
+      "name": "Iowa State University Extension · Stem cuttings",
+      "url": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings"
+    },
+    {
+      "name": "Royal Horticultural Society · Epipremnum",
+      "url": "https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants"
+    },
+    {
+      "name": "NC State Extension · Epipremnum aureum",
+      "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+    }
+  ],
+  "related": [
+    "propagating-cuttings",
+    "potting-mix-and-drainage",
+    "indoor-plant-light-guide"
+  ],
+  "plants": [
+    "epipremnum-aureum"
+  ],
+  "en": {
+    "description": "Find the node on a pothos vine, make the cut in the right place and keep the leaves above water. See when new roots are ready for a small pot."
+  },
+  "tr": {
+    "description": "Salon sarmaşığında kök verecek boğumu bul, çeliği doğru yerden kes ve yaprakları suyun dışında tut. Yeni kökler uzadığında küçük bir saksıya geçir."
+  },
+  "es": {
+    "description": "Localiza el nudo del poto, corta el tallo por debajo y deja las hojas fuera del agua. Aprende a reconocer cuándo pasar el esqueje a una maceta."
+  },
+  "fr": {
+    "description": "Repérez le nœud sur une tige de pothos, coupez au bon endroit et gardez les feuilles hors de l’eau. Observez les racines avant de mettre en pot."
+  },
+  "de": {
+    "description": "Finde den Knoten am Trieb deiner Efeutute, schneide den Steckling und halte seine Blätter über Wasser. So erkennst du den Zeitpunkt zum Eintopfen."
+  },
+  "pt": {
+    "description": "Identifique o nó da jiboia, corte o ramo no ponto certo e mantenha as folhas fora da água. Veja quando as raízes estão prontas para passar ao vaso."
+  },
+  "it": {
+    "description": "Individua il nodo sul tralcio del pothos, taglia nel punto giusto e lascia le foglie fuori dall’acqua. Scopri quando trasferire la talea in vaso."
+  },
+  "ja": {
+    "description": "ポトスのつるから根を出す節を見つけ、切る位置と水に入れる部分を確認しましょう。新しい根が伸びてから鉢に移すまでの手順を解説します。"
+  },
+  "ko": {
+    "description": "스킨답서스 줄기에서 뿌리가 나올 마디를 찾고 잎을 물 위에 둔 채 삽수를 기르는 방법부터 작은 화분으로 옮길 시점까지 알아보세요."
+  },
+  "zh-Hant": {
+    "description": "找出黃金葛藤蔓上會長根的節點，掌握下剪的位置、葉片與水面的高度，並從根的長度判斷什麼時候適合把插穗移進小盆。"
+  }
+}

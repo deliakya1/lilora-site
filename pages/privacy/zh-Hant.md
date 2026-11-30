@@ -1,4 +1,4 @@
-<section class="document-heading wrap"><p class="eyebrow">LILORA / 隱私權</p><h1>隱私權政策</h1><p class="intro">Lilora 如何處理您的資訊。</p></section><article class="document wrap"><p><time datetime="2026-12-01">2026-12-01</time></p>
+<section class="document-heading wrap field-heading compact-heading"><div><h1>隱私權政策</h1><p class="intro">Lilora 如何處理您的資訊。</p></div>{{FIELD_IMAGE}}</section><article class="document wrap"><p><time datetime="2026-12-01">2026-12-01</time></p>
 <section aria-labelledby="summary"><h2 id="summary">重點摘要</h2>
 <ul><li>不需要帳號，也能在裝置上保留訪客筆記。</li><li>建立帳號需要電子郵件地址；家庭群組的紀錄只與其成員分享。</li><li>照片與照片辨識均為選用。選擇繼續後，辨識功能會將移除中繼資料的照片傳送至位於法國的 Pl@ntNet。</li><li>購買由 Apple 處理。我們收到的是交易紀錄，不是您的付款卡資料。</li><li>登入電子郵件使用 Resend。部分供應商在土耳其與歐盟以外處理資料。</li><li>網站分析在您同意前保持關閉；您可以撤回選擇。</li><li>您可以在設定中刪除帳號，並聯絡我們行使隱私權利。</li><li>透過網站聯絡表單傳送的訊息保留 12 個月，之後自動刪除。</li></ul></section>
 <section aria-labelledby="controller"><h2 id="controller">負責人</h2>
