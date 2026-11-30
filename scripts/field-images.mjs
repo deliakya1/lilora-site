@@ -18,7 +18,8 @@ export function fieldImage(key, lang, placement, decorative = false) {
   if (!description || !sizes[placement]) throw new Error(`Unknown field image or placement: ${key}/${lang}/${placement}`);
   const candidates = widths.map((width) => `${fieldImagePath(key, width)} ${width}w`).join(", ");
   const loading = placement === "mini" || placement === "card" ? 'loading="lazy" decoding="async"' : 'fetchpriority="high"';
-  return `<img src="${fieldImagePath(key)}" srcset="${candidates}" sizes="${sizes[placement]}" width="1200" height="800" alt="${decorative ? "" : escape(description)}" ${loading}>`;
+  const alternative = decorative ? 'alt="" aria-hidden="true"' : `alt="${escape(description)}"`;
+  return `<img src="${fieldImagePath(key)}" srcset="${candidates}" sizes="${sizes[placement]}" width="1200" height="800" ${alternative} ${loading}>`;
 }
 
 export function fieldFigure(key, lang, placement = "lead") {

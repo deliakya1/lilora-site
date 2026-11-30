@@ -204,11 +204,11 @@ const coverOf = (article) => {
 const topicLabel = (a, t) => (a.type === "post" ? t.blogCategories : t.guideCategories)[a.category] || "";
 const coverImage = (article, lang, size) => {
   const placement = size === "feature" ? "lead" : size;
-  if (article.fieldImage) return fieldImage(article.fieldImage, lang, placement, true);
+  if (article.fieldImage) return fieldImage(article.fieldImage, lang, placement, placement === "mini");
   const cover = coverOf(article);
   if (!cover) return "";
   const loading = placement === "lead" ? 'fetchpriority="high"' : 'loading="lazy"';
-  return `<img src="${cover}" width="1200" height="675" alt="" ${loading} decoding="async">`;
+  return `<img src="${cover}" width="1200" height="675" alt="" aria-hidden="true" ${loading} decoding="async">`;
 };
 const postCard = (a, l, size = "card") => {
   const c = a[l], t = locales[l], h = size === "feature" ? "h2" : "h3";
