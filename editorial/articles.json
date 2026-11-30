@@ -1079,7 +1079,8 @@
           "html": "<h3>應該剪掉褐尖嗎？</h3>\n<p>可以。用乾淨鋒利的剪刀順著葉形修剪，留一條細細褐邊，避免剪進健康組織。這只是外觀整理。</p>\n<h3>褐色部分會再變綠嗎？</h3>\n<p>不會，受損組織仍是褐色。以未來一兩個月長出的新葉判斷調整是否有效。</p>\n<h3>一個褐尖就需要擔心嗎？</h3>\n<p>通常不用。老葉偶爾褐尖屬正常；先確認是否很多葉呈相同模式，再改變照護。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "brown-leaf-tip"
   },
   {
     "slug": "buying-a-healthy-houseplant",
@@ -4081,7 +4082,8 @@
           "html": "<h3>有蕈蚋就表示澆太多嗎？</h3>\n<p>常是介質濕太久，但不一定。先檢查介質與排水，再改其他事。</p>\n<h3>苦楝油或洗碗精安全嗎？</h3>\n<p>自製混合物沒有標準濃度，有些會傷葉。標示適用室內植物的產品有經測試的指示，請遵守。</p>\n<h3>應該丟掉植株嗎？</h3>\n<p>害蟲廣泛且不斷復發時，丟一株能保護其他植物。仔細觀察後決定，不要一開始就慌張處理。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "mealybugs"
   },
   {
     "slug": "indoor-plant-light-guide",
@@ -4108,9 +4110,9 @@
       }
     ],
     "related": [
+      "low-light-houseplants",
       "watering-houseplants",
-      "yellow-houseplant-leaves",
-      "when-to-repot-houseplants"
+      "yellow-houseplant-leaves"
     ],
     "plants": [
       "dracaena-trifasciata",
@@ -4440,7 +4442,8 @@
           "html": "<h3>耐低光植物可以放無窗房嗎？</h3>\n<p>只有提供足夠人造光才可以。低光不等於無光。<a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>\n<h3>距窗有唯一正確距離嗎？</h3>\n<p>沒有。窗戶大小、遮擋、方向、季節與物種都有影響，請評估實際位置。<a href=\"https://www.extension.umd.edu/resource/lighting-indoor-plants\">University of Maryland Extension</a></p>\n<h3>之後如何重新評估？</h3>\n<p>選定位置時拍照並記日期。季節、窗簾或戶外遮蔭改變時重看，同時比較新生長和老葉。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "window-light"
   },
   {
     "slug": "keeping-a-plant-care-journal",
@@ -4834,7 +4837,8 @@
           "html": "<h3>多久寫一次？</h3>\n<p>每次檢查或照護時寫，一行即可。</p>\n<h3>沒澆水的檢查也要記嗎？</h3>\n<p>要。它證明有人看過、植物不需水，這正是否則會遺失的資訊。</p>\n<h3>忘記幾週怎麼辦？</h3>\n<p>重新開始，寫日期與現在狀態。留白比猜測好。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "plant-notebook"
   },
   {
     "slug": "leggy-houseplants",
@@ -6137,6 +6141,362 @@
         {
           "title": "常見問答",
           "html": "<h3>Lilora 能取代 Planta 全部功能嗎？</h3>\n<p>不能。Lilora 描述的首版聚焦植物清單、共同紀錄、提醒與選用辨識，工具範圍不同。</p>\n<h3>多人可以一起照顧植物嗎？</h3>\n<p>兩款都描述分享功能。選擇前比較實際成員規則與付費要求。</p>\n<h3>今天能下載 Lilora 嗎？</h3>\n<p>Lilora 自 2026 年 10 月 30 日起已在 App Store 推出。 App 支援十種語言。 <a href=\"https://lilora.app/zh-hant/support/\">Explore Lilora’s current product description</a>。</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "low-light-houseplants",
+    "type": "guide",
+    "category": "environment",
+    "fieldImage": "low-light-plants",
+    "published": "2026-12-01",
+    "reviewed": "2026-12-01",
+    "sources": [
+      {
+        "name": "University of Minnesota Extension · Indoor lighting",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants"
+      },
+      {
+        "name": "NC State Extension · Epipremnum aureum",
+        "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+      },
+      {
+        "name": "NC State Extension · Zamioculcas zamiifolia",
+        "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+      },
+      {
+        "name": "NC State Extension · Dracaena trifasciata",
+        "url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+      }
+    ],
+    "related": [
+      "indoor-plant-light-guide",
+      "grow-lights-for-houseplants",
+      "watering-houseplants"
+    ],
+    "plants": [
+      "epipremnum-aureum",
+      "zamioculcas-zamiifolia",
+      "dracaena-trifasciata"
+    ],
+    "en": {
+      "description": "Choose between pothos, ZZ plant and snake plant for a dim shelf, a wide corner or a narrow ledge. Learn when the spot itself needs more light.",
+      "title": "Low-light houseplants for three different spaces",
+      "answerHtml": "<p>Pothos trails, ZZ plant spreads upright and snake plant grows in a narrow clump. All three tolerate lower indoor light. Pick one that fits the space it will grow into, then make sure daylight or a suitable grow light actually reaches its leaves.</p>",
+      "answer": "Pothos trails, ZZ plant spreads upright and snake plant grows in a narrow clump. All three tolerate lower indoor light. Pick one that fits the space it will grow into, then make sure daylight or a suitable grow light actually reaches its leaves.",
+      "sections": [
+        {
+          "title": "For a shelf with room below",
+          "html": "<p>A pothos vine can spill over the edge of an open shelf, so there is no need to reserve much space above the pot. Start with a green-leaved or lightly patterned plant. Strong variegation can fade in a dim spot. Follow the newest growth along the vine to see how it responds after the move. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "For a corner with some width",
+          "html": "<p>ZZ plant sends up arching stalks lined with glossy leaflets. Leave room around the sides for mature stems, especially beside a wall or a walkway. Its underground rhizomes store water. Let the potting mix dry between waterings and check the lower part of the pot, where moisture can linger after the surface looks dry. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "For a narrow floor space",
+          "html": "<p>Snake plant grows as a clump of upright blades. A tall form fits a slim stretch of floor, while a compact cultivar suits a ledge. Choose a stable pot with a drainage hole. Check that a shelf above the plant leaves enough space for the next upright leaf and that the pot is clear of passing feet. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Check the spot before choosing",
+          "html": "<p>Look at the proposed spot from leaf height. A shelf tucked behind a deep recess or beside a wardrobe may get much less daylight than the nearby window suggests. Check at different times with the room lights off. If the room has no daylight, plan a grow light before putting a plant there. Try the <a href=\"/guides/indoor-plant-light-guide/#light-check\">window light check</a>. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Let growth guide the next move",
+          "html": "<p>Take a picture of the newest leaf or shoot when the plant arrives. Compare it with new growth over the following weeks. Small, widely spaced leaves on a pothos can be a reason to try a brighter position. A naturally slow ZZ may change very little. Consider the species and the light before adding water or fertiliser.</p>"
+        },
+        {
+          "title": "Choose a care routine for that corner",
+          "html": "<p>Water often evaporates more slowly in a dim position. Check below the surface and let each species guide the decision. If you have more than one pot on the shelf, check each separately. To narrow the selection using household needs as well as light, try the <a href=\"/plants/finder/\">plant finder</a>.</p>"
+        }
+      ]
+    },
+    "tr": {
+      "description": "Salon sarmaşığı, zamiokulkas ve paşa kılıcını karşılaştır. Raf, geniş bir köşe veya dar bir alan için bitki seçerken yapraklara ulaşan ışığı değerlendir.",
+      "title": "Az ışık alan evler için üç salon bitkisi",
+      "answerHtml": "<p>Rafın kenarından sarkacak bir bitki için salon sarmaşığını, yanlara açılacak yeri olan bir köşe için zamiokulkası, dar bir alan için paşa kılıcını düşün. Üçü de düşük ışığı tolere eder. Yapraklarına gün ışığı ya da uygun bir yetiştirme lambasının ışığı ulaşmalı.</p>",
+      "answer": "Rafın kenarından sarkacak bir bitki için salon sarmaşığını, yanlara açılacak yeri olan bir köşe için zamiokulkası, dar bir alan için paşa kılıcını düşün. Üçü de düşük ışığı tolere eder. Yapraklarına gün ışığı ya da uygun bir yetiştirme lambasının ışığı ulaşmalı.",
+      "sections": [
+        {
+          "title": "Altı açık bir rafta salon sarmaşığı",
+          "html": "<p>Salon sarmaşığının sürgünleri rafın kenarından aşağı uzar. Saksının üstünde geniş yer olmasa da alt tarafta dalların rahatça sarkacağı boşluğu bırakabilirsin. Yeşil veya az alacalı yapraklı bir bitki seçmek iyi bir başlangıçtır. Yoğun alacalı desen loş bir yerde azalabilir. Yerini değiştirdikten sonra en yeni yaprakların büyüklüğünü ve aralarındaki mesafeyi izle. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Genişçe bir köşede zamiokulkas",
+          "html": "<p>ZZ bitkisi olarak da bilinen zamiokulkasın parlak yaprakçıklarla kaplı sürgünleri büyürken yanlara doğru açılır. Saksıyı bir duvarın ya da geçiş yolunun yanına koyacaksan iki yanda da gelişme payı bırak. Toprak altındaki rizomlar su depolar. Sulamalar arasında karışımın kurumasını bekle. Yüzey kuru göründüğünde bile alt kısım nemli kalabildiği için yalnızca üstten bakarak karar verme. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "Dar bir alanda paşa kılıcı",
+          "html": "<p>Paşa kılıcı, bir arada dik yükselen yapraklarıyla dar bir zemine sığar. Yere koyacaksan uzun yapraklı, dar bir pencere pervazını kullanacaksan bodur bir çeşit seçebilirsin. Devrilmeyecek, dibinde delik olan bir saksı kullan. Üstünde raf varsa yeni çıkacak yapraklara yer kaldığını kontrol et. Geçerken saksıya çarpmayacağın bir konum seç. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Bitkiden önce yerin ışığını kontrol et",
+          "html": "<p>Yeri yaprakların duracağı yükseklikten incele. Derin bir rafın içi veya dolabın gölgesindeki bir nokta, yakınındaki pencereden beklediğinden çok daha az ışık alabilir. Odanın lambaları kapalıyken günün farklı saatlerinde tekrar bak. Gün ışığı hiç ulaşmıyorsa oraya bitki koymadan önce bir yetiştirme lambası planla. <a href=\"/tr/guides/indoor-plant-light-guide/#light-check\">Pencere ışığı kontrolü</a> gözlemine yardımcı olur. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Yeni yaprakları karşılaştır",
+          "html": "<p>Bitkiyi yerine koyduğun gün en yeni yaprağın ya da sürgünün bir fotoğrafını çek. Birkaç hafta sonra yeni büyümeyle karşılaştır. Salon sarmaşığında yeni yapraklar küçülüp araları açılıyorsa daha aydınlık bir konum dene. Doğal olarak yavaş büyüyen zamiokulkasta değişim daha az olabilir. Su ya da gübre miktarını artırmadan önce türü ve aldığı ışığı değerlendir.</p>"
+        },
+        {
+          "title": "O köşeye uygun bir kontrol düzeni kur",
+          "html": "<p>Loş bir konumda saksıdaki su daha yavaş buharlaşabilir. Toprağın yüzeyinin altına bak ve her saksıyı kendi durumuna göre sula. Aynı rafta yan yana duran iki saksının aynı gün su istemesi gerekmez. Işığın yanı sıra evindeki koşulları da hesaba katarak seçim yapmak istersen <a href=\"/tr/plants/finder/\">Bitki Bulucu’yu</a> kullanabilirsin.</p>\n<p>Rafın yerini değiştirdiğinde ya da pencereye kalın bir perde taktığında aynı yere yeniden bak. Öğleden sonra perde uzun süre kapalı kalıyorsa daha önce uygun olan bir köşe artık çok daha az gün ışığı alabilir.</p>"
+        }
+      ]
+    },
+    "es": {
+      "description": "Compara el poto, la zamioculca y la sansevieria para una balda, un rincón ancho o un espacio estrecho. Aprende cuándo ese lugar necesita más luz.",
+      "title": "Tres plantas de interior para espacios con poca luz",
+      "answerHtml": "<p>El poto cuelga, la zamioculca se abre hacia los lados y la sansevieria crece erguida. Las tres toleran poca luz. Elige según el espacio y confirma que a las hojas les llegue luz natural o de cultivo.</p>",
+      "answer": "El poto cuelga, la zamioculca se abre hacia los lados y la sansevieria crece erguida. Las tres toleran poca luz. Elige según el espacio y confirma que a las hojas les llegue luz natural o de cultivo.",
+      "sections": [
+        {
+          "title": "Para una balda con espacio debajo",
+          "html": "<p>Los tallos del poto caen por el borde. Deja sitio para que cuelguen y elige hojas verdes o poco jaspeadas. Con poca luz, el dibujo de algunas variedades pierde intensidad. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Para un rincón ancho",
+          "html": "<p>La zamioculca forma tallos arqueados con folíolos brillantes. Deja margen a los lados, también junto a un pasillo. Sus rizomas almacenan agua, así que deja secar el sustrato y comprueba la humedad en profundidad. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "Para una franja estrecha",
+          "html": "<p>Las hojas de la sansevieria crecen verticales en grupos. Una variedad alta cabe junto al suelo y una compacta en un alféizar. Busca una maceta estable con drenaje y espacio libre sobre las hojas. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Comprueba la luz del lugar",
+          "html": "<p>Mira desde la altura de las hojas con las lámparas apagadas a distintas horas. Dentro de una estantería puede llegar mucha menos luz que delante de la ventana. En una habitación sin luz natural, prepara una lámpara de cultivo. Prueba la <a href=\"/es/guides/indoor-plant-light-guide/#light-check\">comprobación de luz</a>. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Observa las hojas nuevas",
+          "html": "<p>Fotografía el brote más reciente y compáralo unas semanas después. Si el poto forma hojas pequeñas cada vez más separadas, prueba un sitio más luminoso. La zamioculca puede tardar en mostrar cambios.</p>"
+        },
+        {
+          "title": "Adapta los cuidados al rincón",
+          "html": "<p>La tierra suele tardar más en secarse con poca luz. Revisa cada maceta por separado, incluso en la misma balda. Para tener en cuenta otros factores de tu hogar, utiliza el <a href=\"/es/plants/finder/\">selector de plantas</a>.</p>"
+        }
+      ]
+    },
+    "fr": {
+      "description": "Comparez pothos, zamioculcas et sansevière pour une étagère, un angle large ou un espace étroit. Vérifiez ensuite la lumière qui atteint les feuilles.",
+      "title": "Trois plantes d’intérieur pour un coin peu lumineux",
+      "answerHtml": "<p>Le pothos retombe, le zamioculcas s’étale et la sansevière pousse en hauteur. Tous trois tolèrent une faible luminosité. Choisissez selon l’espace disponible et assurez aux feuilles un apport de lumière naturelle ou horticole.</p>",
+      "answer": "Le pothos retombe, le zamioculcas s’étale et la sansevière pousse en hauteur. Tous trois tolèrent une faible luminosité. Choisissez selon l’espace disponible et assurez aux feuilles un apport de lumière naturelle ou horticole.",
+      "sections": [
+        {
+          "title": "Sur une étagère dégagée en dessous",
+          "html": "<p>Les tiges du pothos peuvent retomber au-delà du bord. Prévoyez de la place en dessous et préférez un feuillage vert ou peu panaché. Les panachures peuvent s’atténuer en lumière faible. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Dans un angle assez large",
+          "html": "<p>Le zamioculcas forme des tiges arquées aux folioles luisantes. Prévoyez de la place sur les côtés. Ses rhizomes stockent de l’eau : laissez sécher le substrat entre deux arrosages et vérifiez-le en profondeur. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "Dans un espace étroit",
+          "html": "<p>Les feuilles dressées de la sansevière occupent peu de largeur. Une variété haute convient au sol, une forme compacte à un rebord. Choisissez un pot stable et percé et laissez de la hauteur libre. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Vérifier la lumière disponible",
+          "html": "<p>Regardez à hauteur de feuille, lampes éteintes, à plusieurs moments. Le fond d’une étagère peut recevoir bien moins de lumière que la fenêtre voisine. Dans une pièce aveugle, prévoyez un éclairage horticole. Essayez le <a href=\"/fr/guides/indoor-plant-light-guide/#light-check\">bilan de lumière</a>. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Comparer les nouvelles pousses",
+          "html": "<p>Photographiez une jeune feuille puis comparez les suivantes quelques semaines plus tard. Un pothos qui produit de petites feuilles très espacées peut bénéficier d’un endroit plus clair. Le zamioculcas pousse naturellement lentement.</p>"
+        },
+        {
+          "title": "Adapter les soins au coin choisi",
+          "html": "<p>La terre sèche souvent plus lentement quand il y a peu de lumière. Vérifiez chaque pot individuellement, même sur la même étagère. Pour tenir compte aussi des besoins du foyer, utilisez le <a href=\"/fr/plants/finder/\">sélecteur de plantes</a>.</p>"
+        }
+      ]
+    },
+    "de": {
+      "description": "Vergleiche Efeutute, Glücksfeder und Bogenhanf für ein Regal, eine breite Ecke oder einen schmalen Platz. Prüfe, wie viel Licht die Blätter erreicht.",
+      "title": "Drei Zimmerpflanzen für wenig Licht",
+      "answerHtml": "<p>Die Efeutute rankt, die Glücksfeder wächst ausladend und der Bogenhanf aufrecht. Alle drei vertragen wenig Licht. Wähle nach dem Platzangebot und prüfe, ob Tageslicht oder eine Pflanzenlampe die Blätter erreicht.</p>",
+      "answer": "Die Efeutute rankt, die Glücksfeder wächst ausladend und der Bogenhanf aufrecht. Alle drei vertragen wenig Licht. Wähle nach dem Platzangebot und prüfe, ob Tageslicht oder eine Pflanzenlampe die Blätter erreicht.",
+      "sections": [
+        {
+          "title": "Für ein Regal mit Platz darunter",
+          "html": "<p>Die Triebe der Efeutute können über die Kante hängen. Lass darunter genug Raum und wähle grüne oder nur leicht gemusterte Blätter. Bei wenig Licht kann die helle Zeichnung schwächer werden. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Für eine breite Zimmerecke",
+          "html": "<p>Die Glücksfeder trägt glänzende Blättchen an überhängenden Trieben. Lass zu den Seiten Platz, besonders neben Durchgängen. Die Rhizome speichern Wasser. Lass die Erde zwischen den Wassergaben trocknen und prüfe auch tiefere Schichten. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "Für einen schmalen Standort",
+          "html": "<p>Die aufrechten Blätter des Bogenhanfs bilden einen Horst. Eine hohe Sorte passt auf den Boden, eine kompakte auf die Fensterbank. Achte auf einen standfesten Topf mit Abzugslöchern und freien Raum nach oben. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Das Licht am Platz prüfen",
+          "html": "<p>Betrachte den Platz auf Blatthöhe zu verschiedenen Tageszeiten bei ausgeschaltetem Raumlicht. In einem tiefen Regal kann viel weniger Tageslicht ankommen als direkt am Fenster. Plane im fensterlosen Zimmer eine Pflanzenlampe ein. Nutze den <a href=\"/de/guides/indoor-plant-light-guide/#light-check\">Lichtcheck</a>. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Neue Blätter vergleichen",
+          "html": "<p>Fotografiere den jüngsten Austrieb und vergleiche ihn nach ein paar Wochen mit dem neuen Wuchs. Kleine Blätter mit langen Abständen bei der Efeutute sprechen für einen helleren Platz. Die Glücksfeder wächst von Natur aus langsam.</p>"
+        },
+        {
+          "title": "Die Pflege anpassen",
+          "html": "<p>An dunkleren Standorten trocknet die Erde oft langsamer. Prüfe jeden Topf einzeln, auch wenn mehrere nebeneinander stehen. Weitere Bedingungen in deinem Haushalt berücksichtigt der <a href=\"/de/plants/finder/\">Pflanzenfinder</a>.</p>"
+        }
+      ]
+    },
+    "pt": {
+      "description": "Compare jiboia, zamioculca e espada-de-são-jorge para uma prateleira, um canto largo ou uma faixa estreita. Veja quanta luz chega às folhas.",
+      "title": "Três plantas de interior para pouca luz",
+      "answerHtml": "<p>A jiboia fica pendente, a zamioculca se abre para os lados e a espada-de-são-jorge cresce na vertical. As três toleram pouca luz. Escolha pelo espaço e confirme que as folhas recebem luz natural ou de cultivo.</p>",
+      "answer": "A jiboia fica pendente, a zamioculca se abre para os lados e a espada-de-são-jorge cresce na vertical. As três toleram pouca luz. Escolha pelo espaço e confirme que as folhas recebem luz natural ou de cultivo.",
+      "sections": [
+        {
+          "title": "Para uma prateleira alta",
+          "html": "<p>Os ramos da jiboia podem cair pela borda. Deixe espaço embaixo e prefira folhas verdes ou com poucas manchas claras. A variegação pode diminuir quando chega pouca luz. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Para um canto mais largo",
+          "html": "<p>A zamioculca tem hastes arqueadas com folíolos brilhantes. Reserve espaço dos lados, principalmente perto da passagem. Os rizomas armazenam água. Deixe o substrato secar entre as regas e confira a umidade no fundo. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "Para uma faixa estreita",
+          "html": "<p>A espada-de-são-jorge forma touceiras de folhas eretas. Uma variedade alta cabe no chão, enquanto uma compacta serve para um peitoril. Escolha um vaso estável com furos e espaço livre acima. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Confira a luz no local",
+          "html": "<p>Observe na altura das folhas, em horários diferentes, com as lâmpadas apagadas. O fundo de uma estante pode receber menos luz que a janela próxima. Num ambiente sem luz natural, providencie uma lâmpada de cultivo. Faça o <a href=\"/pt/guides/indoor-plant-light-guide/#light-check\">teste de luz</a>. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Compare a brotação",
+          "html": "<p>Fotografe a folha mais nova e compare com a brotação das semanas seguintes. Folhas pequenas e afastadas na jiboia podem indicar que vale testar um lugar mais claro. A zamioculca naturalmente cresce devagar.</p>"
+        },
+        {
+          "title": "Ajuste o cuidado ao lugar",
+          "html": "<p>O substrato costuma secar mais devagar com pouca luz. Confira cada vaso separadamente, mesmo na mesma prateleira. Para considerar também outras condições da sua casa, use o <a href=\"/pt/plants/finder/\">seletor de plantas</a>.</p>"
+        }
+      ]
+    },
+    "it": {
+      "description": "Confronta pothos, zamioculcas e sansevieria per una mensola, un angolo ampio o uno spazio stretto. Verifica quanta luce arriva davvero alle foglie.",
+      "title": "Tre piante da interno adatte a poca luce",
+      "answerHtml": "<p>Il pothos ricade, la zamioculcas si allarga e la sansevieria cresce in verticale. Tutte e tre tollerano poca luce. Scegli in base allo spazio e assicurati che sulle foglie arrivi luce naturale o da una lampada per piante.</p>",
+      "answer": "Il pothos ricade, la zamioculcas si allarga e la sansevieria cresce in verticale. Tutte e tre tollerano poca luce. Scegli in base allo spazio e assicurati che sulle foglie arrivi luce naturale o da una lampada per piante.",
+      "sections": [
+        {
+          "title": "Per una mensola con spazio sotto",
+          "html": "<p>I tralci del pothos possono ricadere oltre il bordo. Lascia libero lo spazio sottostante e scegli un esemplare verde o poco variegato. Le zone chiare possono ridursi in luce scarsa. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Per un angolo ampio",
+          "html": "<p>La zamioculcas produce fusti arcuati con foglioline lucide. Lascia spazio ai lati, soprattutto vicino a un passaggio. I rizomi accumulano acqua. Fai asciugare il substrato tra le annaffiature e controllalo in profondità. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "Per una striscia stretta",
+          "html": "<p>Le foglie erette della sansevieria crescono in cespi. Una varietà alta sta bene a terra, una compatta su un ripiano. Scegli un vaso stabile con fori di drenaggio e controlla lo spazio in altezza. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "Verifica la luce del posto",
+          "html": "<p>Osserva il punto all’altezza delle foglie a luci spente in diversi momenti del giorno. In fondo a una libreria può arrivare poca luce anche vicino alla finestra. In una stanza cieca prevedi una lampada per piante. Prova il <a href=\"/it/guides/indoor-plant-light-guide/#light-check\">controllo della luce</a>. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "Confronta le nuove foglie",
+          "html": "<p>Fotografa l’ultimo germoglio e confrontalo con quelli delle settimane seguenti. Foglie piccole e molto distanti sul pothos suggeriscono di provare un posto più luminoso. La zamioculcas cresce lentamente per natura.</p>"
+        },
+        {
+          "title": "Adatta le cure al posto",
+          "html": "<p>Il terriccio può asciugarsi più lentamente. Controlla ogni vaso singolarmente anche se sono tutti sulla stessa mensola. Per considerare altre esigenze della casa usa il <a href=\"/it/plants/finder/\">selettore di piante</a>.</p>"
+        }
+      ]
+    },
+    "ja": {
+      "description": "棚から垂らすポトス、横に広がるザミオクルカス、縦に伸びるサンスベリアを比較し、置き場所の広さと光に合わせて選びましょう。",
+      "title": "光が少ない部屋に合う観葉植物3種",
+      "answerHtml": "<p>ポトスは下に垂れ、ザミオクルカスは横に広がり、サンスベリアは上に伸びます。いずれも弱い光に耐えます。置き場所に合わせて選び、自然光か育成ライトの光が葉に届くことを確かめましょう。</p>",
+      "answer": "ポトスは下に垂れ、ザミオクルカスは横に広がり、サンスベリアは上に伸びます。いずれも弱い光に耐えます。置き場所に合わせて選び、自然光か育成ライトの光が葉に届くことを確かめましょう。",
+      "sections": [
+        {
+          "title": "下に空間のある棚にはポトス",
+          "html": "<p>棚の縁からつるを垂らせるので、下に伸びる余地を残します。緑葉か斑が控えめな品種が候補です。暗い場所では明るい斑が目立たなくなることがあります。 <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "幅のある隅にはザミオクルカス",
+          "html": "<p>つやのある小葉を付けた軸が弓なりに広がります。通路に張り出さないよう両側に余裕を取りましょう。地下茎に水を蓄えるので、鉢の深い部分まで確かめ、土が乾いてから水をやります。 <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "細い床面にはサンスベリア",
+          "html": "<p>葉が上向きにまとまって育ちます。床には背の高い品種、棚には小型の品種が向きます。倒れにくく底穴のある鉢を選び、新しい葉が伸びる高さも確保しましょう。 <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "葉の高さで光を確認する",
+          "html": "<p>照明を消して時間帯を変えながら眺めてみます。近くに窓があっても棚の奥では日光が届きにくい場合があります。窓のない部屋には育成ライトを用意しましょう。<a href=\"/ja/guides/indoor-plant-light-guide/#light-check\">窓辺の光チェック</a>も使えます。 <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "新芽の変化を見る",
+          "html": "<p>置いた日に一番新しい葉を撮影し、数週間後の葉と比べます。ポトスの葉が小さく間隔が開くなら、より明るい場所を試します。もともと成長の遅いザミオクルカスでは変化が小さいこともあります。</p>"
+        },
+        {
+          "title": "その場所に合う世話をする",
+          "html": "<p>暗めの場所では土が乾くまでに時間がかかります。同じ棚でも鉢ごとに確認しましょう。光のほかに家庭の条件も考慮したいときは、<a href=\"/ja/plants/finder/\">植物を探す</a>から候補を絞れます。</p>"
+        }
+      ]
+    },
+    "ko": {
+      "description": "선반에서 늘어지는 스킨답서스, 옆으로 퍼지는 금전수, 위로 자라는 산세베리아를 비교하고 공간의 너비와 잎에 닿는 빛에 맞춰 고르세요.",
+      "title": "빛이 적은 실내에 어울리는 식물 세 가지",
+      "answerHtml": "<p>스킨답서스는 아래로 늘어지고 금전수는 옆으로 퍼지며 산세베리아는 곧게 자랍니다. 모두 낮은 광량을 견딥니다. 공간에 맞게 고른 뒤 잎까지 자연광이나 식물등 빛이 닿는지 확인하세요.</p>",
+      "answer": "스킨답서스는 아래로 늘어지고 금전수는 옆으로 퍼지며 산세베리아는 곧게 자랍니다. 모두 낮은 광량을 견딥니다. 공간에 맞게 고른 뒤 잎까지 자연광이나 식물등 빛이 닿는지 확인하세요.",
+      "sections": [
+        {
+          "title": "아래가 트인 선반에는 스킨답서스",
+          "html": "<p>덩굴이 선반 가장자리로 늘어질 자리를 남겨 두세요. 초록색이거나 무늬가 적은 품종이 좋습니다. 빛이 약하면 밝은 무늬가 줄어들 수 있습니다. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "너비가 있는 구석에는 금전수",
+          "html": "<p>윤기 나는 잎이 붙은 줄기가 활처럼 벌어집니다. 통로를 침범하지 않도록 옆 공간을 두세요. 땅속줄기에 물을 저장하므로 흙이 마른 뒤 물을 주고 화분 깊숙한 곳도 확인하세요. <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "좁은 자리에는 산세베리아",
+          "html": "<p>곧게 선 잎이 무리를 이루어 자랍니다. 바닥에는 키가 큰 품종을, 좁은 창턱에는 작은 품종을 놓아 보세요. 구멍이 있고 안정적인 화분을 고르고 새잎이 자랄 높이를 확보하세요. <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "잎 높이에서 빛 확인하기",
+          "html": "<p>실내등을 끄고 시간대를 바꿔 가며 살펴보세요. 창문이 가까워도 깊은 선반 안쪽에는 빛이 잘 닿지 않을 수 있습니다. 창 없는 방이라면 식물등을 준비하세요. <a href=\"/ko/guides/indoor-plant-light-guide/#light-check\">창가 빛 점검</a>도 활용할 수 있습니다. <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "새로 난 잎 비교하기",
+          "html": "<p>들여온 날 가장 어린잎을 찍고 몇 주 뒤 새잎과 비교하세요. 스킨답서스 잎이 작아지고 사이가 벌어지면 더 밝은 곳을 시도해 보세요. 원래 더디게 자라는 금전수는 변화가 작을 수 있습니다.</p>"
+        },
+        {
+          "title": "그 자리에 맞게 돌보기",
+          "html": "<p>어두운 곳에서는 흙이 더디게 마를 수 있습니다. 같은 선반에 놓았더라도 화분마다 따로 확인하세요. 빛 외에 집안 조건까지 고려하려면 <a href=\"/ko/plants/finder/\">식물 찾기</a>를 이용하세요.</p>"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "description": "比較能垂吊的黃金葛、向兩側伸展的金錢樹與直立的虎尾蘭，依層架、寬角落或狹窄地面的空間挑選，再確認葉面能收到足夠的光。",
+      "title": "採光較弱的室內適合哪三種植物？",
+      "answerHtml": "<p>黃金葛的藤蔓會下垂，金錢樹往兩側展開，虎尾蘭則向上生長。三者都能耐受較弱的光線。先按空間挑選，再確認自然光或植物燈的光能照到葉片。</p>",
+      "answer": "黃金葛的藤蔓會下垂，金錢樹往兩側展開，虎尾蘭則向上生長。三者都能耐受較弱的光線。先按空間挑選，再確認自然光或植物燈的光能照到葉片。",
+      "sections": [
+        {
+          "title": "下方有空間的層架適合黃金葛",
+          "html": "<p>讓藤蔓自然垂過架子邊緣，在下方留下伸展空間。可選綠葉或斑紋較少的品種。光線不足時，原本鮮明的斑紋可能會變淡。 <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "寬一些的角落適合金錢樹",
+          "html": "<p>帶著光亮小葉的葉軸會向外彎展，靠近走道時更要預留兩側的空間。地下根莖能儲水，等介質乾了再澆，也要確認盆土深處的濕度。 <a href=\"https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/\">NC State Extension · Zamioculcas zamiifolia</a></p>"
+        },
+        {
+          "title": "狹窄地面適合虎尾蘭",
+          "html": "<p>虎尾蘭的葉片成叢直立。地面可放高株型，窗台則適合矮生品種。選用穩固、有排水孔的花盆，並為即將長高的新葉留出上方空間。 <a href=\"https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/\">NC State Extension · Dracaena trifasciata</a></p>"
+        },
+        {
+          "title": "從葉片高度檢查採光",
+          "html": "<p>關掉室內燈，在不同時段觀察預定位置。即使窗戶不遠，書架深處仍可能照不到多少日光。無窗空間應先配置植物燈，也能利用<a href=\"/zh-hant/guides/indoor-plant-light-guide/#light-check\">窗邊光線檢查</a>評估位置。 <a href=\"https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants\">University of Minnesota Extension</a></p>"
+        },
+        {
+          "title": "比較後來長出的新葉",
+          "html": "<p>剛移入時拍下最新的葉子，幾週後和新長出的葉片比較。若黃金葛葉片越長越小、葉間距拉長，可試著移往亮一些的位置。金錢樹本來就長得慢，變化可能很小。</p>"
+        },
+        {
+          "title": "依位置調整照顧方式",
+          "html": "<p>較暗處的盆土往往乾得慢，即使幾盆放在同一層架，也應分開檢查。還想一併考慮家中其他條件時，可用<a href=\"/zh-hant/plants/finder/\">植物挑選工具</a>縮小範圍。</p>"
         }
       ]
     }
@@ -7660,6 +8020,356 @@
     }
   },
   {
+    "slug": "pothos-cuttings-in-water",
+    "type": "guide",
+    "category": "growth",
+    "fieldImage": "pothos-node",
+    "published": "2026-12-01",
+    "reviewed": "2026-12-01",
+    "sources": [
+      {
+        "name": "Iowa State University Extension · Stem cuttings",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings"
+      },
+      {
+        "name": "Royal Horticultural Society · Epipremnum",
+        "url": "https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants"
+      },
+      {
+        "name": "NC State Extension · Epipremnum aureum",
+        "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+      }
+    ],
+    "related": [
+      "propagating-cuttings",
+      "potting-mix-and-drainage",
+      "indoor-plant-light-guide"
+    ],
+    "plants": [
+      "epipremnum-aureum"
+    ],
+    "en": {
+      "description": "Find the node on a pothos vine, make the cut in the right place and keep the leaves above water. See when new roots are ready for a small pot.",
+      "title": "How to root a pothos cutting in water",
+      "answerHtml": "<p>Follow a leaf stalk back to the main vine. The slightly swollen joint where they meet is the node. Take a section of healthy vine with two nodes. Submerge the lower node in water and keep a leaf at the top in the air.</p>",
+      "answer": "Follow a leaf stalk back to the main vine. The slightly swollen joint where they meet is the node. Take a section of healthy vine with two nodes. Submerge the lower node in water and keep a leaf at the top in the air.",
+      "sections": [
+        {
+          "title": "Find the joint that can grow roots",
+          "html": "<p>Start with a healthy length of golden pothos vine. Run a finger from the heart-shaped leaf down its slender stalk until you reach the thicker vine. You may notice a small brown bump there, the start of an aerial root. A loose leaf with only its stalk lacks the piece of vine needed to grow a new shoot. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Make a cut below a node",
+          "html": "<p>Choose a length with two nodes so you can place one in water and keep foliage on the other. Use clean, sharp scissors to cut the vine just below the lower joint. Remove the leaf attached to that joint, taking care to keep the joint itself intact. Leave one or two leaves near the tip. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Set up the glass",
+          "html": "<p>Use a clean glass with an opening wide enough to take out the cutting without catching the roots. Lower the bare node under the surface. Keep the leaves and their stalks clear of the water. Set the glass in bright, indirect daylight where it will stay at a fairly steady room temperature.</p>"
+        },
+        {
+          "title": "While the roots form",
+          "html": "<p>Check the water level as it evaporates. Keep the lower node submerged and replace the water once or twice a week. Take a quick look when you refill the glass. A pale, firm root growing from the node is progress. If the stem turns soft and collapses, start again with a fresh, healthy section.</p>"
+        },
+        {
+          "title": "Move the cutting to a pot",
+          "html": "<p>When the new roots are about 2.5 cm long, prepare a small pot with drainage holes and lightly moistened potting mix. Make a hole first and settle the roots in gently. Water and let the pot drain. Keep the mix lightly moist at first while the water-grown roots adjust to soil. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "If the cutting has not rooted",
+          "html": "<p>Look closely at what sits below the waterline. If all you see is the end of a leaf stalk, take another cutting that includes the main vine and a node. If the node is present and firm, check the light and give it more time. Compare the water and soil methods in the <a href=\"/guides/propagating-cuttings/\">cuttings guide</a>.</p>"
+        }
+      ]
+    },
+    "tr": {
+      "description": "Salon sarmaşığında kök verecek boğumu bul, çeliği doğru yerden kes ve yaprakları suyun dışında tut. Yeni kökler uzadığında küçük bir saksıya geçir.",
+      "title": "Salon sarmaşığı çeliği suda nasıl köklendirilir?",
+      "answerHtml": "<p>Bir yaprağın sapını ana gövdeye kadar takip et. Birleştikleri hafif kalınlaşmış yer boğumdur. İki boğumlu sağlıklı bir dal parçası seç. Alt boğumu suya indir, üstte en az bir yaprağı suyun dışında bırak.</p>",
+      "answer": "Bir yaprağın sapını ana gövdeye kadar takip et. Birleştikleri hafif kalınlaşmış yer boğumdur. İki boğumlu sağlıklı bir dal parçası seç. Alt boğumu suya indir, üstte en az bir yaprağı suyun dışında bırak.",
+      "sections": [
+        {
+          "title": "Kök verecek boğumu bul",
+          "html": "<p>Potos olarak da bilinen salon sarmaşığından (<em>Epipremnum aureum</em>) sağlıklı bir sürgün seç. Kalp biçimli bir yapraktan başlayıp ince yaprak sapını daha kalın olan ana gövdeye kadar izle. Birleşme yerinde küçük kahverengi bir çıkıntı görebilirsin. Bu, hava kökünün başlangıcıdır. Tek başına düşen bir yaprağın sapında, yeni sürgünü oluşturacak ana gövde parçası ve boğum bulunmayabilir. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Alt boğumun hemen altından kes",
+          "html": "<p>İki boğumlu bir parça seçersen bir boğumu suya koyarken üstteki yaprağı koruyabilirsin. Temiz ve keskin bir makasla alt boğumun biraz aşağısından kes. Bu boğuma bağlı yaprağı alırken boğumun kendisini zedeleme. Uca yakın bir ya da iki yaprak kalsın. Bardağa koymadan önce dalın hangi ucunun aşağı bakacağını kontrol et. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Bardağı hazırla",
+          "html": "<p>Kökler uzadıktan sonra çeliği takılmadan çıkarabileceğin geniş ağızlı, temiz bir bardak seç. Çıplak boğumu suyun altına indir. Yaprakları ve yaprak saplarını suyun üstünde bırak. Bardağı aydınlık, doğrudan güneş almayan ve sıcaklığı gün içinde fazla değişmeyen bir yere koy. Su seviyesini görebileceğin bir yer kontrol işini kolaylaştırır.</p>"
+        },
+        {
+          "title": "Kökler çıkarken neye bakmalı?",
+          "html": "<p>Su buharlaştıkça alt boğumun açıkta kalmamasını sağla. Haftada bir ya da iki defa suyu yenile. Bardağı doldururken boğumu da gözden geçir. Boğumdan çıkan açık renkli, diri bir kök gördüğünde çeliğin geliştiğini anlarsın. Gövde yumuşayıp dağılırsa ana bitkiden sağlam bir sürgün seçerek işlemi baştan yap.</p>"
+        },
+        {
+          "title": "Saksıya ne zaman geçmeli?",
+          "html": "<p>Yeni kökler yaklaşık iki buçuk santimetreye ulaştığında altında delikler olan küçük bir saksı hazırla. Hafifçe nemlendirilmiş saksı toprağında bir çukur aç. Kökleri zorlamadan yerleştir, üzerini toprakla kapat ve suladıktan sonra fazla suyun akmasını bekle. İlk günlerde sudan toprağa geçiş sırasında karışımı hafif nemli tut. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "Çelik henüz köklenmediyse",
+          "html": "<p>Su çizgisinin altında kalan kısmı dikkatle incele. Suda yalnızca bir yaprak sapının ucu varsa ana gövdeden boğum içeren yeni bir parça kes. Boğum yerindeyse ve sertliğini koruyorsa ışığı kontrol et ve biraz daha zaman tanı. Su ve toprak yöntemlerini karşılaştırmak için <a href=\"/tr/guides/propagating-cuttings/\">çelikle çoğaltma rehberine</a> göz atabilirsin.</p>\n<p>Gövdenin boğumlu kısmını camın kenarına yaslarsan su seviyesinin düştüğünü gözle fark edebilirsin. Köklerin ne kadar ilerlediğini görmek için çeliği her gün sudan çıkarmak yerine aynı açıdan bir fotoğraf çekip birkaç gün sonra karşılaştırabilirsin.</p>"
+        }
+      ]
+    },
+    "es": {
+      "description": "Localiza el nudo del poto, corta el tallo por debajo y deja las hojas fuera del agua. Aprende a reconocer cuándo pasar el esqueje a una maceta.",
+      "title": "Cómo enraizar un esqueje de poto en agua",
+      "answerHtml": "<p>Sigue el pecíolo de una hoja hasta el tallo principal. Allí verás una unión algo engrosada, el nudo. Elige un tramo sano con dos nudos, sumerge el inferior y deja una hoja por encima.</p>",
+      "answer": "Sigue el pecíolo de una hoja hasta el tallo principal. Allí verás una unión algo engrosada, el nudo. Elige un tramo sano con dos nudos, sumerge el inferior y deja una hoja por encima.",
+      "sections": [
+        {
+          "title": "Encuentra el nudo",
+          "html": "<p>El poto o potus (<em>Epipremnum aureum</em>) forma nudos a lo largo de la enredadera. Busca la unión de la hoja con el tallo. A veces se aprecia un pequeño bulto marrón, el inicio de una raíz aérea. Una hoja suelta con solo su pecíolo carece del nudo necesario para producir un brote nuevo. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Corta por debajo",
+          "html": "<p>Con tijeras limpias y afiladas, corta justo por debajo del nudo inferior. Retira la hoja de ese nudo sin dañar la unión. Conserva una o dos hojas en la parte superior. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Prepara el vaso",
+          "html": "<p>Elige un vaso limpio de boca ancha. Sumerge el nudo desnudo y mantén las hojas fuera del agua. Pon el vaso en un lugar cálido y luminoso, protegido del sol directo.</p>"
+        },
+        {
+          "title": "Observa las raíces",
+          "html": "<p>Repón el agua al evaporarse y cámbiala una o dos veces por semana. Busca raíces claras y firmes en el nudo. Si el tallo se ablanda y se deshace, empieza de nuevo con un tramo sano.</p>"
+        },
+        {
+          "title": "Pasa el esqueje a tierra",
+          "html": "<p>Cuando las raíces midan unos 2,5 cm, prepara una maceta pequeña con agujeros y sustrato ligeramente húmedo. Abre un hueco, coloca las raíces y riega. Mantén una humedad suave mientras se adapta. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "Si no aparecen raíces",
+          "html": "<p>Mira qué parte queda sumergida. Si solo ves el extremo de un pecíolo, toma otro esqueje con un trozo del tallo principal. Si el nudo está firme, revisa la luz y dale tiempo. Compara los métodos en la <a href=\"/es/guides/propagating-cuttings/\">guía de esquejes</a>.</p>"
+        }
+      ]
+    },
+    "fr": {
+      "description": "Repérez le nœud sur une tige de pothos, coupez au bon endroit et gardez les feuilles hors de l’eau. Observez les racines avant de mettre en pot.",
+      "title": "Bouturer un pothos dans l’eau",
+      "answerHtml": "<p>Suivez le pétiole d’une feuille jusqu’à la tige principale. À leur jonction se trouve un léger renflement, le nœud. Prélevez un morceau sain à deux nœuds et immergez celui du bas.</p>",
+      "answer": "Suivez le pétiole d’une feuille jusqu’à la tige principale. À leur jonction se trouve un léger renflement, le nœud. Prélevez un morceau sain à deux nœuds et immergez celui du bas.",
+      "sections": [
+        {
+          "title": "Repérer le nœud",
+          "html": "<p>À la jonction entre pétiole et tige, vous verrez parfois une petite bosse brune, l’ébauche d’une racine aérienne. Une feuille détachée avec son seul pétiole manque du morceau de tige qui permettra à une nouvelle pousse de se former. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Faire la coupe",
+          "html": "<p>Avec des ciseaux propres et affûtés, coupez juste sous le nœud inférieur. Enlevez la feuille de ce nœud en préservant la jonction. Gardez une ou deux feuilles en haut. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Préparer le verre",
+          "html": "<p>Choisissez un verre propre à ouverture assez large. Immergez le nœud dénudé, feuilles hors de l’eau. Placez le verre à la lumière indirecte et à température ambiante stable.</p>"
+        },
+        {
+          "title": "Suivre l’enracinement",
+          "html": "<p>Compensez l’évaporation et renouvelez l’eau une à deux fois par semaine. De petites racines claires et fermes partant du nœud indiquent une reprise. Si la tige se ramollit et se défait, prélevez une bouture saine.</p>"
+        },
+        {
+          "title": "Passer en pot",
+          "html": "<p>Vers 2,5 cm de longueur de racines, préparez un petit pot percé et du terreau légèrement humide. Faites un trou avant de glisser les racines. Arrosez, laissez égoutter puis gardez un peu d’humidité pendant la reprise. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "Si rien ne pousse",
+          "html": "<p>Examinez la partie immergée. S’il n’y a qu’un pétiole, prélevez une nouvelle bouture comportant un nœud sur la tige principale. Si le nœud reste ferme, vérifiez la lumière et patientez. Consultez le <a href=\"/fr/guides/propagating-cuttings/\">guide du bouturage</a> pour comparer les méthodes.</p>"
+        }
+      ]
+    },
+    "de": {
+      "description": "Finde den Knoten am Trieb deiner Efeutute, schneide den Steckling und halte seine Blätter über Wasser. So erkennst du den Zeitpunkt zum Eintopfen.",
+      "title": "Efeutute im Wasser vermehren",
+      "answerHtml": "<p>Verfolge den Blattstiel bis zum Haupttrieb. An der leicht verdickten Ansatzstelle sitzt der Knoten. Schneide ein gesundes Stück mit zwei Knoten, tauche den unteren ein und lasse oben ein Blatt stehen.</p>",
+      "answer": "Verfolge den Blattstiel bis zum Haupttrieb. An der leicht verdickten Ansatzstelle sitzt der Knoten. Schneide ein gesundes Stück mit zwei Knoten, tauche den unteren ein und lasse oben ein Blatt stehen.",
+      "sections": [
+        {
+          "title": "Den Knoten erkennen",
+          "html": "<p>Am Übergang vom Blattstiel zum Trieb sitzt häufig ein kleiner brauner Höcker, der Ansatz einer Luftwurzel. Ein loses Blatt samt Blattstiel hat ohne ein Stück Haupttrieb keinen Knoten, aus dem ein neuer Trieb wachsen kann. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Unterhalb des Knotens schneiden",
+          "html": "<p>Schneide mit einer sauberen, scharfen Schere knapp unter dem unteren Knoten. Entferne das Blatt an diesem Knoten, ohne die Ansatzstelle zu verletzen. Oben bleiben ein bis zwei Blätter. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Ein Glas vorbereiten",
+          "html": "<p>Wähle ein sauberes Glas mit weiter Öffnung. Tauche den freien Knoten ein. Die Blätter bleiben über Wasser. Stelle das Glas an einen hellen Platz mit indirektem Licht und gleichmäßiger Zimmertemperatur.</p>"
+        },
+        {
+          "title": "Die Wurzeln beobachten",
+          "html": "<p>Fülle verdunstetes Wasser nach und wechsle es ein- bis zweimal pro Woche. Helle, feste Wurzeln am Knoten zeigen Fortschritt. Wird der Trieb weich und zerfällt, beginne mit einem frischen Steckling.</p>"
+        },
+        {
+          "title": "In Erde umsetzen",
+          "html": "<p>Sind die Wurzeln etwa 2,5 cm lang, fülle einen kleinen Topf mit Abzugslöchern mit leicht feuchter Erde. Setze die Wurzeln in ein vorbereitetes Loch. Gieße an und halte die Erde anfangs leicht feucht. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "Wenn keine Wurzeln kommen",
+          "html": "<p>Prüfe, ob wirklich ein Knoten unter Wasser liegt. Ist dort nur ein Blattstiel, brauchst du ein neues Stück Haupttrieb. Ist der Knoten fest, kontrolliere das Licht und warte ab. Mehr dazu im <a href=\"/de/guides/propagating-cuttings/\">Ratgeber zur Stecklingsvermehrung</a>.</p>"
+        }
+      ]
+    },
+    "pt": {
+      "description": "Identifique o nó da jiboia, corte o ramo no ponto certo e mantenha as folhas fora da água. Veja quando as raízes estão prontas para passar ao vaso.",
+      "title": "Como enraizar uma muda de jiboia na água",
+      "answerHtml": "<p>Siga o cabinho da folha até o ramo principal. A parte um pouco mais grossa nessa junção é o nó. Escolha um trecho saudável com dois nós, mergulhe o de baixo e deixe uma folha acima da água.</p>",
+      "answer": "Siga o cabinho da folha até o ramo principal. A parte um pouco mais grossa nessa junção é o nó. Escolha um trecho saudável com dois nós, mergulhe o de baixo e deixe uma folha acima da água.",
+      "sections": [
+        {
+          "title": "Encontre o nó",
+          "html": "<p>Observe o ponto em que a folha se prende ao ramo. Às vezes há uma saliência marrom, o início de uma raiz aérea. Uma folha solta que traz apenas o cabinho não tem o pedaço de ramo necessário para brotar. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Faça o corte",
+          "html": "<p>Com uma tesoura limpa e afiada, corte logo abaixo do nó inferior. Retire a folha desse nó sem ferir a junção. Deixe uma ou duas folhas na ponta. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Prepare o copo",
+          "html": "<p>Use um copo limpo de boca larga. Mergulhe o nó sem folha e mantenha a folhagem fora da água. Coloque em um lugar com claridade indireta e temperatura estável.</p>"
+        },
+        {
+          "title": "Acompanhe as raízes",
+          "html": "<p>Complete a água que evaporar e troque tudo uma ou duas vezes por semana. Raízes claras e firmes saindo do nó indicam desenvolvimento. Se o ramo amolecer e se desfizer, recomece com um trecho sadio.</p>"
+        },
+        {
+          "title": "Transfira para o vaso",
+          "html": "<p>Quando as raízes chegarem a cerca de 2,5 cm, prepare um vaso pequeno com furos e substrato levemente úmido. Abra uma cova, acomode as raízes e regue. Mantenha um pouco de umidade no início da adaptação. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "Se a muda não enraizar",
+          "html": "<p>Veja o que está mergulhado. Se houver apenas um pecíolo, retire outra muda com um nó do ramo principal. Se o nó estiver firme, confira a luz e espere. Compare os métodos no <a href=\"/pt/guides/propagating-cuttings/\">guia de propagação por estacas</a>.</p>"
+        }
+      ]
+    },
+    "it": {
+      "description": "Individua il nodo sul tralcio del pothos, taglia nel punto giusto e lascia le foglie fuori dall’acqua. Scopri quando trasferire la talea in vaso.",
+      "title": "Come far radicare una talea di pothos in acqua",
+      "answerHtml": "<p>Segui il picciolo di una foglia fino al fusto principale. Nel punto di incontro trovi un leggero rigonfiamento, il nodo. Preleva un pezzo sano con due nodi e immergi quello inferiore.</p>",
+      "answer": "Segui il picciolo di una foglia fino al fusto principale. Nel punto di incontro trovi un leggero rigonfiamento, il nodo. Preleva un pezzo sano con due nodi e immergi quello inferiore.",
+      "sections": [
+        {
+          "title": "Riconosci il nodo",
+          "html": "<p>Nel punto in cui la foglia si unisce al tralcio si vede a volte una piccola protuberanza marrone, l’inizio di una radice aerea. Una foglia staccata con il solo picciolo è priva del nodo da cui può partire un nuovo germoglio. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "Taglia sotto il nodo",
+          "html": "<p>Usa forbici pulite e affilate per tagliare appena sotto il nodo inferiore. Togli la foglia da quel nodo senza danneggiarlo. Conserva una o due foglie nella parte alta. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "Prepara il bicchiere",
+          "html": "<p>Usa un bicchiere pulito a bocca larga. Il nodo spoglio va sott’acqua, mentre le foglie restano fuori. Scegli un angolo luminoso senza sole diretto e con temperatura abbastanza stabile.</p>"
+        },
+        {
+          "title": "Osserva le radici",
+          "html": "<p>Rabbocca l’acqua evaporata e cambiala una o due volte alla settimana. Radici chiare e sode che escono dal nodo indicano che la talea sta attecchendo. Se il fusto diventa molle e si sfalda, riparti da un tratto sano.</p>"
+        },
+        {
+          "title": "Passa al vaso",
+          "html": "<p>Con radici lunghe circa 2,5 cm, prepara un piccolo vaso forato con terriccio appena umido. Apri un foro, inserisci delicatamente le radici e annaffia. All’inizio mantieni il terriccio leggermente umido. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "Se non spuntano radici",
+          "html": "<p>Controlla la parte sommersa. Se vedi solo un picciolo, serve un altro pezzo di tralcio con un nodo. Se il nodo è sodo, controlla la luce e aspetta ancora. Puoi confrontare i metodi nella <a href=\"/it/guides/propagating-cuttings/\">guida alle talee</a>.</p>"
+        }
+      ]
+    },
+    "ja": {
+      "description": "ポトスのつるから根を出す節を見つけ、切る位置と水に入れる部分を確認しましょう。新しい根が伸びてから鉢に移すまでの手順を解説します。",
+      "title": "ポトスを水挿しで増やす方法",
+      "answerHtml": "<p>葉柄をつるまでたどると、付け根に少しふくらんだ節があります。元気なつるから節を二つ含む部分を切り、下の節を水につけて上の葉を水面から出します。</p>",
+      "answer": "葉柄をつるまでたどると、付け根に少しふくらんだ節があります。元気なつるから節を二つ含む部分を切り、下の節を水につけて上の葉を水面から出します。",
+      "sections": [
+        {
+          "title": "根が出る節を探す",
+          "html": "<p>葉柄とつるのつなぎ目には、小さな茶色い突起が見えることがあります。これは気根のもとです。葉柄だけが付いた葉には、新しい芽を出すための茎の節がありません。 <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "節の下で切る",
+          "html": "<p>清潔でよく切れるはさみで下側の節のすぐ下を切ります。節を傷つけないように下の葉を取り、上側には葉を一、二枚残します。 <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "グラスに挿す",
+          "html": "<p>根が伸びても取り出しやすい、口の広い清潔なグラスを用意します。葉を取った節だけを水につけ、葉は水面より上に出します。明るい日陰で室温の安定した場所に置きます。</p>"
+        },
+        {
+          "title": "発根を見守る",
+          "html": "<p>蒸発した分を足し、週に一、二回は水を交換します。節から白っぽく張りのある根が出たら順調です。茎が柔らかく崩れたら、健康なつるから取り直しましょう。</p>"
+        },
+        {
+          "title": "小鉢に植える",
+          "html": "<p>根が約2.5センチになったら、底穴のある小鉢に少し湿らせた土を入れます。先に穴を開けて根をそっと収め、水をやってよく切ります。土に慣れるまでは軽く湿った状態を保ちます。 <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "根が出ないとき",
+          "html": "<p>水の中に葉柄しかなければ、つるの節が付いた挿し穂を取り直します。節が硬くしっかりしていれば、置き場所の明るさを確認して待ちましょう。<a href=\"/ja/guides/propagating-cuttings/\">挿し木のガイド</a>では用土に挿す方法とも比較できます。</p>"
+        }
+      ]
+    },
+    "ko": {
+      "description": "스킨답서스 줄기에서 뿌리가 나올 마디를 찾고 잎을 물 위에 둔 채 삽수를 기르는 방법부터 작은 화분으로 옮길 시점까지 알아보세요.",
+      "title": "스킨답서스 물꽂이로 뿌리 내리는 법",
+      "answerHtml": "<p>잎자루를 따라 덩굴줄기까지 내려가면 살짝 도톰한 마디가 보입니다. 건강한 줄기에서 마디 두 개가 있는 부분을 잘라 아래 마디는 물에 담그고 위쪽 잎은 물 밖에 두세요.</p>",
+      "answer": "잎자루를 따라 덩굴줄기까지 내려가면 살짝 도톰한 마디가 보입니다. 건강한 줄기에서 마디 두 개가 있는 부분을 잘라 아래 마디는 물에 담그고 위쪽 잎은 물 밖에 두세요.",
+      "sections": [
+        {
+          "title": "마디 찾기",
+          "html": "<p>잎자루와 줄기가 만나는 곳을 살펴보면 공중뿌리가 될 작은 갈색 돌기가 보이기도 합니다. 잎자루만 붙은 낱잎에는 새순이 자랄 줄기 마디가 없습니다. <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "마디 아래 자르기",
+          "html": "<p>깨끗하고 잘 드는 가위로 아래쪽 마디 바로 밑을 자르세요. 마디를 다치지 않게 아래 잎을 떼고 위쪽 잎 한두 장을 남깁니다. <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "유리잔에 꽂기",
+          "html": "<p>뿌리가 자란 뒤에도 꺼내기 쉬운 넓은 입구의 깨끗한 잔을 고르세요. 잎을 뗀 마디는 물속에, 잎은 수면 위에 두고 직사광선이 닿지 않는 밝은 곳에 놓습니다.</p>"
+        },
+        {
+          "title": "새 뿌리 관찰하기",
+          "html": "<p>물이 줄면 보충하고 일주일에 한두 번 갈아 주세요. 마디에서 밝고 단단한 뿌리가 나오면 잘 자라는 중입니다. 줄기가 물러서 허물어진다면 건강한 부분으로 다시 시작하세요.</p>"
+        },
+        {
+          "title": "작은 화분으로 옮기기",
+          "html": "<p>뿌리가 약 2.5cm 자라면 구멍이 있는 작은 화분에 약간 촉촉한 흙을 담으세요. 미리 구멍을 내고 뿌리를 살며시 넣은 뒤 물을 주고 빼세요. 뿌리가 적응하는 동안은 흙의 촉촉함을 유지합니다. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "뿌리가 보이지 않을 때",
+          "html": "<p>수면 아래에 잎자루 끝만 있다면 줄기 마디가 포함된 삽수를 새로 준비하세요. 마디가 단단하다면 빛을 확인하고 조금 더 기다려 보세요. 흙꽂이와의 차이는 <a href=\"/ko/guides/propagating-cuttings/\">꺾꽂이 안내</a>에서 확인할 수 있습니다.</p>"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "description": "找出黃金葛藤蔓上會長根的節點，掌握下剪的位置、葉片與水面的高度，並從根的長度判斷什麼時候適合把插穗移進小盆。",
+      "title": "黃金葛水插發根的方法",
+      "answerHtml": "<p>沿著葉柄找到與主莖相連、略微膨大的節點。從健康藤蔓上剪取帶有兩個節的莖段，把下方的節浸入水中，讓上方保留的葉片露在水面上。</p>",
+      "answer": "沿著葉柄找到與主莖相連、略微膨大的節點。從健康藤蔓上剪取帶有兩個節的莖段，把下方的節浸入水中，讓上方保留的葉片露在水面上。",
+      "sections": [
+        {
+          "title": "找到會長根的節點",
+          "html": "<p>觀察葉柄和藤蔓的連接處，有時可以看到小小的褐色突起，那是氣生根的起點。如果手上只有一片葉子和葉柄，就少了長出新芽所需的莖節。 <a href=\"https://plants.ces.ncsu.edu/plants/epipremnum-aureum/\">NC State Extension · Epipremnum aureum</a></p>"
+        },
+        {
+          "title": "從節點下方剪下",
+          "html": "<p>以乾淨鋒利的剪刀，在下方節點的正下方剪斷。輕輕取下該節上的葉片，保留完整的節點，上端留一到兩片葉子。 <a href=\"https://www.rhs.org.uk/plants/types/houseplants/how-to-take-cuttings-from-houseplants\">Royal Horticultural Society · Epipremnum</a></p>"
+        },
+        {
+          "title": "把插穗放入玻璃杯",
+          "html": "<p>選乾淨的廣口杯，日後取出時才不會扯傷根。將去葉的節點浸入水中，葉片留在水面以上，杯子放在室溫穩定、明亮而沒有日光直射的位置。</p>"
+        },
+        {
+          "title": "觀察新根",
+          "html": "<p>水蒸發後記得補水，每週換水一至兩次。節點長出淺色、結實的根，代表已經發根。如果莖部變軟潰爛，另取一段健康藤蔓重新開始。</p>"
+        },
+        {
+          "title": "移入小盆",
+          "html": "<p>根長約二點五公分時，準備有底孔的小盆和微濕的介質。先挖洞，輕輕把根放入，再澆水並瀝乾。剛換到土裡的幾天，讓介質維持微微濕潤。 <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings\">Iowa State University Extension</a></p>"
+        },
+        {
+          "title": "遲遲沒發根怎麼辦",
+          "html": "<p>先看水面下方是否只有葉柄末端。若是，重新剪取帶莖節的插穗。如果節點仍然結實，就檢查光線，再多等一陣子。<a href=\"/zh-hant/guides/propagating-cuttings/\">扦插繁殖指南</a>也有水插與土插的比較。</p>"
+        }
+      ]
+    }
+  },
+  {
     "slug": "potting-mix-and-drainage",
     "type": "guide",
     "category": "water",
@@ -8087,9 +8797,9 @@
       }
     ],
     "related": [
+      "pothos-cuttings-in-water",
       "potting-mix-and-drainage",
-      "watering-houseplants",
-      "when-to-repot-houseplants"
+      "watering-houseplants"
     ],
     "plants": [
       "epipremnum-aureum",
@@ -9993,6 +10703,356 @@
     }
   },
   {
+    "slug": "watering-aloe-vera-in-pots",
+    "type": "guide",
+    "category": "water",
+    "fieldImage": "aloe-watering",
+    "published": "2026-12-01",
+    "reviewed": "2026-12-01",
+    "sources": [
+      {
+        "name": "NC State Extension · Aloe vera",
+        "url": "https://plants.ces.ncsu.edu/plants/aloe-vera/"
+      },
+      {
+        "name": "Royal Horticultural Society · Aloe vera",
+        "url": "https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight"
+      },
+      {
+        "name": "Wisconsin Horticulture · Aloe",
+        "url": "https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/"
+      }
+    ],
+    "related": [
+      "watering-houseplants",
+      "potting-mix-and-drainage",
+      "root-rot"
+    ],
+    "plants": [
+      "aloe-vera"
+    ],
+    "en": {
+      "description": "Check a potted aloe below the dry surface, water the root ball evenly and spot a pot that stays wet too long. Learn what changes beside a winter window.",
+      "title": "When to water aloe vera in a pot",
+      "answerHtml": "<p>Wait until the potting mix has dried through. Then water it thoroughly, let the pot drain, and empty the saucer. If the surface looks dusty but the bottom still feels damp, put the watering can away for today.</p>",
+      "answer": "Wait until the potting mix has dried through. Then water it thoroughly, let the pot drain, and empty the saucer. If the surface looks dusty but the bottom still feels damp, put the watering can away for today.",
+      "sections": [
+        {
+          "title": "Look deeper than the surface",
+          "html": "<p>The mix at the rim can turn pale within a day while the centre is still wet. Slip a clean wooden skewer down near the edge, away from the base of the plant. Pull it out and feel it. Damp particles clinging to the lower end are a reason to wait. Lift the pot as a second check. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Learn the weight of your own pot",
+          "html": "<p>Next time the mix is dry all the way down, lift the pot before watering. Lift it again once the excess water has run off. Remember that difference. A heavy ceramic cover can hide it, so lift the inner pot on its own. Use the change in weight alongside the skewer check.</p>"
+        },
+        {
+          "title": "Water the entire root ball",
+          "html": "<p>Take the pot to the sink and pour slowly over the mix, working around the rosette. Let water run freely from the drainage holes. Give the pot time to finish dripping before you return it to its saucer or cover. Small daily sips make it easy to wet one patch repeatedly and miss the rest. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "When the pot stays heavy",
+          "html": "<p>Take the inner pot out of its cover and look underneath. Empty any standing water and check that the holes are open. Dense compost or a large volume of unused mix will stay damp longer. If that keeps happening, check the container and the <a href=\"/guides/potting-mix-and-drainage/\">potting mix and drainage</a> before changing how much you pour.</p>"
+        },
+        {
+          "title": "What a soft leaf can tell you",
+          "html": "<p>A soft leaf alone cannot tell you when to water. If the base feels soft while the mix is still wet, look at the roots before reaching for the can. Firm roots and soft, discoloured roots call for different care. The <a href=\"/guides/root-rot/\">root rot guide</a> shows how to inspect them with minimal disturbance.</p>"
+        },
+        {
+          "title": "Reset after a change of season",
+          "html": "<p>A pot that dried quickly in a bright summer window may stay heavy for much longer in a cool, darker room. Note the date of the check and how the mix felt at depth. Check again later. Once you know the pattern in that room, a reminder can prompt the next check. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "tr": {
+      "description": "Saksıdaki aloe veranın toprağını derinden kontrol etmeyi, suyu köklere ulaştırmayı ve kışın uzun süre ıslak kalan saksıda neye bakacağını öğren.",
+      "title": "Saksıda aloe vera ne zaman sulanır?",
+      "answerHtml": "<p>Sulamadan önce toprağın saksının dibine kadar kurumasını bekle. Kuruduğunda toprağın tamamını sula, fazla suyun akmasına izin ver ve tabağı boşalt. Yüzey kuru görünse bile alt kısım nemliyse bugün su vermene gerek yok.</p>",
+      "answer": "Sulamadan önce toprağın saksının dibine kadar kurumasını bekle. Kuruduğunda toprağın tamamını sula, fazla suyun akmasına izin ver ve tabağı boşalt. Yüzey kuru görünse bile alt kısım nemliyse bugün su vermene gerek yok.",
+      "sections": [
+        {
+          "title": "Yüzeyin altındaki nemi kontrol et",
+          "html": "<p>Saksının kenarındaki toprak bir günde açık renge dönebilir. Ortadaki ve dipteki toprak ise hâlâ ıslak olabilir. Temiz bir tahta çubuğu gövdeden uzak bir noktadan saksının kenarına doğru dikkatlice batır. Çektiğinde alt ucuna nemli toprak yapışıyorsa biraz daha bekle. Sonra saksıyı eline alıp ağırlığını da kontrol et. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Kendi saksının ağırlığını tanı",
+          "html": "<p>Toprağın bütünüyle kuru olduğu bir gün, sulamadan önce saksıyı kaldır. Suladıktan ve fazla su süzüldükten sonra tekrar kaldırıp farkı hisset. Ağır bir dış saksı bu farkı anlamayı güçleştirir. Kontrolü her defasında iç saksıyı tek başına kaldırarak yaparsan bir sonraki sulamada kıyaslayabileceğin daha iyi bir ölçün olur.</p>"
+        },
+        {
+          "title": "Suyu köklerin tamamına ulaştır",
+          "html": "<p>Saksıyı lavaboya al ve suyu yaprakların oluşturduğu rozetin etrafındaki toprağa yavaşça dök. Suyu farklı noktalara paylaştır ki karışım eşit biçimde ıslansın. Fazlalık dipteki deliklerden çıkınca damlamanın bitmesini bekle. Tabağa veya dış saksıya biriken suyu boşalt. Her gün aynı noktaya az miktarda su dökünce köklerin bir kısmı kuru kalabilir. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "Saksı günlerce ağır kalıyorsa",
+          "html": "<p>İç saksıyı dış kaptan çıkar ve tabanına bak. Biriken suyu dök, deliklerin açık olduğunu doğrula. Sıkışmış toprak veya köklerin dolduramadığı kadar büyük bir kap kurumayı geciktirebilir. Bu durum tekrarlanıyorsa sulama aralığını değiştirmeden önce mevcut kabı ve <a href=\"/tr/guides/potting-mix-and-drainage/\">saksı karışımının drenajını</a> gözden geçir. Tabakta ertesi gün yeniden su birikip birikmediğine de bak.</p>"
+        },
+        {
+          "title": "Yumuşak bir yaprağı nasıl yorumlamalı?",
+          "html": "<p>Tek bir yaprağın yumuşaması sulama kararı vermek için yeterli bilgi sağlamaz. Toprak hâlâ nemliyken bitkinin tabanı da yumuşamışsa su eklemeden önce köklere bak. Sağlam, diri köklerle yumuşayıp rengi koyulaşan kökler farklı bakım ister. <a href=\"/tr/guides/root-rot/\">Kök çürüklüğü rehberi</a> bitkiyi gereksiz yere hırpalamadan bu kontrolü nasıl yapacağını anlatıyor.</p>"
+        },
+        {
+          "title": "Mevsim değişince kontrolü yenile",
+          "html": "<p>Yazın aydınlık pencere önünde hızla hafifleyen bir saksı, kışın serin bir odada çok daha uzun süre nemli kalabilir. Baktığın tarihi ve dipteki toprağın nasıl hissettirdiğini not et. Bir sonraki kontrolde aynı noktaya bak. Birkaç gözlemden sonra o odadaki kuruma hızını tanırsın ve hatırlatmayı buna göre ayarlayabilirsin. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>\n<p>Pencere değiştiğinde önceki gözlemlerinle karşılaştırmak için saksının yeni yerini de not al. Suladığın gün ile sadece kontrol ettiğin günü ayrı kaydetmek, özellikle evde bitkiyle birden fazla kişi ilgileniyorsa aynı saksıya kısa arayla yeniden su verilmesini önler.</p>"
+        }
+      ]
+    },
+    "fr": {
+      "description": "Apprenez à vérifier la terre au fond du pot, à arroser toute la motte et à reconnaître un substrat qui reste humide quand la lumière baisse en hiver.",
+      "title": "Quand arroser un aloe vera en pot ?",
+      "answerHtml": "<p>Attendez que la motte soit sèche en profondeur. Arrosez alors toute la terre, laissez l’eau s’écouler et videz la soucoupe. Une surface claire et sèche peut cacher de l’humidité au fond.</p>",
+      "answer": "Attendez que la motte soit sèche en profondeur. Arrosez alors toute la terre, laissez l’eau s’écouler et videz la soucoupe. Une surface claire et sèche peut cacher de l’humidité au fond.",
+      "sections": [
+        {
+          "title": "Sonder la terre en profondeur",
+          "html": "<p>Glissez une baguette en bois propre le long de la paroi, à distance de la rosette. Si de la terre humide adhère à son extrémité, attendez avant d’arroser. Soulevez aussi le pot pour confirmer votre impression. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Mémoriser le poids du pot",
+          "html": "<p>Soupesez le pot lorsque le substrat est sec, puis après un arrosage bien égoutté. Sortez-le de son cache-pot pour sentir la différence. Vous aurez ainsi un repère propre à votre aloe.</p>"
+        },
+        {
+          "title": "Mouiller toute la motte",
+          "html": "<p>Au-dessus de l’évier, versez lentement sur la terre, tout autour de la rosette. Laissez l’eau sortir par les trous et attendez la fin de l’égouttage. Videz la soucoupe avant de remettre le pot en place. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "Si le pot reste lourd",
+          "html": "<p>Vérifiez qu’aucune eau ne stagne dans le cache-pot. Un terreau compact ou un pot surdimensionné sèchent lentement. Vérifiez le <a href=\"/fr/guides/potting-mix-and-drainage/\">substrat et le drainage</a> si le problème se répète.</p>"
+        },
+        {
+          "title": "Interpréter une feuille molle",
+          "html": "<p>Touchez la base et vérifiez la terre en profondeur avant d’ajouter de l’eau. Si les deux sont molles et humides, examinez les racines. Le <a href=\"/fr/guides/root-rot/\">guide sur la pourriture des racines</a> explique comment distinguer les parties fermes des tissus abîmés.</p>"
+        },
+        {
+          "title": "Adapter le rythme en hiver",
+          "html": "<p>Un aloe près d’une fenêtre estivale peut sécher bien plus vite que dans une pièce fraîche en hiver. Notez la date du contrôle et l’humidité au fond du pot. Programmez le prochain contrôle d’après ces observations. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "es": {
+      "description": "Comprueba la humedad en el fondo de la maceta, aprende a mojar todo el cepellón y descubre por qué un aloe vera puede tardar más en secarse en invierno.",
+      "title": "Cuándo regar el aloe vera en maceta",
+      "answerHtml": "<p>Espera a que el sustrato se seque hasta el fondo. Entonces riégalo a fondo, deja escurrir la maceta y vacía el plato. Una superficie polvorienta puede ocultar humedad alrededor de las raíces.</p>",
+      "answer": "Espera a que el sustrato se seque hasta el fondo. Entonces riégalo a fondo, deja escurrir la maceta y vacía el plato. Una superficie polvorienta puede ocultar humedad alrededor de las raíces.",
+      "sections": [
+        {
+          "title": "Comprueba el fondo",
+          "html": "<p>Introduce una varilla limpia de madera junto al borde, lejos de la roseta. Si sale con tierra húmeda adherida a la punta, espera. Levanta también la maceta para contrastar esa primera impresión. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Aprende cuánto pesa",
+          "html": "<p>Sopesa la maceta cuando el sustrato esté seco y repite tras regar y escurrir. Sácala del cubremacetas para que su peso no oculte la diferencia. Esa referencia te servirá la próxima vez.</p>"
+        },
+        {
+          "title": "Moja todo el cepellón",
+          "html": "<p>Lleva la maceta al fregadero y vierte el agua despacio sobre la tierra alrededor de la roseta. Deja que salga por los orificios. Cuando deje de gotear, vacía el plato antes de devolverla a su sitio. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "Si tarda mucho en secarse",
+          "html": "<p>Busca agua acumulada bajo la maceta y comprueba que los orificios estén libres. Un recipiente demasiado grande o una mezcla compacta puede seguir húmeda durante días. Revisa el <a href=\"/es/guides/potting-mix-and-drainage/\">sustrato y el drenaje</a>.</p>"
+        },
+        {
+          "title": "Qué indica una hoja blanda",
+          "html": "<p>Una sola hoja no basta para decidir el riego. Si la base se ablanda y la tierra sigue húmeda, revisa las raíces. La <a href=\"/es/guides/root-rot/\">guía de pudrición de raíces</a> ayuda a distinguir tejido firme de zonas blandas y oscuras.</p>"
+        },
+        {
+          "title": "Ajusta los controles al invierno",
+          "html": "<p>Una habitación fresca con menos luz retrasa el secado. Anota la fecha y cómo estaba la tierra en profundidad. Compara varias observaciones antes de fijar un nuevo recordatorio para revisar el aloe. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "de": {
+      "description": "Prüfe die Erde bis zum Topfboden, gieße den ganzen Wurzelballen und erkenne, warum eine Aloe vera im kühlen Winterquartier länger feucht bleibt.",
+      "title": "Wann braucht Aloe vera im Topf Wasser?",
+      "answerHtml": "<p>Warte, bis die Erde bis unten trocken ist. Gieße dann gründlich, lass das Wasser ablaufen und leere den Untersetzer. Unter einer hellen, trockenen Oberfläche kann es noch feucht sein.</p>",
+      "answer": "Warte, bis die Erde bis unten trocken ist. Gieße dann gründlich, lass das Wasser ablaufen und leere den Untersetzer. Unter einer hellen, trockenen Oberfläche kann es noch feucht sein.",
+      "sections": [
+        {
+          "title": "Tiefer in den Topf schauen",
+          "html": "<p>Schiebe ein sauberes Holzstäbchen neben der Topfwand vorsichtig in die Erde. Bleibt unten feuchte Erde daran hängen, hat das Gießen noch Zeit. Hebe den Topf als zweite Kontrolle an. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Das Gewicht kennenlernen",
+          "html": "<p>Hebe den trockenen Innentopf einmal vor und einmal nach dem Gießen und Abtropfen an. Ein schwerer Übertopf verdeckt den Unterschied. Mit der Zeit erkennst du, wie sich der trockene Ballen anfühlt.</p>"
+        },
+        {
+          "title": "Den ganzen Ballen wässern",
+          "html": "<p>Stelle die Aloe ins Spülbecken. Gieße langsam rund um die Rosette auf die Erde, bis Wasser aus den Löchern läuft. Warte, bis nichts mehr tropft, und leere den Untersetzer. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "Wenn der Topf schwer bleibt",
+          "html": "<p>Unter dem Innentopf darf kein Wasser stehen. Ein zu großer Topf oder verdichtete Erde trocknet langsam ab. Prüfe bei wiederholt nasser Erde <a href=\"/de/guides/potting-mix-and-drainage/\">Substrat und Wasserabzug</a>.</p>"
+        },
+        {
+          "title": "Was ein weiches Blatt bedeutet",
+          "html": "<p>Prüfe neben dem Blatt die Basis und die Erde. Ist die Basis weich und der Ballen feucht, sieh dir vor dem nächsten Gießen die Wurzeln an. Der <a href=\"/de/guides/root-rot/\">Ratgeber zu Wurzelfäule</a> beschreibt, woran du geschädigtes Gewebe erkennst.</p>"
+        },
+        {
+          "title": "Im Winter neu beobachten",
+          "html": "<p>Ein Topf am hellen Sommerfenster trocknet schneller als im kühlen Winterzimmer. Notiere das Datum und die Feuchte am Topfboden. Richte den nächsten Kontrolltermin nach deinen Beobachtungen. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "pt": {
+      "description": "Veja como testar a umidade no fundo do vaso, molhar todo o torrão da babosa e reconhecer quando o substrato demora a secar em um ambiente mais frio.",
+      "title": "Quando regar a babosa em vaso",
+      "answerHtml": "<p>Para regar a babosa (<em>Aloe vera</em>), espere o substrato secar até o fundo. Regue por completo, deixe a água escorrer e esvazie o pratinho. A superfície pode parecer seca enquanto as raízes ainda estão úmidas.</p>",
+      "answer": "Para regar a babosa (*Aloe vera*), espere o substrato secar até o fundo. Regue por completo, deixe a água escorrer e esvazie o pratinho. A superfície pode parecer seca enquanto as raízes ainda estão úmidas.",
+      "sections": [
+        {
+          "title": "Teste além da superfície",
+          "html": "<p>Introduza um palito de madeira limpo perto da parede do vaso, longe da base das folhas. Se a ponta sair com terra úmida grudada, espere. Levante o vaso para conferir o peso. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Conheça o peso do seu vaso",
+          "html": "<p>Levante o vaso quando a terra estiver seca e de novo após a rega, depois que a água escorrer. Tire-o do cachepô para sentir melhor a diferença. Guarde essa referência para o próximo teste.</p>"
+        },
+        {
+          "title": "Molhe todo o torrão",
+          "html": "<p>Na pia, despeje a água devagar sobre o substrato, em volta da roseta. Deixe a água sair pelos furos. Quando terminar de pingar, esvazie o pratinho e devolva a babosa ao lugar. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "Se o vaso continua pesado",
+          "html": "<p>Procure água parada dentro do cachepô e confira os furos de drenagem. Terra compactada e vasos muito grandes secam devagar. Se isso acontecer sempre, reveja o <a href=\"/pt/guides/potting-mix-and-drainage/\">substrato e a drenagem</a>.</p>"
+        },
+        {
+          "title": "O que observar numa folha mole",
+          "html": "<p>Observe também a base da planta e a umidade no fundo do vaso. Se a base amolecer com a terra ainda úmida, examine as raízes. O <a href=\"/pt/guides/root-rot/\">guia sobre podridão das raízes</a> explica como distinguir tecidos firmes dos danificados.</p>"
+        },
+        {
+          "title": "Mude os controles com a estação",
+          "html": "<p>O mesmo vaso pode secar depressa numa janela no verão e continuar úmido por dias num cômodo frio. Anote a data e a umidade no fundo. Use essas observações para decidir quando verificar novamente. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "it": {
+      "description": "Controlla il terriccio sul fondo, bagna tutta la zolla e scopri perché un vaso di aloe vera può rimanere umido più a lungo con la luce invernale.",
+      "title": "Quando annaffiare l’aloe vera in vaso",
+      "answerHtml": "<p>Aspetta che la terra sia asciutta fino in fondo. A quel punto bagna tutta la zolla, lascia scolare e svuota il sottovaso. La superficie chiara può nascondere umidità vicino alle radici.</p>",
+      "answer": "Aspetta che la terra sia asciutta fino in fondo. A quel punto bagna tutta la zolla, lascia scolare e svuota il sottovaso. La superficie chiara può nascondere umidità vicino alle radici.",
+      "sections": [
+        {
+          "title": "Controlla in profondità",
+          "html": "<p>Infila uno stecchino di legno pulito lungo il bordo del vaso, lontano dalla rosetta. Se sulla punta rimane terriccio umido, aspetta. Solleva il vaso per avere un secondo indizio. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "Impara il peso del vaso",
+          "html": "<p>Solleva il vaso interno quando il terriccio è asciutto e ripeti dopo l’annaffiatura, a sgocciolamento finito. Toglilo dal coprivaso, che potrebbe rendere meno evidente la differenza di peso.</p>"
+        },
+        {
+          "title": "Bagna tutta la zolla",
+          "html": "<p>Porta il vaso al lavello e versa lentamente sul terriccio intorno alla rosetta. Lascia uscire l’acqua dai fori. Quando smette di gocciolare, svuota il sottovaso prima di rimettere la pianta al suo posto. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "Se il vaso resta pesante",
+          "html": "<p>Cerca acqua ferma nel coprivaso e controlla i fori. Un recipiente troppo grande o un terriccio compatto possono rallentare l’asciugatura. Se succede spesso, rivedi il <a href=\"/it/guides/potting-mix-and-drainage/\">substrato e il drenaggio</a>.</p>"
+        },
+        {
+          "title": "Cosa racconta una foglia molle",
+          "html": "<p>Controlla anche la base e l’umidità in profondità. Se la base si ammorbidisce mentre la terra è bagnata, esamina le radici. La <a href=\"/it/guides/root-rot/\">guida al marciume radicale</a> spiega come riconoscere i tessuti danneggiati.</p>"
+        },
+        {
+          "title": "Regola i controlli in inverno",
+          "html": "<p>Il vaso che si asciugava in fretta alla finestra in estate può restare umido più a lungo in una stanza fresca. Annota data e umidità sul fondo. Usa queste osservazioni per scegliere quando ricontrollare. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "ja": {
+      "description": "鉢底近くの土と鉢の重さからアロエベラの水やり時を判断し、根鉢全体に水を通す方法と冬に土が乾きにくいときの確認点を紹介します。",
+      "title": "鉢植えのアロエベラに水をやるタイミング",
+      "answerHtml": "<p>土が鉢底まで乾いたら、鉢全体にたっぷり水を通し、受け皿の水を捨てます。表面が白っぽく乾いていても、底のほうに湿り気が残っていたら、今日は水をやらずに待ちましょう。</p>",
+      "answer": "土が鉢底まで乾いたら、鉢全体にたっぷり水を通し、受け皿の水を捨てます。表面が白っぽく乾いていても、底のほうに湿り気が残っていたら、今日は水をやらずに待ちましょう。",
+      "sections": [
+        {
+          "title": "表面より深いところを調べる",
+          "html": "<p>株元を避け、鉢の縁に沿って清潔な竹串をそっと差し込みます。抜いた串の先に湿った土が付くなら、まだ待てます。鉢も持ち上げて重さを確かめましょう。 <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "自分の鉢の重さを覚える",
+          "html": "<p>土が乾いたときと、水やり後に滴が落ちきったときに鉢を持ち比べます。重い鉢カバーからは内鉢だけを出して比べると、次に乾いたときの目安になります。</p>"
+        },
+        {
+          "title": "根鉢全体に水を通す",
+          "html": "<p>流し台に鉢を置き、葉が集まる中心を避けて周りの土にゆっくり注ぎます。鉢底穴から水が流れ出たら、滴が止まるまで待ち、受け皿を空にします。 <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "鉢がいつまでも重いとき",
+          "html": "<p>鉢カバーにたまった水を捨て、底穴が詰まっていないか確かめます。大きすぎる鉢や固まった土は乾きにくいので、繰り返すなら<a href=\"/ja/guides/potting-mix-and-drainage/\">用土と排水</a>を見直しましょう。</p>"
+        },
+        {
+          "title": "葉が柔らかくなったら",
+          "html": "<p>葉の感触だけで決めず、株元と土を一緒に確認します。土が湿ったまま株元が柔らかいときは、先に根を観察します。<a href=\"/ja/guides/root-rot/\">根腐れの見分け方</a>では根の硬さや色を説明しています。</p>"
+        },
+        {
+          "title": "季節が変わったら測り直す",
+          "html": "<p>夏の窓辺ですぐ乾いた鉢も、冬の涼しい部屋では長く湿ったままになります。確認日と鉢底の湿り具合を記録し、その部屋での乾き方に合わせて次の確認日を決めましょう。 <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "ko": {
+      "description": "화분 깊숙한 곳의 흙과 무게로 알로에 베라의 물주기 시점을 판단하고, 뿌리 전체를 적시는 방법과 겨울철 흙이 늦게 마르는 이유를 알아보세요.",
+      "title": "화분에 심은 알로에 베라, 언제 물을 줄까?",
+      "answerHtml": "<p>화분 바닥까지 흙이 마르면 전체에 물을 흠뻑 주고 물이 빠진 뒤 받침을 비우세요. 겉흙이 바싹 말라 보여도 아래쪽에 습기가 남아 있다면 오늘은 기다리세요.</p>",
+      "answer": "화분 바닥까지 흙이 마르면 전체에 물을 흠뻑 주고 물이 빠진 뒤 받침을 비우세요. 겉흙이 바싹 말라 보여도 아래쪽에 습기가 남아 있다면 오늘은 기다리세요.",
+      "sections": [
+        {
+          "title": "겉흙 아래를 확인하세요",
+          "html": "<p>깨끗한 나무 꼬치를 포기 중심에서 떨어진 화분 가장자리로 조심스럽게 찔러 넣으세요. 끝에 축축한 흙이 묻어 나오면 더 기다립니다. 화분을 들어 무게도 확인하세요. <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "내 화분의 무게를 익히세요",
+          "html": "<p>흙이 마른 날 화분을 들어 보고, 물을 주고 충분히 빠진 뒤 다시 들어 보세요. 무거운 겉화분에서 속화분만 꺼내면 차이를 느끼기 쉽습니다.</p>"
+        },
+        {
+          "title": "뿌리 전체를 적시세요",
+          "html": "<p>싱크대에서 잎이 모인 가운데를 피해 둘레의 흙에 천천히 물을 주세요. 배수 구멍으로 물이 흘러나와 방울이 떨어지지 않을 때까지 두었다가 받침을 비웁니다. <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "화분이 계속 무거울 때",
+          "html": "<p>겉화분에 고인 물을 버리고 배수 구멍이 열려 있는지 보세요. 뿌리에 비해 큰 화분이나 다져진 흙은 늦게 마릅니다. 반복되면 <a href=\"/ko/guides/potting-mix-and-drainage/\">흙과 배수 상태</a>를 살펴보세요.</p>"
+        },
+        {
+          "title": "잎 한 장이 물러졌다면",
+          "html": "<p>잎만 만져서 결정하기는 어렵습니다. 흙이 젖은 상태에서 밑동까지 물렀다면 물을 더 주기 전에 뿌리를 보세요. <a href=\"/ko/guides/root-rot/\">뿌리썩음 안내</a>에서 단단한 뿌리와 손상된 조직의 차이를 확인할 수 있습니다.</p>"
+        },
+        {
+          "title": "겨울에는 다시 관찰하세요",
+          "html": "<p>여름 창가에서 빨리 마르던 화분도 겨울의 서늘한 방에서는 오래 젖어 있을 수 있습니다. 확인한 날짜와 바닥 쪽 습기를 적어 두고 이 방의 건조 속도에 맞춰 다음 점검일을 정하세요. <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    },
+    "zh-Hant": {
+      "description": "從盆底的濕度和花盆的重量判斷蘆薈何時需要澆水，學會一次澆透整個根團，也知道冬季盆土遲遲不乾時該先檢查哪裡。",
+      "title": "盆栽蘆薈什麼時候該澆水？",
+      "answerHtml": "<p>等盆土由表面到盆底都乾了，再慢慢澆透，讓多餘的水流出並倒掉底盤積水。表土看起來乾白，底層卻可能還濕，這時可以再等一等。</p>",
+      "answer": "等盆土由表面到盆底都乾了，再慢慢澆透，讓多餘的水流出並倒掉底盤積水。表土看起來乾白，底層卻可能還濕，這時可以再等一等。",
+      "sections": [
+        {
+          "title": "摸清深處的濕度",
+          "html": "<p>拿乾淨的竹籤，避開株心，沿盆緣輕輕插入土裡。如果拔出時末端沾著濕土，就先暫緩澆水。再把盆栽拿起來掂掂重量，多一個判斷依據。 <a href=\"https://plants.ces.ncsu.edu/plants/aloe-vera/\">NC State Extension · Aloe vera</a></p>"
+        },
+        {
+          "title": "記住自己這盆的重量",
+          "html": "<p>土乾時拿起來一次，澆透並瀝乾後再拿一次。厚重的外盆會掩蓋差異，單獨拿起內盆比較，能幫你逐漸掌握這盆蘆薈乾透時的手感。</p>"
+        },
+        {
+          "title": "讓整團根都喝到水",
+          "html": "<p>把盆栽移到水槽，沿著葉叢外圍慢慢澆在土上。水從底孔流出後，等到不再滴水，再倒掉底盤裡的水，放回原來的位置。 <a href=\"https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight\">Royal Horticultural Society · Aloe vera</a></p>"
+        },
+        {
+          "title": "花盆一直很重怎麼辦",
+          "html": "<p>查看套盆內是否積水，並確認排水孔暢通。花盆過大或介質板結都會延長乾燥時間。若一再發生，可先檢查<a href=\"/zh-hant/guides/potting-mix-and-drainage/\">盆栽介質與排水</a>。</p>"
+        },
+        {
+          "title": "葉子變軟時看哪裡",
+          "html": "<p>一片軟葉不足以判斷該不該澆水。若盆土仍濕、基部也變軟，先觀察根部。<a href=\"/zh-hant/guides/root-rot/\">爛根辨識指南</a>說明如何分辨結實的根與已受損的組織。</p>"
+        },
+        {
+          "title": "換季後重新觀察",
+          "html": "<p>夏季窗邊很快就乾的盆栽，冬天放在涼爽室內可能好幾天都還濕。記下檢查日期與盆底的濕度，比較幾次之後，再決定下回何時檢查。 <a href=\"https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/\">Wisconsin Horticulture · Aloe</a></p>"
+        }
+      ]
+    }
+  },
+  {
     "slug": "watering-houseplants",
     "type": "guide",
     "category": "water",
@@ -10021,10 +11081,9 @@
       }
     ],
     "related": [
+      "watering-aloe-vera-in-pots",
       "shared-plant-care",
-      "yellow-houseplant-leaves",
-      "indoor-plant-light-guide",
-      "when-to-repot-houseplants"
+      "yellow-houseplant-leaves"
     ],
     "plants": [
       "spathiphyllum",
@@ -10351,7 +11410,8 @@
           "html": "<h3>下垂要立刻澆嗎？</h3>\n<p>先查介質，乾旱與過濕根都會萎蔫。已飽和的盆再加水可能更糟。<a href=\"https://extension.umd.edu/resource/overwatered-indoor-plants\">University of Maryland Extension: overwatering</a></p>\n<h3>所有植物能共用一個澆水日嗎？</h3>\n<p>可以共用檢查日，但是否澆水依物種需求與當下狀況分別決定。<a href=\"https://extension.illinois.edu/houseplants/watering\">Illinois Extension</a></p>\n<h3>澆水提醒應該告訴我什麼？</h3>\n<p>「檢查介質」是有用提示，檢查支持加水才澆。不澆時也留短註，紀錄才符合實際。</p>\n<p>若有人一起照護，用同一份紀錄並約定下次誰檢查。<a href=\"https://lilora.app/zh-hant/guides/shared-plant-care/\">共同植物照護指南</a>說明如何區分檢查、澆水與延後提醒。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "care-bench"
   },
   {
     "slug": "when-to-repot-houseplants",
@@ -10714,7 +11774,8 @@
           "html": "<h3>每株每年都要換嗎？</h3>\n<p>不用，間隔取決於生長、物種、容器與介質。先檢查，別自動換。<a href=\"https://extension.illinois.edu/houseplants/repotting\">Illinois Extension</a></p>\n<h3>要去掉所有舊介質嗎？</h3>\n<p>例行換盆不用。輕柔評估根與介質，大幅處理依物種指示。</p>\n<h3>植株太重怎麼辦？</h3>\n<p>找人幫忙並保護工作區。檢查不應需要勉強平衡重盆或大力拉莖。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "repotting-roots"
   },
   {
     "slug": "winter-houseplant-care",
@@ -11486,6 +12547,7 @@
           "html": "<h3>黃葉就表示水太多嗎？</h3>\n<p>不是，水太多或太少、光線、溫變、老化可能重疊。用多個線索。<a href=\"https://www.rhs.org.uk/prevention-protection/leaf-damage-on-houseplants\">RHS: leaf damage</a></p>\n<h3>要立刻換盆嗎？</h3>\n<p>只有證據指向介質或根問題時。換盆不能解決每種黃化。</p>\n<h3>接下來觀察什麼？</h3>\n<p>看是否更多葉受害、莖持續衰退，以及新生長狀況。記下照護變動，才說得清楚先後順序。</p>"
         }
       ]
-    }
+    },
+    "fieldImage": "yellow-leaf"
   }
 ]

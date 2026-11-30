@@ -38,5 +38,9 @@
   "zh-Hant": {
     "title": "編輯原則",
     "description": "了解 Lilora 如何研究資料、運用 AI 協助起草、核實內容、標示及更新植物指南與應用程式比較的日期，以及如何說明圖片來源。"
+  },
+  "fieldImage": {
+    "key": "plant-notebook",
+    "size": "document"
   }
 }

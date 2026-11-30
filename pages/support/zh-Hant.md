@@ -1,4 +1,4 @@
-<section class="document-heading wrap"><p class="eyebrow">LILORA / 支援</p><h1>為您的綠意生活提供一點協助。</h1><p class="intro">常見問題解答，以及與我們聯絡的方式。</p></section><article class="document wrap"><h2 id="contact">聯絡</h2>
+<section class="document-heading wrap field-heading compact-heading"><div><h1>為您的綠意生活提供一點協助。</h1><p class="intro">常見問題解答，以及與我們聯絡的方式。</p></div>{{FIELD_IMAGE}}</section><article class="document wrap"><h2 id="contact">聯絡</h2>
 <p>請寄信至 <a href="mailto:support@lilora.app">support@lilora.app</a>. 請告訴我們您使用的 iPhone 或 iPad 型號、iOS 版本及發生的情況，附上截圖會有幫助。我們以英文或土耳其文回覆。</p>
 <p><a class="button outline" href="/zh-hant/contact/#contact-form">開啟聯絡表單</a></p>
 <h2 id="faq">常見問題</h2><div class="faq-list"><details class="faq-item" id="language"><summary><h3>如何切換語言？</h3></summary><div class="faq-answer"><p>在 Lilora 的設定中開啟語言選單，再選擇想使用的語言。你的選擇會儲存在這部裝置。選取「使用手機語言」後，App 會使用手機的主要語言。如果未支援該語言，App 就會以英文顯示。</p><p>繁體中文、英文、土耳其文、西班牙文、德文、巴西葡萄牙文、法文、日文、韓文和義大利文。</p></div></details><details class="faq-item" id="storage"><summary><h3>植物資料存在哪裡？</h3></summary><div class="faq-answer"><p>沒有帳號時，資料只儲存在此裝置。刪除應用程式也會刪除資料。</p>

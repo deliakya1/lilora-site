@@ -38,5 +38,9 @@
   "zh-Hant": {
     "title": "隱私權政策",
     "description": "了解 Lilora 如何處理帳號、家庭群組、照片辨識、購買、網站表單及分析資料，以及資料保留期間與您的隱私權利。"
+  },
+  "fieldImage": {
+    "key": "plant-notebook",
+    "size": "compact"
   }
 }

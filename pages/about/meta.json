@@ -38,5 +38,9 @@
   "zh-Hant": {
     "title": "關於 Lilora",
     "description": "Lilora 是為細心照護與共同生活家庭設計的植物筆記，由土耳其的 Umut OREN 獨立發行，適用於 iPhone 與 iPad。"
+  },
+  "fieldImage": {
+    "key": "plant-notebook",
+    "size": "document"
   }
 }

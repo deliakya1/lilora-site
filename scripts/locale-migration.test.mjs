@@ -3,12 +3,18 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 import { languages, languageOptions, prefix, htmlLang, languageOfPath } from './locale-registry.mjs';
+import { articlePath, plantPath } from './layout.mjs';
 
 const read = path => readFileSync(path, 'utf8');
 const routes = JSON.parse(read('editorial/routes.json'));
 const redirects = JSON.parse(read('content/redirects.json'));
 const origin = 'https://lilora.app';
 const added = ['ja', 'ko', 'it', 'zh-Hant'];
+const originalSections = ['/', '/about/', '/blog/', '/compare/', '/contact/', '/download/', '/editorial/', '/guides/', '/legal/', '/plants/', '/plants/finder/', '/press/', '/privacy/', '/support/'];
+const catalog = [
+  ...JSON.parse(read('editorial/articles.json')).map(item => ({ path: articlePath(item, 'en'), published: item.published })),
+  ...JSON.parse(read('editorial/plants.json')).map(item => ({ path: plantPath(item, 'en'), published: item.published })),
+];
 
 test('English is the root default and all ten locales have the complete same set of pages', () => {
   assert.deepEqual(languages, ['en', 'tr', 'es', 'de', 'pt', 'fr', 'ja', 'ko', 'it', 'zh-Hant']);
@@ -17,7 +23,8 @@ test('English is the root default and all ten locales have the complete same set
   assert.equal(prefix('zh-Hant'), '/zh-hant/');
   assert.equal(htmlLang('zh-Hant'), 'zh-Hant');
   const en = routes.filter(path => languageOfPath(path) === 'en').map(path => path.slice(1)).sort();
-  assert.equal(en.length, 57);
+  const expected = [...originalSections, '/plant-watering-reminder/', ...catalog.map(item => item.path)];
+  assert.deepEqual(en, expected.map(path => path.slice(1)).sort());
   for (const language of languages) {
     const own = routes.filter(path => languageOfPath(path) === language);
     assert.deepEqual(own.map(path => path.slice(prefix(language).length)).sort(), en, language);
@@ -38,8 +45,8 @@ test('English is the root default and all ten locales have the complete same set
 
 test('every former English page redirects directly to its canonical root counterpart', () => {
   const canonical = new Set(routes);
-  const postMigrationRoutes = new Set(['/plant-watering-reminder/']);
-  for (const target of routes.filter(path => languageOfPath(path) === 'en' && !postMigrationRoutes.has(path))) {
+  const migratedCatalog = catalog.filter(item => item.published <= '2026-10-29');
+  for (const target of [...originalSections, ...migratedCatalog.map(item => item.path)]) {
     const from = '/en' + target;
     assert.equal(redirects[from], target, from);
   }

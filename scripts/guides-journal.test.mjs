@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-import { articlePath } from "./layout.mjs";
+import { articlePath, escape } from "./layout.mjs";
 
 // Prompt 06: eight care guides and four journal posts in all supported languages.
 import { languages, prefix, htmlLang, languageOptions, descriptionRange, isCJK, languageOfPath } from './locale-registry.mjs';
@@ -133,6 +133,22 @@ test("hubs and sitemap include every new page", () => {
       assert.ok(sitemap.includes(`<loc>https://lilora.app${path}</loc>`), path);
       const hub = prefix(lang).slice(1) + (article.type === "post" ? "blog" : "guides") + "/index.html";
       assert.ok(readFileSync(hub, "utf8").includes(`href="${path}"`), `${hub}: ${path}`);
+    }
+  }
+});
+
+test("field illustrations keep their responsive files, translated descriptions and credit", () => {
+  const imageCopy = JSON.parse(readFileSync("content/field-images.json", "utf8"));
+  for (const article of articles.filter(item => item.fieldImage)) {
+    const stem = "/assets/images/field/" + article.fieldImage;
+    for (const width of [360, 720, 1200]) assert.ok(existsSync("." + stem + "-" + width + ".webp"));
+    for (const lang of languages) {
+      const figure = built(article, lang).match(/<figure class="field-figure">([\s\S]*?)<\/figure>/)?.[1];
+      assert.ok(figure, article.slug + "/" + lang);
+      assert.ok(imageCopy[lang][article.fieldImage]);
+      assert.ok(figure.includes(`alt="${escape(imageCopy[lang][article.fieldImage])}"`));
+      assert.ok(figure.includes(`href="${prefix(lang)}editorial/#imagery"`));
+      for (const width of [360, 720, 1200]) assert.ok(figure.includes(`${stem}-${width}.webp ${width}w`));
     }
   }
 });

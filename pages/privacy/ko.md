@@ -1,4 +1,4 @@
-<section class="document-heading wrap"><p class="eyebrow">LILORA / 개인정보</p><h1>개인정보 처리방침</h1><p class="intro">Lilora가 여러분의 정보를 처리하는 방법입니다.</p></section><article class="document wrap"><p><time datetime="2026-11-14">2026-11-14</time></p>
+<section class="document-heading wrap field-heading compact-heading"><div><h1>개인정보 처리방침</h1><p class="intro">Lilora가 여러분의 정보를 처리하는 방법입니다.</p></div>{{FIELD_IMAGE}}</section><article class="document wrap"><p><time datetime="2026-11-14">2026-11-14</time></p>
 <section aria-labelledby="summary"><h2 id="summary">주요 내용</h2>
 <ul><li>계정 없이 기기에 게스트 노트를 보관할 수 있습니다.</li><li>계정에는 이메일 주소가 필요하며, 가구 기록은 해당 구성원에게만 공유됩니다.</li><li>사진과 사진 식별은 선택 사항입니다. 계속하기를 선택하면 메타데이터를 제거한 사진을 프랑스의 Pl@ntNet으로 보내 식별합니다.</li><li>구매는 Apple이 처리합니다. 저희는 결제 카드 정보가 아니라 거래 기록을 받습니다.</li><li>로그인 이메일에는 Resend를 사용합니다. 일부 제공업체는 튀르키예와 EU 밖에서 데이터를 처리합니다.</li><li>웹사이트 분석은 동의하기 전까지 꺼져 있으며, 동의를 철회할 수 있습니다.</li><li>설정에서 계정을 삭제하고, 저희에게 연락해 개인정보 권리를 행사할 수 있습니다.</li><li>웹사이트 문의 양식으로 보낸 메시지는 12개월 동안 보관한 뒤 자동으로 삭제합니다.</li></ul></section>
 <section aria-labelledby="controller"><h2 id="controller">책임자</h2>

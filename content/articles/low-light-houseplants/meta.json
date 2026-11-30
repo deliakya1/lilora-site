@@ -1,0 +1,66 @@
+{
+  "slug": "low-light-houseplants",
+  "type": "guide",
+  "category": "environment",
+  "fieldImage": "low-light-plants",
+  "published": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "sources": [
+    {
+      "name": "University of Minnesota Extension · Indoor lighting",
+      "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/lighting-for-indoor-plants"
+    },
+    {
+      "name": "NC State Extension · Epipremnum aureum",
+      "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+    },
+    {
+      "name": "NC State Extension · Zamioculcas zamiifolia",
+      "url": "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+    },
+    {
+      "name": "NC State Extension · Dracaena trifasciata",
+      "url": "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+    }
+  ],
+  "related": [
+    "indoor-plant-light-guide",
+    "grow-lights-for-houseplants",
+    "watering-houseplants"
+  ],
+  "plants": [
+    "epipremnum-aureum",
+    "zamioculcas-zamiifolia",
+    "dracaena-trifasciata"
+  ],
+  "en": {
+    "description": "Choose between pothos, ZZ plant and snake plant for a dim shelf, a wide corner or a narrow ledge. Learn when the spot itself needs more light."
+  },
+  "tr": {
+    "description": "Salon sarmaşığı, zamiokulkas ve paşa kılıcını karşılaştır. Raf, geniş bir köşe veya dar bir alan için bitki seçerken yapraklara ulaşan ışığı değerlendir."
+  },
+  "es": {
+    "description": "Compara el poto, la zamioculca y la sansevieria para una balda, un rincón ancho o un espacio estrecho. Aprende cuándo ese lugar necesita más luz."
+  },
+  "fr": {
+    "description": "Comparez pothos, zamioculcas et sansevière pour une étagère, un angle large ou un espace étroit. Vérifiez ensuite la lumière qui atteint les feuilles."
+  },
+  "de": {
+    "description": "Vergleiche Efeutute, Glücksfeder und Bogenhanf für ein Regal, eine breite Ecke oder einen schmalen Platz. Prüfe, wie viel Licht die Blätter erreicht."
+  },
+  "pt": {
+    "description": "Compare jiboia, zamioculca e espada-de-são-jorge para uma prateleira, um canto largo ou uma faixa estreita. Veja quanta luz chega às folhas."
+  },
+  "it": {
+    "description": "Confronta pothos, zamioculcas e sansevieria per una mensola, un angolo ampio o uno spazio stretto. Verifica quanta luce arriva davvero alle foglie."
+  },
+  "ja": {
+    "description": "棚から垂らすポトス、横に広がるザミオクルカス、縦に伸びるサンスベリアを比較し、置き場所の広さと光に合わせて選びましょう。"
+  },
+  "ko": {
+    "description": "선반에서 늘어지는 스킨답서스, 옆으로 퍼지는 금전수, 위로 자라는 산세베리아를 비교하고 공간의 너비와 잎에 닿는 빛에 맞춰 고르세요."
+  },
+  "zh-Hant": {
+    "description": "比較能垂吊的黃金葛、向兩側伸展的金錢樹與直立的虎尾蘭，依層架、寬角落或狹窄地面的空間挑選，再確認葉面能收到足夠的光。"
+  }
+}

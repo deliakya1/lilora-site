@@ -27,10 +27,9 @@
     }
   ],
   "related": [
+    "watering-aloe-vera-in-pots",
     "shared-plant-care",
-    "yellow-houseplant-leaves",
-    "indoor-plant-light-guide",
-    "when-to-repot-houseplants"
+    "yellow-houseplant-leaves"
   ],
   "plants": [
     "spathiphyllum",
@@ -67,5 +66,6 @@
   },
   "zh-Hant": {
     "description": "室內植物澆水不必照日曆。依物種需求檢查介質深度與盆重，澆透瀝乾，並隨光線、季節和環境調整檢查。"
-  }
+  },
+  "fieldImage": "care-bench"
 }

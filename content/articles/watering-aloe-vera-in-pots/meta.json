@@ -1,0 +1,60 @@
+{
+  "slug": "watering-aloe-vera-in-pots",
+  "type": "guide",
+  "category": "water",
+  "fieldImage": "aloe-watering",
+  "published": "2026-12-01",
+  "reviewed": "2026-12-01",
+  "sources": [
+    {
+      "name": "NC State Extension · Aloe vera",
+      "url": "https://plants.ces.ncsu.edu/plants/aloe-vera/"
+    },
+    {
+      "name": "Royal Horticultural Society · Aloe vera",
+      "url": "https://www.rhs.org.uk/shows-events/rhs-urban-show/houseplant-profiles/houseplants-for-sunlight"
+    },
+    {
+      "name": "Wisconsin Horticulture · Aloe",
+      "url": "https://hort.extension.wisc.edu/articles/small-aloes-interesting-colorful-and-easy-succulents/"
+    }
+  ],
+  "related": [
+    "watering-houseplants",
+    "potting-mix-and-drainage",
+    "root-rot"
+  ],
+  "plants": [
+    "aloe-vera"
+  ],
+  "en": {
+    "description": "Check a potted aloe below the dry surface, water the root ball evenly and spot a pot that stays wet too long. Learn what changes beside a winter window."
+  },
+  "tr": {
+    "description": "Saksıdaki aloe veranın toprağını derinden kontrol etmeyi, suyu köklere ulaştırmayı ve kışın uzun süre ıslak kalan saksıda neye bakacağını öğren."
+  },
+  "fr": {
+    "description": "Apprenez à vérifier la terre au fond du pot, à arroser toute la motte et à reconnaître un substrat qui reste humide quand la lumière baisse en hiver."
+  },
+  "es": {
+    "description": "Comprueba la humedad en el fondo de la maceta, aprende a mojar todo el cepellón y descubre por qué un aloe vera puede tardar más en secarse en invierno."
+  },
+  "de": {
+    "description": "Prüfe die Erde bis zum Topfboden, gieße den ganzen Wurzelballen und erkenne, warum eine Aloe vera im kühlen Winterquartier länger feucht bleibt."
+  },
+  "pt": {
+    "description": "Veja como testar a umidade no fundo do vaso, molhar todo o torrão da babosa e reconhecer quando o substrato demora a secar em um ambiente mais frio."
+  },
+  "it": {
+    "description": "Controlla il terriccio sul fondo, bagna tutta la zolla e scopri perché un vaso di aloe vera può rimanere umido più a lungo con la luce invernale."
+  },
+  "ja": {
+    "description": "鉢底近くの土と鉢の重さからアロエベラの水やり時を判断し、根鉢全体に水を通す方法と冬に土が乾きにくいときの確認点を紹介します。"
+  },
+  "ko": {
+    "description": "화분 깊숙한 곳의 흙과 무게로 알로에 베라의 물주기 시점을 판단하고, 뿌리 전체를 적시는 방법과 겨울철 흙이 늦게 마르는 이유를 알아보세요."
+  },
+  "zh-Hant": {
+    "description": "從盆底的濕度和花盆的重量判斷蘆薈何時需要澆水，學會一次澆透整個根團，也知道冬季盆土遲遲不乾時該先檢查哪裡。"
+  }
+}

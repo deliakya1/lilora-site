@@ -48,5 +48,9 @@
     "title": "為您的綠意生活提供一點協助。",
     "seoTitle": "Lilora 支援：常見問題與聯絡方式",
     "description": "解答 Lilora 常見問題，包括切換語言、植物資料儲存位置、刪除帳號、提醒、照片辨識與購買，並提供聯絡支援的方式。"
+  },
+  "fieldImage": {
+    "key": "care-bench",
+    "size": "compact"
   }
 }
