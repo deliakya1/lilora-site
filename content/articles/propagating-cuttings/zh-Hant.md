@@ -8,7 +8,7 @@
 
 插穗是母株的複本，至少需要一個節，因為新根通常從那裡長；也要幾片葉製造能量。University of Vermont 將節描述為葉接莖的凸點，建議約 8–15 公分、帶數個節的頂端插穗。[University of Vermont Extension: propagating houseplants](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-選堅實健康、無害蟲的生長，較年輕的莖通常較易生根。[Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+挑選健康、沒有蟲害的莖，剪取至少有兩個節的枝段。如果從莖的中段取插穗，記好哪一端原本比較靠近根部。 [愛荷華州立大學](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 不是每種室內植物都能莖插。有些用葉插，例如海角櫻草（*Streptocarpus*）、虎尾蘭（*Sansevieria*）和部分椒草，有些多肉單葉就能生根。[RHS: leaf cuttings](https://www.rhs.org.uk/propagation/leaf-cuttings) 其他則分株或用側芽。剪之前先查物種。
 
@@ -28,7 +28,7 @@ University of Nevada, Reno Extension 對蔓綠絨與球蘭等軟莖植物描述�
 
 用乾淨玻璃杯或瓶，裸節在水下、葉留水上。放明亮但無炎熱直射光處。定期換水，水混濁或瓶滑膩時清洗。
 
-水培適合黃金葛（*Epipremnum*）、心葉蔓綠絨、紫露草等蔓性植物。優點是能看根形成；缺點是水中根適應水，轉盆時可能較難適應。[Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+水培適合黃金葛（*Epipremnum*）、心葉蔓綠絨、紫露草等蔓性植物。優點是能看根形成；缺點是水中根適應水，轉盆時可能較難適應。[愛荷華州立大學](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 根長幾公分就上盆，不要等纏成大團。頭幾週讓新盆微濕，幫根適應。
 
@@ -36,7 +36,7 @@ University of Nevada, Reno Extension 對蔓綠絨與球蘭等軟莖植物描述�
 
 ## 介質中生根
 
-用輕質、排水好的發根介質，例如珍珠石、蛭石，或培養土混珍珠石。Missouri Botanical Garden 指出，這比普通盆土效果好。[Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+珍珠石或蛭石能留住莖部周圍的水分，也能讓空氣流通。如果使用盆栽培養土，可拌入珍珠石，讓多餘的水順利排出。 [愛荷華州立大學](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. 潤濕介質，填入有孔小盆。
 2. 用鉛筆挖孔，插入使裸節被覆蓋。

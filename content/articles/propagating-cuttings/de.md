@@ -8,7 +8,7 @@ Schneide eine gesunde Triebspitze mit einigen Knoten (den Stellen, an denen Blä
 
 Ein Steckling ist eine Kopie der Mutterpflanze. Er braucht mindestens einen Knoten, denn dort wachsen meist die neuen Wurzeln, und einige Blätter, um Energie zu bilden. Die University of Vermont beschreibt den Knoten als Verdickung, an der das Blatt auf den Stängel trifft, und empfiehlt einen Kopfsteckling von etwa 8–15 cm mit mehreren Knoten. [University of Vermont Extension: Zimmerpflanzen vermehren](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Wähle kräftige, gesunde Triebe ohne Schädlinge. Stängelstecklinge bewurzeln am besten aus relativ jungem Holz. [Missouri Botanical Garden: Zimmerpflanzen vermehren](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Wähle einen gesunden, schädlingsfreien Trieb mit mindestens zwei Knoten. Wenn du ein Stück aus der Mitte nimmst, merke dir, welches Ende näher an den Wurzeln war. [Iowa State University](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Nicht jede Zimmerpflanze wächst aus Stängelstecklingen. Manche werden über Blätter vermehrt, etwa Drehfrucht (Streptocarpus), Bogenhanf (Sansevieria) und einige Peperomien; manche Sukkulenten bewurzeln sogar aus einem einzelnen Blatt. [RHS: Blattstecklinge](https://www.rhs.org.uk/propagation/leaf-cuttings) Andere werden geteilt oder über Kindel vermehrt. Prüfe deine Art, bevor du schneidest.
 
@@ -28,7 +28,7 @@ Die University of Nevada, Reno beschreibt dieselbe Grundmethode für weichtriebi
 
 Stelle den Steckling in ein sauberes Glas, sodass die blanken Knoten unter Wasser und die Blätter darüber sind. Halte ihn hell, aber ohne pralle Mittagssonne. Wechsle das Wasser regelmäßig und spüle das Glas, wenn es trüb oder schmierig wird.
 
-Wasser eignet sich für viele hängende und kletternde Pflanzen wie Efeutute (Epipremnum), Herzblatt-Philodendron und Dreimasterblume (Tradescantia). Der Vorteil: Du siehst die Wurzeln wachsen. Der Nachteil: Im Wasser gebildete Wurzeln sind an Wasser angepasst und tun sich nach dem Eintopfen manchmal schwer. [Missouri Botanical Garden: Zimmerpflanzen vermehren](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Wasser eignet sich für viele hängende und kletternde Pflanzen wie Efeutute (Epipremnum), Herzblatt-Philodendron und Dreimasterblume (Tradescantia). Der Vorteil: Du siehst die Wurzeln wachsen. Der Nachteil: Im Wasser gebildete Wurzeln sind an Wasser angepasst und tun sich nach dem Eintopfen manchmal schwer. [Iowa State University](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Topfe den Steckling ein, sobald die Wurzeln ein paar Zentimeter lang sind, statt auf ein großes Knäuel zu warten. Halte die Erde in den ersten Wochen leicht feucht, während sich die Wurzeln umstellen.
 
@@ -36,7 +36,7 @@ Wie es mit einer bewurzelten Efeutute weitergeht, steht in unserem [Efeutute-Por
 
 ## Bewurzeln im Substrat
 
-Nimm ein leichtes, durchlässiges Anzuchtmedium wie Perlite, Vermiculit oder eine Mischung aus Blumenerde und Perlite. Laut Missouri Botanical Garden funktioniert so eine Mischung besser als gewöhnliche Blumenerde. [Missouri Botanical Garden: Zimmerpflanzen vermehren](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Perlit oder Vermiculit halten Feuchtigkeit am Stängel und lassen zugleich Luft an die Schnittstelle. Wenn du Blumenerde verwendest, mische Perlit unter, damit überschüssiges Wasser ablaufen kann. [Iowa State University](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Das Substrat anfeuchten und einen kleinen Topf mit Abzugsloch füllen.
 2. Mit einem Bleistift ein Loch stechen und den Steckling so einsetzen, dass die blanken Knoten bedeckt sind.

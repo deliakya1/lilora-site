@@ -4,7 +4,7 @@ Heartleaf philodendron is a climbing aroid from Mexico and tropical America with
 
 ## Light
 
-It prefers medium light and survives long periods in very low light. The Missouri Botanical Garden suggests bright indirect light and avoiding full sun; in conditions that are too dark, stems become spindly with widely spaced leaves. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Medium to bright indirect light suits heartleaf philodendron. It tolerates shade. If the gaps between new leaves grow longer, try a brighter spot out of direct sun. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [University of Florida IFAS Extension](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 See the [indoor light guide](/guides/indoor-plant-light-guide/).
 
@@ -16,7 +16,7 @@ The [watering guide](/guides/watering-houseplants/) explains other moisture clue
 
 ## Potting mix and pot
 
-The Missouri Botanical Garden suggests a soil-based potting mix. Use a pot with drainage holes, and give a trailing plant a hanging basket or a moss pole to climb. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Use a light potting mix and a pot with drainage holes. Let the stems trail from a hanging basket, or give them a pole or trellis to climb. [University of Florida IFAS Extension](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Humidity and temperature
 
@@ -36,7 +36,7 @@ Read the [yellow-leaf checks](/guides/yellow-houseplant-leaves/) before changing
 
 ## Propagation
 
-Take stem cuttings with at least one node in spring, and root them in water or moist mix. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+In spring, take a stem cutting with two nodes. Remove the lower leaf and put its node in water or moist rooting mix. Keep the upper leaf above the surface. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Iowa State University Extension](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Pets and people
 

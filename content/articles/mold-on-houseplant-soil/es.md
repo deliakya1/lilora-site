@@ -35,7 +35,7 @@ Nuestra guía para [regar las plantas de interior sin un calendario fijo](/es/gu
 
 El moho en sí rara vez daña la planta, pero la humedad que hay detrás sí puede hacerlo. Si la planta se mustia con el sustrato mojado, las hojas amarillean de abajo arriba o el tallo se nota blando en la base, revisa las raíces; consulta [la pudrición de raíces en plantas de interior](/es/guides/root-rot/). Una capa gruesa de hongo también puede hacer que la superficie repela el agua, de modo que esta se escurra por los lados de la maceta en lugar de empapar. [UF/IFAS: setas frecuentes en plantas en maceta](https://doi.org/10.32473/edis-PP377-2024) En ese caso, sustituye la capa superior o trasplanta a sustrato nuevo; [el sustrato y el drenaje](/es/guides/potting-mix-and-drainage/) explica lo básico.
 
-Las masas amarillas brillantes y viscosas suelen ser mohos mucilaginosos. El Missouri Botanical Garden señala que no son parásitos de las plantas y desaparecen solos; como mucho asfixian plantas pequeñas. [Missouri Botanical Garden: mohos mucilaginosos](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+Una mancha amarilla y blanda sobre la corteza húmeda puede ser un mixomiceto. Se alimenta de los microorganismos de la corteza. Si se extiende sobre una hoja, puede taparle la luz. [Universidad de Wisconsin–Madison](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Setas pequeñas en la maceta
 

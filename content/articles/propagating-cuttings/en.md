@@ -8,7 +8,7 @@ Take a healthy stem tip with a few nodes (the points where leaves join the stem)
 
 A cutting is a copy of the parent plant. It needs at least one node, because new roots usually grow from there, plus a few leaves to make energy. The University of Vermont describes a node as the bump where the leaf meets the stem, and suggests a tip cutting of about 8–15 cm with several nodes. [University of Vermont Extension: propagating houseplants](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Choose firm, healthy growth without pests. Stem cuttings root best from relatively young growth. [Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Choose a healthy, pest-free stem with at least two nodes. If you take a section from the middle of a shoot, keep track of which end was closest to the roots. [Iowa State University Extension](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Not every houseplant grows from stem cuttings. Some are propagated from leaves, such as Cape primrose (Streptocarpus), snake plant (Sansevieria) and some peperomias, and some succulents root from a single leaf. [RHS: leaf cuttings](https://www.rhs.org.uk/propagation/leaf-cuttings) Others are divided or grown from offsets. Check your species before you cut.
 
@@ -28,7 +28,7 @@ University of Nevada, Reno Extension describes the same basic method for soft-st
 
 Put the cutting in a clean glass or jar so the bare nodes are under water and the leaves stay above it. Keep it in bright light out of direct hot sun. Change the water regularly, and rinse the glass if it turns cloudy or slimy.
 
-Water rooting suits many trailing and climbing plants, such as pothos (Epipremnum), heartleaf philodendron and tradescantia. The advantage is that you can see roots forming. The drawback is that roots grown in water are adapted to water, and can have a harder time when moved to a pot. [Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Water rooting suits many trailing and climbing plants, such as pothos (Epipremnum), heartleaf philodendron and tradescantia. The advantage is that you can see roots forming. The drawback is that roots grown in water are adapted to water, and can have a harder time when moved to a pot. [Iowa State University Extension](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Pot the cutting once the roots are a few centimetres long, rather than waiting for a large tangle. Keep the new pot slightly moist for the first weeks while the roots adjust.
 
@@ -36,7 +36,7 @@ Care for a rooted pothos is covered in our [pothos profile](/plants/epipremnum-a
 
 ## Rooting in mix
 
-Use a light, free-draining rooting medium such as perlite, vermiculite or a mix of potting compost with perlite. Missouri Botanical Garden notes that a mix like this works better than ordinary potting soil. [Missouri Botanical Garden: propagating indoor plants](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Perlite or vermiculite holds moisture around the stem while leaving room for air. If you use potting mix, blend it with perlite so the cutting has enough drainage. [Iowa State University Extension](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Moisten the mix and fill a small pot with a drainage hole.
 2. Make a hole with a pencil and insert the cutting so the bare nodes are covered.

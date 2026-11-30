@@ -23,7 +23,7 @@
 
 ## 두 번째: 긴 줄기를 잘라 주세요
 
-새 생장이 시작되기 직전인 이른 봄이 가장 좋습니다. 미주리 식물원은 긴 줄기를 곁가지나 눈이 있는 지점까지 줄이면 아래쪽에서 새순이 나오며, 약 3주 안에 건강한 새순이 보여야 한다고 설명합니다. [미주리 식물원: 실내 식물 새롭게 가꾸기](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+이른 봄에 웃자란 줄기 끝에서 아래로 내려오며 잎이 붙은 마디를 찾고, 그 마디 바로 위를 자르세요. 생장이 다시 활발해지면 자른 자리 아래에서 곁순이 나오는지 살펴보세요. [아칸소 대학교(PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 자르는 순서입니다.
 

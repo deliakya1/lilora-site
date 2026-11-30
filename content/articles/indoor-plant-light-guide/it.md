@@ -28,7 +28,7 @@ La luce diminuisce allontanandosi dalla finestra. Tende, schermature, alberi, ed
 
 In gran parte dell’emisfero nord, una finestra a sud senza ostacoli riceve molto sole diretto; quelle a nord generalmente meno. Est e ovest ricevono spesso sole diretto per una parte della giornata. Nell’emisfero sud il rapporto nord-sud rispetto al sole cambia; ai tropici serve una valutazione stagionale specifica.
 
-Un edificio vicino, una sporgenza o un albero che mette foglie possono contare più dell’esposizione. Usa la bussola per decidere dove guardare, poi verifica la luce che arriva realmente alle foglie. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+Un edificio vicino, una sporgenza o un albero che mette foglie possono contare più dell’esposizione. Usa la bussola per decidere dove guardare, poi verifica la luce che arriva realmente alle foglie. [Università statale dell’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Abbina la specie alle osservazioni
 

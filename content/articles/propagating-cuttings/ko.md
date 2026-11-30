@@ -8,7 +8,7 @@
 
 삽수는 모체 식물과 같은 특성을 가진 새 식물이 됩니다. 새 뿌리가 보통 마디에서 나므로 마디가 하나 이상 필요하고, 에너지를 만들 잎도 몇 장 있어야 합니다. 버몬트 대학교는 마디를 잎이 줄기와 만나는 볼록한 부분으로 설명하며, 마디가 여러 개 있는 약 8~15cm 길이의 끝줄기를 권합니다. [버몬트 대학교 익스텐션: 실내 식물 번식](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-해충이 없고 단단하고 건강하게 자란 부분을 고르세요. 줄기 삽목은 비교적 어린 생장부에서 뿌리가 가장 잘 납니다. [미주리 식물원: 실내 식물 번식](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+해충이 없고 건강한 줄기에서 마디가 두 개 이상 붙은 부분을 고르세요. 줄기 중간을 잘라 쓸 때는 어느 쪽이 뿌리를 향했던 끝인지 기억해 두세요. [아이오와 주립대학교](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 모든 실내 식물이 줄기 삽목으로 자라지는 않습니다. 스트렙토카르푸스(Streptocarpus), 산세베리아(Sansevieria), 일부 페페로미아는 잎으로 번식하고, 일부 다육식물은 잎 한 장에서도 뿌리가 납니다. [RHS: 잎꽂이](https://www.rhs.org.uk/propagation/leaf-cuttings) 포기나누기나 새끼 포기로 번식하는 식물도 있습니다. 자르기 전에 식물종을 확인하세요.
 
@@ -28,7 +28,7 @@
 
 깨끗한 유리컵이나 병에 삽수를 넣어 잎을 뗀 마디는 물속에, 잎은 물 위에 있게 합니다. 뜨거운 직사광선을 피한 밝은 곳에 두세요. 물을 정기적으로 바꾸고, 탁해지거나 미끈해지면 용기도 씻습니다.
 
-물꽂이는 스킨답서스(Epipremnum), 하트잎 필로덴드론, 트라데스칸티아처럼 늘어지거나 덩굴지는 식물 상당수에 맞습니다. 뿌리가 생기는 모습을 볼 수 있는 것이 장점입니다. 단점은 물에서 자란 뿌리가 물에 적응해 화분으로 옮길 때 더 어려움을 겪을 수 있다는 점입니다. [미주리 식물원: 실내 식물 번식](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+물꽂이는 스킨답서스(Epipremnum), 하트잎 필로덴드론, 트라데스칸티아처럼 늘어지거나 덩굴지는 식물 상당수에 맞습니다. 뿌리가 생기는 모습을 볼 수 있는 것이 장점입니다. 단점은 물에서 자란 뿌리가 물에 적응해 화분으로 옮길 때 더 어려움을 겪을 수 있다는 점입니다. [아이오와 주립대학교](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 뿌리가 크게 엉킬 때까지 기다리지 말고 몇 cm 길어지면 화분에 심으세요. 첫 몇 주는 뿌리가 적응하도록 새 화분을 약간 촉촉하게 유지합니다.
 
@@ -36,7 +36,7 @@
 
 ## 배지에서 뿌리내리기
 
-펄라이트, 버미큘라이트, 또는 분갈이 흙에 펄라이트를 섞은 것처럼 가볍고 배수가 좋은 삽목 배지를 쓰세요. 미주리 식물원은 이런 배지가 일반 분갈이 흙보다 잘 맞는다고 설명합니다. [미주리 식물원: 실내 식물 번식](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+펄라이트와 버미큘라이트는 줄기 주위의 수분을 유지하면서 공기가 통할 틈도 남겨 줍니다. 분갈이용 흙을 쓴다면 펄라이트를 섞어 물이 잘 빠지도록 하세요. [아이오와 주립대학교](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. 배지를 적시고 배수 구멍이 있는 작은 화분에 채웁니다.
 2. 연필로 구멍을 낸 뒤 잎을 뗀 마디가 덮이도록 삽수를 넣습니다.

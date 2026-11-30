@@ -28,7 +28,7 @@ Pencereden uzaklaştıkça ışık azalır. Perde, sineklik, ağaç, bina ve cam
 
 Kuzey Yarımküre’nin büyük bölümünde engelsiz güney penceresi belirgin doğrudan güneş alır; kuzey genellikle daha az alır. Doğu ve batı günün bir bölümünde doğrudan güneş alabilir. Güney Yarımküre’de kuzey-güney ilişkisi değişir; tropik bölgelerde mevsim ayrıca değerlendirilmelidir.
 
-Komşu bina, saçak veya mevsimle yapraklanan ağaç yön bilgisinden daha etkili olabilir. Pusulayı nereye bakacağını seçmek için kullan; yaprağa gerçekten ulaşanı doğrula. [Missouri Botanik Bahçesi](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+Komşu bina, saçak veya mevsimle yapraklanan ağaç yön bilgisinden daha etkili olabilir. Pusulayı nereye bakacağını seçmek için kullan; yaprağa gerçekten ulaşanı doğrula. [Iowa Eyalet Üniversitesi](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Türün ihtiyacını gözlemlerinle eşleştir
 

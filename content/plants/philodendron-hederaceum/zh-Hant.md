@@ -4,7 +4,7 @@
 
 ## 光線
 
-偏好中等光線，也能在很低光下存活很久。Missouri Botanical Garden 建議明亮間接光、避免全日照；過暗時莖會細長，葉距拉大。[NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+心葉蔓綠絨適合中等至明亮的散射光，也能耐陰。如果新葉之間的距離越拉越長，可以試著移到更明亮、沒有陽光直射的位置。 [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [佛羅里達大學 IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 詳見[室內光線指南](/zh-hant/guides/indoor-plant-light-guide/)。
 
@@ -16,7 +16,7 @@
 
 ## 介質與花盆
 
-Missouri Botanical Garden 建議以土壤為基礎的盆栽介質。使用有排水孔的盆，可用吊籃讓枝條下垂，或給水苔柱攀爬。[Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+選用質地輕、排水良好的介質，搭配底部有排水孔的盆器。枝條可以從吊盆垂下，也能沿著支柱或格架向上攀爬。 [佛羅里達大學 IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## 濕度與溫度
 
@@ -36,7 +36,7 @@ Missouri Botanical Garden 建議以土壤為基礎的盆栽介質。使用有排
 
 ## 繁殖
 
-春季取至少帶一個節點的莖段，在水中或濕潤介質中生根。[NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+春季剪下一段帶有兩個節的莖。摘掉下方的葉片，把那個節放進水裡或濕潤的扦插介質，上方的葉片要留在水面或介質表面之上。 [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [愛荷華州立大學](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## 寵物與人
 

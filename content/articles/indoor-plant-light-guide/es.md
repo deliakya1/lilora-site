@@ -28,7 +28,7 @@ La luz disminuye al alejarse de la ventana. Cortinas, mosquiteras, árboles, edi
 
 En gran parte del hemisferio norte, una ventana orientada al sur y sin obstáculos recibe mucho sol directo; las orientadas al norte suelen recibir menos. Las de este y oeste suelen recibir sol directo parte del día. En el hemisferio sur la relación norte-sur se invierte, y en zonas tropicales hay que valorar cada estación por separado.
 
-Un edificio vecino, un alero o un árbol de hoja caduca pueden pesar más que la orientación. Usa la brújula para saber dónde mirar y comprueba después qué llega al follaje. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+Un edificio vecino, un alero o un árbol de hoja caduca pueden pesar más que la orientación. Usa la brújula para saber dónde mirar y comprueba después qué llega al follaje. [Universidad Estatal de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Elige la especie según lo que observaste
 

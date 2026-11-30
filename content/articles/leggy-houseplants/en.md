@@ -23,7 +23,7 @@ Turning the pot a quarter turn every week or two also helps the plant grow evenl
 
 ## Step two: prune back
 
-Early spring, just before new growth starts, is the best time. The Missouri Botanical Garden describes cutting tall stems back to a side branch or bud; new shoots then appear from lower down, and healthy shoots should show within about three weeks. [Missouri Botanical Garden: renovating an indoor house plant](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+In early spring, find a leaf node below the lanky tip and trim just above it. Watch for a side shoot emerging below the cut as growth resumes. [University of Arkansas Extension (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 How to cut:
 

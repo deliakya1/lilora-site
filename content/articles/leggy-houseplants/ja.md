@@ -23,7 +23,7 @@
 
 ## 手順2：切り戻す
 
-最も適した時期は、新しい生長が始まる直前の春先です。ミズーリ植物園は、高く伸びた茎を脇枝や芽の位置まで切り戻す方法を紹介しています。その後、下のほうから新梢が出て、約3週間以内に健康な芽の伸びが見られるとしています。[ミズーリ植物園：室内植物の仕立て直し](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+春先に、間延びした茎の先から下へたどり、葉の付け根にある節のすぐ上で切ります。生長が再び盛んになったら、切り口の下からわき芽が出ているか見てみましょう。 [アーカンソー大学（PDF）](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 切り方は次のとおりです。
 

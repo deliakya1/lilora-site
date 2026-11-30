@@ -35,7 +35,7 @@ Notre guide pour [arroser les plantes d’intérieur sans calendrier fixe](/fr/g
 
 La moisissure elle-même nuit rarement à la plante, mais l’humidité qui la provoque, si. Si la plante flétrit dans un terreau mouillé, si les feuilles jaunissent du bas vers le haut ou si la tige est molle à la base, vérifiez les racines ; voir [la pourriture des racines des plantes d’intérieur](/fr/guides/root-rot/). Un épais feutrage de champignon peut aussi rendre la surface hydrophobe, si bien que l’eau ruisselle le long des parois du pot au lieu de pénétrer. [UF/IFAS : champignons fréquents dans les plantes en pot](https://doi.org/10.32473/edis-PP377-2024) Dans ce cas, remplacez la couche supérieure ou rempotez dans un terreau neuf ; [le terreau et le drainage](/fr/guides/potting-mix-and-drainage/) présente l’essentiel.
 
-Les amas jaune vif et visqueux sont généralement des myxomycètes. Le Missouri Botanical Garden note qu’ils ne sont pas des parasites des plantes et disparaissent d’eux-mêmes ; au pire, ils étouffent de petites plantes. [Missouri Botanical Garden : myxomycètes](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+Une plaque jaune et molle sur de l’écorce humide peut être un myxomycète. Il se nourrit de micro-organismes présents dans l’écorce. S’il recouvre une feuille, il peut la priver de lumière. [Université du Wisconsin à Madison](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Petits champignons dans le pot
 

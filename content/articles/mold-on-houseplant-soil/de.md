@@ -35,7 +35,7 @@ Unser Ratgeber zum [Gießen von Zimmerpflanzen ohne starren Plan](/de/guides/wat
 
 Der Schimmel selbst schadet der Pflanze selten, die nassen Bedingungen dahinter aber schon. Wenn die Pflanze in nasser Erde welkt, die Blätter von unten nach oben gelb werden oder sich der Stängel am Grund weich anfühlt, prüf die Wurzeln; siehe [Wurzelfäule bei Zimmerpflanzen](/de/guides/root-rot/). Ein dichter Pilzfilz kann außerdem dafür sorgen, dass die Oberfläche Wasser abweist und es an den Topfseiten herunterläuft, statt einzusickern. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024) Ersetze dann die obere Schicht oder topf in frische Erde um; [Blumenerde und Drainage](/de/guides/potting-mix-and-drainage/) erklärt die Grundlagen.
 
-Leuchtend gelbe, schleimige Klumpen sind meist Schleimpilze. Der Missouri Botanical Garden weist darauf hin, dass sie keine Pflanzenparasiten sind und von selbst verschwinden; schlimmstenfalls ersticken sie kleine Pflanzen. [Missouri Botanical Garden: Schleimpilze](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+Ein weicher gelber Fleck auf feuchter Rinde kann ein Schleimpilz sein. Er ernährt sich von Mikroorganismen in der Rinde. Breitet er sich auf einem Blatt aus, kann er ihm das Licht nehmen. [University of Wisconsin–Madison](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Kleine Pilze im Topf
 

@@ -4,7 +4,7 @@ Le philodendron grimpant (*Philodendron hederaceum*) est une aracée du Mexique 
 
 ## Lumière
 
-Il préfère une lumière moyenne et survit longtemps avec très peu de lumière. Le Missouri Botanical Garden conseille une lumière vive et indirecte, sans plein soleil ; dans un endroit trop sombre, les tiges s’allongent et les feuilles s’espacent. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Le philodendron grimpant apprécie une lumière indirecte moyenne à vive et tolère l’ombre. Si les nouvelles feuilles sont de plus en plus espacées, essayez un emplacement plus lumineux à l’abri du soleil direct. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Université de Floride, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 Voir le [guide de la lumière](/fr/guides/indoor-plant-light-guide/).
 
@@ -16,7 +16,7 @@ Le [guide de l’arrosage](/fr/guides/watering-houseplants/) explique d’autres
 
 ## Terreau et pot
 
-Le Missouri Botanical Garden propose un terreau à base de terre. Utilisez un pot percé et donnez à la plante une suspension pour retomber ou un tuteur en mousse pour grimper. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Choisissez un terreau léger et un pot percé au fond. Laissez les tiges retomber d’une suspension ou guidez-les sur un tuteur ou un treillis. [Université de Floride, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Humidité et température
 
@@ -36,7 +36,7 @@ Lisez les [vérifications pour feuilles jaunes](/fr/guides/yellow-houseplant-lea
 
 ## Multiplication
 
-Au printemps, prélevez des boutures de tige avec au moins un nœud et enracinez-les dans l’eau ou un terreau humide. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Au printemps, prélevez une bouture de tige portant deux nœuds. Retirez la feuille du bas et placez son nœud dans l’eau ou dans un substrat de bouturage humide. Gardez la feuille du haut au-dessus de la surface. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Université d’État de l’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Animaux et humains
 

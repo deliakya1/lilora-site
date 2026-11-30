@@ -23,7 +23,7 @@ University of Minnesota 指出，許多植物會朝有限冬光伸長，冬末�
 
 ## 第二步：修剪
 
-早春、新生長開始前最好。Missouri Botanical Garden 描述，可將高莖剪回側枝或芽，較低處會長新芽，約三週內應見健康芽。[Missouri Botanical Garden: renovating an indoor house plant](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+早春時，沿著徒長的莖尖往下找一個長葉的節點，在節點正上方剪下。植株恢復生長後，留意切口下方有沒有冒出側芽。 [阿肯色大學（PDF）](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 剪法：
 

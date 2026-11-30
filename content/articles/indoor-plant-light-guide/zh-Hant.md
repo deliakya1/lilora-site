@@ -28,7 +28,7 @@
 
 北半球許多地方，無遮擋南窗有相當多直射光，北窗通常較少；東西窗常在部分時段有直射。南半球朝陽的南北關係相反，熱帶地區則需自行評估季節。
 
-鄰房、屋簷或季節性長葉的樹，可能比方向更重要。用方位決定先看哪裡，再核實葉片實際收到的光。[Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+鄰房、屋簷或季節性長葉的樹，可能比方向更重要。用方位決定先看哪裡，再核實葉片實際收到的光。[愛荷華州立大學](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## 依觀察配對物種
 

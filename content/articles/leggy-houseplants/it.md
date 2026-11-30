@@ -23,7 +23,7 @@ Anche ruotare il vaso di un quarto di giro ogni settimana o due aiuta una cresci
 
 ## Secondo passo: accorciare
 
-Il momento migliore è l’inizio della primavera, appena prima della nuova crescita. Il Missouri Botanical Garden descrive il taglio dei fusti alti fino a un ramo laterale o una gemma; i nuovi germogli emergono più in basso e quelli sani dovrebbero comparire entro circa tre settimane. [Missouri Botanical Garden: renovating an indoor house plant](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+All’inizio della primavera cerca un nodo sotto la punta del fusto allungato e taglia appena sopra quel nodo. Quando la pianta riprende a crescere, osserva se spunta un germoglio laterale sotto il taglio. [Università dell’Arkansas (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 Come tagliare:
 

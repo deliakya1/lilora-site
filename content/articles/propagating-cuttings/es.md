@@ -8,7 +8,7 @@ Corta una punta de tallo sana con algunos nudos (los puntos donde las hojas sale
 
 Un esqueje es una copia de la planta madre. Necesita al menos un nudo, porque de ahí suelen salir las raíces nuevas, y algunas hojas para producir energía. La Universidad de Vermont describe el nudo como el abultamiento donde la hoja se une al tallo y propone un esqueje de punta de unos 8–15 cm con varios nudos. [University of Vermont Extension: multiplicar plantas de interior](https://www.uvm.edu/extension/news/more-please-propagating-houseplants)
 
-Elige brotes firmes y sanos, sin plagas. Los esquejes de tallo enraízan mejor a partir de crecimiento relativamente joven. [Missouri Botanical Garden: multiplicar plantas de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+Elige un tallo sano, sin plagas y con al menos dos nudos. Si cortas un tramo de la parte central, fíjate en qué extremo estaba más cerca de las raíces. [Universidad Estatal de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 No todas las plantas de interior salen de esquejes de tallo. Algunas se multiplican por hoja, como el estreptocarpo (Streptocarpus), la lengua de suegra (Sansevieria) y algunas peperomias, y ciertas suculentas enraízan a partir de una sola hoja. [RHS: esquejes de hoja](https://www.rhs.org.uk/propagation/leaf-cuttings) Otras se dividen o se multiplican por hijuelos. Comprueba tu especie antes de cortar.
 
@@ -28,7 +28,7 @@ La Universidad de Nevada, Reno describe el mismo método básico para plantas de
 
 Pon el esqueje en un vaso o tarro limpio, con los nudos desnudos bajo el agua y las hojas fuera. Colócalo con buena luz pero sin sol directo fuerte. Cambia el agua con regularidad y lava el vaso si se enturbia o se vuelve viscoso.
 
-El agua va bien para muchas colgantes y trepadoras, como el potos (Epipremnum), el filodendro de hoja acorazonada y la tradescantia. La ventaja es que ves cómo se forman las raíces. El inconveniente es que las raíces formadas en agua están adaptadas al agua y pueden costarles más al pasar a maceta. [Missouri Botanical Garden: multiplicar plantas de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+El agua va bien para muchas colgantes y trepadoras, como el potos (Epipremnum), el filodendro de hoja acorazonada y la tradescantia. La ventaja es que ves cómo se forman las raíces. El inconveniente es que las raíces formadas en agua están adaptadas al agua y pueden costarles más al pasar a maceta. [Universidad Estatal de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 Planta el esqueje cuando las raíces midan unos centímetros, sin esperar a que formen una maraña. Mantén el sustrato ligeramente húmedo las primeras semanas mientras las raíces se adaptan.
 
@@ -36,7 +36,7 @@ Cómo cuidar después un potos enraizado lo explica nuestra [ficha del potos](/e
 
 ## Enraizar en sustrato
 
-Usa un medio ligero y bien drenado, como perlita, vermiculita o una mezcla de sustrato y perlita. El Jardín Botánico de Misuri señala que una mezcla así funciona mejor que la tierra de maceta corriente. [Missouri Botanical Garden: multiplicar plantas de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/gardening-help-faqs/question/511/how-can-i-propagate-my-indoor-plants)
+La perlita o la vermiculita retienen humedad alrededor del tallo y dejan espacio para el aire. Si usas sustrato para macetas, mézclalo con perlita para que drene bien. [Universidad Estatal de Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 1. Humedece el sustrato y llena una maceta pequeña con agujero de drenaje.
 2. Haz un hoyo con un lápiz e introduce el esqueje de modo que los nudos desnudos queden cubiertos.

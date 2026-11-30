@@ -4,7 +4,7 @@
 
 ## 光
 
-中程度の明るさを好み、非常に弱い光でも長期間生きられます。ミズーリ植物園は、明るい間接光を与え、強い直射日光を避けるよう提案しています。暗すぎると茎が細長くなり、葉と葉の間が大きく開きます。[ノースカロライナ州立大学エクステンション](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [ミズーリ植物園](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+ヒメカズラは、直射日光の当たらない明るい場所を好み、やや暗い場所にも耐えます。新しく出る葉の間隔が広がってきたら、直射を避けてもう少し明るい場所に移してみましょう。 [ノースカロライナ州立大学エクステンション](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [フロリダ大学 IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 [室内の光のガイド](/ja/guides/indoor-plant-light-guide/)をご覧ください。
 
@@ -16,7 +16,7 @@
 
 ## 用土と鉢
 
-ミズーリ植物園は、土壌を主体とする培養土を提案しています。排水穴のある鉢を使い、つるを垂らすならハンギングバスケット、登らせるならモスポールを用意します。[ミズーリ植物園](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+軽くて水はけのよい培養土と、底穴のある鉢を使います。つるを吊り鉢から垂らしても、支柱やトレリスに沿わせても育ちます。 [フロリダ大学 IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## 湿度と温度
 
@@ -36,7 +36,7 @@
 
 ## 増やし方
 
-春に少なくとも一つの節を含む茎の挿し穂を取り、水か湿った用土で発根させます。[ノースカロライナ州立大学エクステンション](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [ミズーリ植物園](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+春に節を二つ含む茎を切り取ります。下の葉を取り、その節を水か湿らせた挿し木用土に入れます。上の葉は水面や土の上に出しておきます。 [ノースカロライナ州立大学エクステンション](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [アイオワ州立大学](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## ペットと人への注意
 

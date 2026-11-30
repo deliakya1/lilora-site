@@ -4,7 +4,7 @@ Il filodendro a foglia di cuore è un'aroidea rampicante del Messico e dell'Amer
 
 ## Luce
 
-Preferisce luce media e sopravvive a lunghi periodi di luce molto scarsa. Il Missouri Botanical Garden suggerisce luce intensa indiretta, evitando il pieno sole; al buio i fusti diventano esili, con foglie molto distanziate. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Il filodendro a foglia di cuore cresce bene con luce indiretta da media a intensa e tollera anche l’ombra. Se le nuove foglie spuntano sempre più distanti tra loro, prova un posto più luminoso, al riparo dal sole diretto. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Università della Florida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 Consulta la [guida alla luce in casa](/it/guides/indoor-plant-light-guide/).
 
@@ -16,7 +16,7 @@ La [guida all'annaffiatura](/it/guides/watering-houseplants/) descrive altri ind
 
 ## Substrato e vaso
 
-Il Missouri Botanical Garden suggerisce un terriccio a base di terra. Usa un vaso con fori di drenaggio e offri alla pianta un cestino sospeso per ricadere oppure un tutore muschiato su cui arrampicarsi. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+Usa un terriccio leggero e un vaso con fori di drenaggio. Puoi lasciare ricadere i fusti da un vaso sospeso o farli salire su un tutore o un graticcio. [Università della Florida, IFAS](https://gardeningsolutions.ifas.ufl.edu/plants/houseplants/heartleaf-philodendron/)
 
 ## Umidità e temperatura
 
@@ -36,7 +36,7 @@ Leggi i [controlli per le foglie gialle](/it/guides/yellow-houseplant-leaves/) p
 
 ## Moltiplicazione
 
-In primavera preleva talee di fusto con almeno un nodo e falle radicare in acqua o substrato umido. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?kempercode=b611)
+In primavera preleva una talea di fusto con due nodi. Rimuovi la foglia inferiore e metti quel nodo in acqua o in un substrato umido per talee. Lascia la foglia superiore al di sopra della superficie. [NC State Extension](https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/) · [Università statale dell’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-propagate-houseplants-stem-tip-cuttings)
 
 ## Animali e persone
 

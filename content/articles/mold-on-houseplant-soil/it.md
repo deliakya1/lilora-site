@@ -35,7 +35,7 @@ La guida [annaffiare senza un calendario rigido](/it/guides/watering-houseplants
 
 La muffa in sé raramente danneggia la pianta, ma le condizioni umide che la favoriscono possono farlo. Se la pianta appassisce nel substrato bagnato, ingiallisce dal basso o ha la base del fusto molle, controlla le radici; leggi [il marciume radicale](/it/guides/root-rot/). Un tappeto fungino spesso può anche rendere idrorepellente la superficie, facendo scorrere l’acqua lungo i lati anziché assorbirla. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024) In quel caso sostituisci lo strato superiore o rinvasa in substrato nuovo; [substrato e drenaggio](/it/guides/potting-mix-and-drainage/) ne spiega le basi.
 
-Le masse viscide giallo acceso sono generalmente mixomiceti. Il Missouri Botanical Garden osserva che non sono parassiti delle piante e scompaiono da soli; al massimo possono ricoprire e soffocare piante piccole. [Missouri Botanical Garden: slime molds](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/insects-pests-and-problems/diseases/slime-molds)
+Una chiazza gialla e molle sulla corteccia umida può essere un mixomicete. Si nutre dei microrganismi presenti nella corteccia. Se si estende sopra una foglia, può schermare la luce. [Università del Wisconsin–Madison](https://hort.extension.wisc.edu/articles/slime-molds/)
 
 ## Piccoli funghi nel vaso
 

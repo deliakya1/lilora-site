@@ -28,7 +28,7 @@ Light decreases away from a window. Curtains, screens, trees, buildings and glas
 
 In much of the Northern Hemisphere, an unobstructed south-facing window receives substantial direct sun; north-facing windows usually receive less. East and west often receive direct sun for part of the day. The sun-facing north/south relationship changes in the Southern Hemisphere; tropical locations need their own seasonal assessment.
 
-A neighboring building, overhang or seasonally leafy tree may matter more than direction. Use the compass to decide where to look, then verify what reaches the foliage. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+A neighboring building, overhang or seasonally leafy tree may matter more than direction. Use the compass to decide where to look, then verify what reaches the foliage. [Iowa State University Extension](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Match a species to the observations
 

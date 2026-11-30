@@ -23,7 +23,7 @@ Girar o vaso um quarto de volta a cada uma ou duas semanas também ajuda a plant
 
 ## Passo dois: pode
 
-A melhor época é o começo da primavera, logo antes de o crescimento novo começar. O Missouri Botanical Garden descreve como cortar os caules altos até um ramo lateral ou uma gema; assim saem brotos novos mais embaixo, e brotos saudáveis devem aparecer em umas três semanas. [Missouri Botanical Garden: renovar uma planta de interior](https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/renovating-an-indoor-house-plant)
+No início da primavera, procure um nó abaixo da ponta do ramo esticado e corte logo acima desse nó. Quando a planta retomar o crescimento, observe se surge um broto lateral abaixo do corte. [Universidade do Arkansas (PDF)](https://www.uaex.uada.edu/yard-garden/home-landscape/docs/Training%20and%20Grooming%20Houseplants.pdf)
 
 Como cortar:
 

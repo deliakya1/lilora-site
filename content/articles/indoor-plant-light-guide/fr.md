@@ -28,7 +28,7 @@ La lumière diminue en s’éloignant de la fenêtre. Rideaux, moustiquaires, ar
 
 Dans une grande partie de l’hémisphère Nord, une fenêtre orientée au sud et dégagée reçoit beaucoup de soleil direct ; une fenêtre au nord en reçoit généralement moins. Les fenêtres est et ouest reçoivent souvent du soleil direct une partie de la journée. Dans l’hémisphère Sud, la relation nord-sud s’inverse ; sous les tropiques, chaque saison demande sa propre évaluation.
 
-Un immeuble voisin, un avant-toit ou un arbre à feuilles caduques peuvent compter davantage que l’orientation. Servez-vous de la boussole pour savoir où regarder, puis vérifiez ce qui atteint le feuillage. [Missouri Botanical Garden](https://www.missouribotanicalgarden.org/Portals/0/Kemper%20Gardens/Fact%20Sheets/Houseplants%202022-pdf.pdf)
+Un immeuble voisin, un avant-toit ou un arbre à feuilles caduques peuvent compter davantage que l’orientation. Servez-vous de la boussole pour savoir où regarder, puis vérifiez ce qui atteint le feuillage. [Université d’État de l’Iowa](https://yardandgarden.extension.iastate.edu/how-to/how-care-houseplants)
 
 ## Associer une espèce à vos observations
 
