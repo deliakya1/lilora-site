@@ -210,3 +210,34 @@
  .promo-features{padding-block:48px}
  .promo-feature-card{padding-block:24px}
 }
+
+.promo-feature-card h3 > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+@media (max-width: 600px) {
+  .promo-home .promo-hero-copy > .promo-app-identity {
+    display: none;
+  }
+  .promo-home .promo-hero {
+    padding-block-start: 20px;
+  }
+  .promo-home .promo-hero h1 {
+    margin-block-start: 0;
+  }
+  .promo-home .promo-hero .promo-actions {
+    margin-block-start: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .promo-home .promo-hero .promo-dek {
+    line-height: 1.5;
+  }
+  .promo-home .promo-hero .app-store-badge {
+    padding: 8px 12px;
+  }
+  .promo-home .promo-hero .app-store-badge img {
+    height: 40px;
+  }
+}

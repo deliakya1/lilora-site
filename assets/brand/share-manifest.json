@@ -212,7 +212,7 @@
       "path": "/de/",
       "lang": "de",
       "title": "Deine Pflanzen. Eine App.",
-      "description": "Pflanzen per Foto bestimmen, ans Prüfen denken und Pflege festhalten. Lade Lilora für iPhone und iPad und teile die Pflege mit deinem Haushalt.",
+      "description": "Pflanzen per Foto bestimmen, Pflegeerinnerungen einstellen und den Verlauf mit deinem Haushalt teilen. Für iPhone und iPad.",
       "image": "/assets/brand/share/de-home.png"
     },
     {
@@ -480,6 +480,13 @@
       "title": "Rechtliche Hinweise",
       "description": "Angaben zu Herausgeber, Kontakt und Hosting der Lilora-Website: Impressum, verantwortliche Person und die Dienste, mit denen die Seite läuft.",
       "image": "/assets/brand/share/de-legal.png"
+    },
+    {
+      "path": "/de/plant-watering-reminder/",
+      "lang": "de",
+      "title": "Gießerinnerung für Pflanzen auf iPhone und iPad",
+      "description": "Mit Lilora Gießerinnerungen einrichten, die Erde prüfen und Gießen oder Kontrollen festhalten. Das Pflegeprotokoll für iPhone und iPad.",
+      "image": "/assets/brand/share/de-plant-watering-reminder.png"
     },
     {
       "path": "/de/plants/",
@@ -888,6 +895,13 @@
       "image": "/assets/brand/share/es-legal.png"
     },
     {
+      "path": "/es/plant-watering-reminder/",
+      "lang": "es",
+      "title": "Recordatorios de riego para iPhone y iPad",
+      "description": "Configura recordatorios de riego con Lilora. Revisa la tierra, registra cada riego o revisión y consulta el historial de tus plantas en iPhone y iPad.",
+      "image": "/assets/brand/share/es-plant-watering-reminder.png"
+    },
+    {
       "path": "/es/plants/",
       "lang": "es",
       "title": "Biblioteca de plantas para casa",
@@ -1280,6 +1294,13 @@
       "image": "/assets/brand/share/fr-legal.png"
     },
     {
+      "path": "/fr/plant-watering-reminder/",
+      "lang": "fr",
+      "title": "Rappels d’arrosage pour iPhone et iPad",
+      "description": "Programmez des rappels d’arrosage avec Lilora. Vérifiez le terreau, notez un arrosage ou une vérification et retrouvez leur historique sur iPhone et iPad.",
+      "image": "/assets/brand/share/fr-plant-watering-reminder.png"
+    },
+    {
       "path": "/fr/plants/",
       "lang": "fr",
       "title": "Bibliothèque des plantes",
@@ -1577,7 +1598,7 @@
       "path": "/it/blog/grow-lights-for-houseplants/",
       "lang": "it",
       "title": "Lampade per piante: una configurazione semplice per iniziare",
-      "description": "Scegli una lampada LED per le piante, imposta distanza e timer e osserva la crescita. Una guida pratica alla luce supplementare in casa.",
+      "description": "Per iniziare, prova un LED a spettro completo a 30–60 cm dalle foglie per 12–14 ore al giorno. Scopri come regolare distanza e timer.",
       "image": "/assets/brand/share/it-blog--grow-lights-for-houseplants.png"
     },
     {
@@ -1777,6 +1798,13 @@
       "image": "/assets/brand/share/it-legal.png"
     },
     {
+      "path": "/it/plant-watering-reminder/",
+      "lang": "it",
+      "title": "Promemoria per annaffiare su iPhone e iPad",
+      "description": "Imposta promemoria per annaffiare con Lilora. Controlla il terriccio, registra annaffiature e controlli e consulta lo storico su iPhone e iPad.",
+      "image": "/assets/brand/share/it-plant-watering-reminder.png"
+    },
+    {
       "path": "/it/plants/",
       "lang": "it",
       "title": "Enciclopedia delle piante da appartamento",
@@ -1899,7 +1927,7 @@
       "path": "/ja/",
       "lang": "ja",
       "title": "植物のお世話を、ひとつのアプリで。",
-      "description": "写真で植物を調べ、確認のリマインダーを設定し、お世話を記録。iPhone・iPadにLiloraをダウンロードして、家族と植物のケアを共有しましょう。",
+      "description": "写真で植物を調べ、確認の通知を設定。お世話の記録は家族と共有できます。iPhone・iPad対応。",
       "image": "/assets/brand/share/ja-home.png"
     },
     {
@@ -2169,6 +2197,13 @@
       "image": "/assets/brand/share/ja-legal.png"
     },
     {
+      "path": "/ja/plant-watering-reminder/",
+      "lang": "ja",
+      "title": "植物の水やりリマインダー｜iPhone・iPad",
+      "description": "Liloraで観葉植物の水やりリマインダーを設定。土を確認し、水やりと確認を別々に記録。iPhoneやiPadでお手入れ履歴を見返せます。",
+      "image": "/assets/brand/share/ja-plant-watering-reminder.png"
+    },
+    {
       "path": "/ja/plants/",
       "lang": "ja",
       "title": "観葉植物図鑑",
@@ -2291,7 +2326,7 @@
       "path": "/ko/",
       "lang": "ko",
       "title": "식물 관리를 하나의 앱에서.",
-      "description": "사진으로 식물을 식별하고, 확인 알림을 설정하고, 관리 기록을 모아 보세요. iPhone과 iPad에 Lilora를 다운로드하여 가족과 식물 관리를 공유하세요.",
+      "description": "사진으로 식물을 식별하고 확인 알림을 설정하세요. iPhone과 iPad에서 관리 기록을 가족과 공유할 수 있어요.",
       "image": "/assets/brand/share/ko-home.png"
     },
     {
@@ -2466,7 +2501,7 @@
       "path": "/ko/guides/houseplant-humidity/",
       "lang": "ko",
       "title": "실내 식물을 위한 습도 높이는 법",
-      "description": "식물 옆에 습도계를 두고 먼저 측정하세요. 가습기가 필요한 때와 자갈 받침, 화분을 모아 두기, 분무가 습도에 미치는 영향을 알아보세요.",
+      "description": "가습기는 방 전체의 습도를 높이고, 분무 효과는 오래가지 않습니다. 식물 옆에서 습도를 재고 필요한 방법을 고르는 법을 알아보세요.",
       "image": "/assets/brand/share/ko-guides--houseplant-humidity.png"
     },
     {
@@ -2559,6 +2594,13 @@
       "title": "법적 고지",
       "description": "Lilora 웹사이트의 운영자, 연락처, 호스팅 정보를 확인하세요. 책임 주체와 사이트 운영에 사용되는 서비스를 안내합니다.",
       "image": "/assets/brand/share/ko-legal.png"
+    },
+    {
+      "path": "/ko/plant-watering-reminder/",
+      "lang": "ko",
+      "title": "식물 물주기 알림 | iPhone·iPad",
+      "description": "Lilora에서 반려식물 물주기 알림을 설정하세요. 흙을 확인하고 물주기와 상태 확인을 따로 기록해 iPhone과 iPad에서 관리 내역을 볼 수 있어요.",
+      "image": "/assets/brand/share/ko-plant-watering-reminder.png"
     },
     {
       "path": "/ko/plants/",
@@ -2685,6 +2727,13 @@
       "title": "Legal notice",
       "description": "Publisher, contact and hosting information for the Lilora website: the legal notice, who is responsible for it and which services run the site.",
       "image": "/assets/brand/share/en-legal.png"
+    },
+    {
+      "path": "/plant-watering-reminder/",
+      "lang": "en",
+      "title": "Plant Watering Reminders for iPhone & iPad",
+      "description": "Set watering reminders for your houseplants with Lilora. Check the soil, log a watering or a check, and see the last care entry on iPhone and iPad.",
+      "image": "/assets/brand/share/en-plant-watering-reminder.png"
     },
     {
       "path": "/plants/",
@@ -2914,7 +2963,7 @@
       "path": "/pt/blog/terracotta-vs-plastic-pots/",
       "lang": "pt",
       "title": "Vaso de barro ou de plástico: qual é melhor para plantas de interior?",
-      "description": "O barro respira e seca mais rápido; plástico e cerâmica esmaltada seguram a umidade. Qual vaso combina com cada planta e por que a drenagem é o principal.",
+      "description": "O barro sem esmalte seca mais rápido. O plástico retém a umidade por mais tempo. Veja qual vaso usar para cada planta e por que o furo de drenagem importa.",
       "image": "/assets/brand/share/pt-blog--terracotta-vs-plastic-pots.png"
     },
     {
@@ -3070,6 +3119,13 @@
       "title": "Informações legais",
       "description": "Informações sobre o responsável, o contato e a hospedagem do site do Lilora: aviso legal, quem responde por ele e os serviços que o mantêm no ar.",
       "image": "/assets/brand/share/pt-legal.png"
+    },
+    {
+      "path": "/pt/plant-watering-reminder/",
+      "lang": "pt",
+      "title": "Lembretes de rega para iPhone e iPad",
+      "description": "Configure lembretes de rega com o Lilora. Confira a terra, registre cada rega ou verificação e consulte o histórico das plantas no iPhone e iPad.",
+      "image": "/assets/brand/share/pt-plant-watering-reminder.png"
     },
     {
       "path": "/pt/plants/",
@@ -3471,6 +3527,13 @@
       "image": "/assets/brand/share/tr-legal.png"
     },
     {
+      "path": "/tr/plant-watering-reminder/",
+      "lang": "tr",
+      "title": "iPhone ve iPad İçin Bitki Sulama Hatırlatıcısı",
+      "description": "Lilora ile ev bitkilerin için sulama hatırlatıcısı kur. Toprağı kontrol et, sulamayı veya kontrolü kaydet ve son bakım kaydını iPhone ya da iPad’de gör.",
+      "image": "/assets/brand/share/tr-plant-watering-reminder.png"
+    },
+    {
       "path": "/tr/plants/",
       "lang": "tr",
       "title": "Bitki kütüphanesi",
@@ -3845,7 +3908,7 @@
       "path": "/zh-hant/guides/winter-houseplant-care/",
       "lang": "zh-Hant",
       "title": "冬天怎麼照顧室內植物？澆水與擺放指南",
-      "description": "冬天澆水前先摸摸表土下方是否還濕。依家中日照、室溫和盆土乾燥速度，調整植物擺放位置、澆水和施肥。",
+      "description": "冬季盆土常乾得較慢，澆水前先確認表土下方是否還濕。看看室內植物該放哪裡、什麼時候需要補光，以及如何避開冷風和暖氣。",
       "image": "/assets/brand/share/zh-Hant-guides--winter-houseplant-care.png"
     },
     {
@@ -3861,6 +3924,13 @@
       "title": "法律聲明",
       "description": "Lilora 網站的發行者、聯絡方式及託管資訊：了解網站由誰負責、使用哪些服務，以及相關法律聲明與隱私資訊。",
       "image": "/assets/brand/share/zh-Hant-legal.png"
+    },
+    {
+      "path": "/zh-hant/plant-watering-reminder/",
+      "lang": "zh-Hant",
+      "title": "植物澆水提醒｜iPhone 和 iPad",
+      "description": "用 Lilora 為室內植物設定澆水提醒。查看土壤濕度、分開記錄澆水與檢查，並在 iPhone 或 iPad 上查看照護紀錄。",
+      "image": "/assets/brand/share/zh-Hant-plant-watering-reminder.png"
     },
     {
       "path": "/zh-hant/plants/",

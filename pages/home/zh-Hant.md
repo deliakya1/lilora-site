@@ -1,8 +1,8 @@
 <div class="promo-home">
   <section class="promo-hero wrap">
     <div class="promo-hero-copy"><div class="promo-app-identity"><img src="/assets/icon-144.png" width="56" height="56" alt="" aria-hidden="true"><div><span class="promo-app-name">Lilora</span><p class="eyebrow">iPhone 與 iPad 植物照護應用程式</p></div></div><h1>植物照護，一個 App 就能記錄。</h1><p class="promo-dek">拍照辨識植物、設定檢查提醒，集中記錄照護筆記。在 iPhone 或 iPad 下載 Lilora，與家人一起照顧植物。</p>
-    <p class="promo-free-promise">日常照護免費使用。 · 不用帳號也能開始</p>
     <div class="promo-actions"><div class="promo-cta"><div class="app-store-action"><a class="app-store-badge" href="https://apps.apple.com/app/id6818604360" data-analytics-cta="home-hero"><img src="/assets/brand/app-store-badge/zh-Hant.svg" width="109" height="40" alt="在 App Store 下載" decoding="async"></a></div><small class="promo-language">免費下載 · 提供選用 App 內購買</small><small class="promo-language">App 支援十種語言</small></div><a class="text-link" href="#how-it-works">了解使用方式 <span aria-hidden="true">↓</span></a></div>
+    <p class="promo-free-promise">日常照護免費使用。 · 不用帳號也能開始</p>
     <figure class="promo-qr promo-hero-qr"><img src="/assets/brand/app-store/qr/lilora-app-store-qr-white-icon.jpg" width="120" height="120" alt="在 App Store 開啟 Lilora 的 QR 碼" loading="lazy" decoding="async"><figcaption>用手機掃描，即可在 App Store 開啟 Lilora。</figcaption></figure></div>
     <figure class="promo-hero-media"><div class="promo-hero-frames"><div class="promo-hero-app"><picture><source type="image/webp" srcset="/assets/images/home/app-en-collection-320.webp 320w, /assets/images/home/app-en-collection-480.webp 480w, /assets/images/home/app-en-collection-720.webp 720w" sizes="(min-width: 1200px) 250px, (min-width: 900px) 23vw, (min-width: 600px) 260px, 43vw"><img src="/assets/brand/artwork/lilora-iphone-en-collection.png" width="1320" height="2868" alt="Lilora 植物收藏畫面，顯示範例植物照片與房間名稱" fetchpriority="high" decoding="async"></picture></div><div class="promo-hero-app"><picture><source type="image/webp" srcset="/assets/images/home/app-en-care-320.webp 320w, /assets/images/home/app-en-care-480.webp 480w, /assets/images/home/app-en-care-720.webp 720w" sizes="(min-width: 1200px) 250px, (min-width: 900px) 23vw, (min-width: 600px) 260px, 43vw"><img src="/assets/brand/artwork/lilora-iphone-en-care.png" width="1320" height="2868" alt="Lilora 的英文 Today（今日）畫面，顯示待檢查植物及 Watered（已澆水）、No water needed（不需澆水）操作"  decoding="async"></picture></div></div><figcaption class="promo-hero-caption">以真實應用程式畫面及範例植物記錄製作的商店宣傳圖片。 圖中應用程式為英文介面。</figcaption></figure>
   </section>
@@ -15,7 +15,7 @@
   <section class="wrap promo-features" id="features"><header class="promo-section-heading"><p class="eyebrow">Lilora</p><h2>安置植物，也留下照護記錄。</h2></header><div class="promo-feature-grid"><article class="promo-feature-card">
     <p class="promo-index" aria-hidden="true">01</p><h3>每株植物都有自己的房間</h3><p>按房間整理植物。即使不知道植物的種類，也能把名字、照片與筆記放在一起。</p>
   </article><article class="promo-feature-card">
-    <p class="promo-index" aria-hidden="true">02</p><h3>提醒您再看一眼</h3><p>提醒讓您回到植物身邊，先檢查狀況，而不是在介質仍濕時自動澆水。</p>
+    <p class="promo-index" aria-hidden="true">02</p><h3><a class="text-link" href="/zh-hant/plant-watering-reminder/" data-analytics-cta="home-watering-reminder">提醒您再看一眼</a></h3><p>提醒讓您回到植物身邊，先檢查狀況，而不是在介質仍濕時自動澆水。</p>
   </article><article class="promo-feature-card">
     <p class="promo-index" aria-hidden="true">03</p><h3>檢查與澆水，分開記錄</h3><p>一眼找到上次照護記錄。分開的澆水與檢查記錄，清楚呈現誰在何時做了什麼。</p>
   </article><article class="promo-feature-card">

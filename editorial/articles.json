@@ -3199,8 +3199,8 @@
       ]
     },
     "it": {
-      "seoTitle": "Lampade per piante: distanza, durata e timer",
-      "description": "Scegli una lampada LED per le piante, imposta distanza e timer e osserva la crescita. Una guida pratica alla luce supplementare in casa.",
+      "seoTitle": "Come usare le lampade LED per piante da interno",
+      "description": "Per iniziare, prova un LED a spettro completo a 30–60 cm dalle foglie per 12–14 ore al giorno. Scopri come regolare distanza e timer.",
       "title": "Lampade per piante: una configurazione semplice per iniziare",
       "answerHtml": "<p>Una lampada per piante aiuta quando la stanza è troppo buia per le specie desiderate o le giornate invernali sono corte. Non serve un impianto specialistico: una lampada LED ad ampio spettro, indicata come “luce diurna” o “spettro completo”, a circa 30–60 cm dalle foglie e accesa con un timer per circa 12–14 ore al giorno è un punto di partenza ragionevole. Osserva poi le piante per qualche settimana e regola distanza o durata. Ogni notte serve anche un vero periodo di buio. <a href=\"https://yardandgarden.extension.iastate.edu/how-to/how-set-supplemental-lights-indoor-plants\">Iowa State University Extension: setting up supplemental lights</a></p>",
       "answer": "Una lampada per piante aiuta quando la stanza è troppo buia per le specie desiderate o le giornate invernali sono corte. Non serve un impianto specialistico: una lampada LED ad ampio spettro, indicata come “luce diurna” o “spettro completo”, a circa 30–60 cm dalle foglie e accesa con un timer per circa 12–14 ore al giorno è un punto di partenza ragionevole. Osserva poi le piante per qualche settimana e regola distanza o durata. Ogni notte serve anche un vero periodo di buio. Iowa State University Extension: setting up supplemental lights",
@@ -3529,7 +3529,8 @@
       ]
     },
     "ko": {
-      "description": "식물 옆에 습도계를 두고 먼저 측정하세요. 가습기가 필요한 때와 자갈 받침, 화분을 모아 두기, 분무가 습도에 미치는 영향을 알아보세요.",
+      "description": "가습기는 방 전체의 습도를 높이고, 분무 효과는 오래가지 않습니다. 식물 옆에서 습도를 재고 필요한 방법을 고르는 법을 알아보세요.",
+      "seoTitle": "실내 식물 습도 높이는 법과 가습기 효과",
       "title": "실내 식물을 위한 습도 높이는 법",
       "answerHtml": "<p>습도를 높이기 전에 식물 옆에 습도계를 두고 재 보세요. 그 식물에 공기가 너무 건조하다면 가습기로 방의 습도를 높일 수 있습니다. 화분을 모아 두거나 자갈 받침을 쓰면 주로 화분 가까이의 습도가 올라갑니다. 잎에 물을 뿌리는 효과는 몇 분 정도입니다. <a href=\"https://yardandgarden.extension.iastate.edu/faq/how-can-i-raise-relative-humidity-indoors-my-houseplants\">아이오와 주립대학교 익스텐션: 습도 높이기</a></p>",
       "answer": "습도를 높이기 전에 식물 옆에 습도계를 두고 재 보세요. 그 식물에 공기가 너무 건조하다면 가습기로 방의 습도를 높일 수 있습니다. 화분을 모아 두거나 자갈 받침을 쓰면 주로 화분 가까이의 습도가 올라갑니다. 잎에 물을 뿌리는 효과는 몇 분 정도입니다. 아이오와 주립대학교 익스텐션: 습도 높이기",
@@ -9797,8 +9798,8 @@
       ]
     },
     "pt": {
-      "description": "O barro respira e seca mais rápido; plástico e cerâmica esmaltada seguram a umidade. Qual vaso combina com cada planta e por que a drenagem é o principal.",
-      "seoTitle": "Vaso de barro ou de plástico: qual escolher?",
+      "description": "O barro sem esmalte seca mais rápido. O plástico retém a umidade por mais tempo. Veja qual vaso usar para cada planta e por que o furo de drenagem importa.",
+      "seoTitle": "Vaso de barro ou plástico para plantas de interior?",
       "title": "Vaso de barro ou de plástico: qual é melhor para plantas de interior?",
       "answerHtml": "<p>Nenhum material é melhor para todas as plantas; eles se comportam de jeitos diferentes. O barro (terracota) sem esmalte é poroso: ar e água atravessam as paredes, então o substrato seca mais rápido e as raízes recebem mais ar. Isso combina com cactos, suculentas e com quem tende a regar demais. O plástico e a cerâmica esmaltada seguram a umidade por mais tempo, então combinam com plantas sedentas que gostam de umidade e com quem esquece de regar. Seja qual for o material, o vaso precisa de furo de drenagem; um vaso decorativo sem furo deve ser usado como cachepô. <a href=\"https://planttalk.colostate.edu/topics/houseplants/1315-houseplants-containers/\">Colorado State University Extension: recipientes para plantas de interior</a></p>",
       "answer": "Nenhum material é melhor para todas as plantas; eles se comportam de jeitos diferentes. O barro (terracota) sem esmalte é poroso: ar e água atravessam as paredes, então o substrato seca mais rápido e as raízes recebem mais ar. Isso combina com cactos, suculentas e com quem tende a regar demais. O plástico e a cerâmica esmaltada seguram a umidade por mais tempo, então combinam com plantas sedentas que gostam de umidade e com quem esquece de regar. Seja qual for o material, o vaso precisa de furo de drenagem; um vaso decorativo sem furo deve ser usado como cachepô. Colorado State University Extension: recipientes para plantas de interior",
@@ -11086,7 +11087,8 @@
       ]
     },
     "zh-Hant": {
-      "description": "冬天澆水前先摸摸表土下方是否還濕。依家中日照、室溫和盆土乾燥速度，調整植物擺放位置、澆水和施肥。",
+      "description": "冬季盆土常乾得較慢，澆水前先確認表土下方是否還濕。看看室內植物該放哪裡、什麼時候需要補光，以及如何避開冷風和暖氣。",
+      "seoTitle": "冬天怎麼照顧室內植物？澆水、光照與保暖",
       "title": "冬天怎麼照顧室內植物？澆水與擺放指南",
       "answerHtml": "<p>冬天澆水前，先摸摸表土下方是否還濕。日照時間變短時，不少室內植物生長較慢，盆土也常乾得比較慢。可以移到明亮的窗邊，和冰冷的玻璃、暖氣出風口及冷風保持距離。冬天較溫暖的地方，也可以觀察家中光線和盆土乾燥的速度，再決定何時澆水。<a href=\"https://extension.illinois.edu/houseplants/care\">Illinois Extension: houseplant care</a></p>",
       "answer": "冬天澆水前，先摸摸表土下方是否還濕。日照時間變短時，不少室內植物生長較慢，盆土也常乾得比較慢。可以移到明亮的窗邊，和冰冷的玻璃、暖氣出風口及冷風保持距離。冬天較溫暖的地方，也可以觀察家中光線和盆土乾燥的速度，再決定何時澆水。Illinois Extension: houseplant care",

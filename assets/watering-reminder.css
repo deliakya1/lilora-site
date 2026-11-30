@@ -1,0 +1,174 @@
+.watering-reminder {
+  background: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+}
+
+/* The optional language suggestion sits above the feature heading. */
+.language-suggestion {
+  position: static;
+  transform: none;
+  margin-inline: auto;
+}
+
+.watering-reminder-hero {
+  display: grid;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.75rem);
+  padding-block: clamp(2rem, 5vw, 4.5rem) clamp(2rem, 5vw, 4rem);
+}
+
+.watering-reminder h1,
+.watering-reminder h2 {
+  text-wrap: balance;
+}
+
+.watering-reminder h1 {
+  font-size: clamp(2.65rem, 6.4vw, 4.5rem);
+  margin-block: 0 .9rem;
+}
+
+.watering-reminder h2 {
+  font-size: clamp(1.95rem, 4.4vw, 3rem);
+  margin-block: 0 1rem;
+}
+
+.watering-reminder p {
+  color: var(--color-text-secondary);
+}
+
+.watering-reminder-intro > p:first-of-type {
+  max-width: 38ch;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  margin-block: 0 .7rem;
+}
+
+.watering-reminder-intro .app-store-action {
+  margin-block: 0;
+}
+
+.watering-reminder-intro .watering-reminder-platform {
+  font-size: .875rem;
+  margin-block: .08rem 0;
+}
+
+.watering-reminder-qr {
+  display: none;
+  margin: 1.35rem 0 0;
+  align-items: center;
+  gap: .85rem;
+}
+
+.watering-reminder-qr img {
+  flex: none;
+}
+
+.watering-reminder-qr figcaption,
+.watering-reminder-screen figcaption {
+  color: var(--color-text-secondary);
+  font-size: .875rem;
+  line-height: 1.45;
+}
+
+.watering-reminder-qr figcaption {
+  max-width: 22ch;
+}
+
+.watering-reminder-screen {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.watering-reminder-screen-art {
+  display: grid;
+  place-items: end center;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  padding-inline: .75rem;
+  background: var(--color-action-secondaryBg);
+}
+
+.watering-reminder-screen-art img {
+  display: block;
+  aspect-ratio: 480 / 760;
+  height: auto;
+  width: min(100%, 17rem);
+  object-fit: cover;
+  object-position: bottom;
+}
+
+.watering-reminder-screen figcaption {
+  margin-block-start: .6rem;
+}
+
+.watering-reminder-routine {
+  border-block-start: 1px solid var(--color-border-subtle);
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+.watering-reminder-routine ol {
+  display: grid;
+  gap: 1.4rem 2.75rem;
+  margin: 0;
+  padding-inline-start: 1.6rem;
+}
+
+.watering-reminder-routine li::marker {
+  color: var(--color-action-primary);
+  font-weight: 650;
+}
+
+.watering-reminder-routine h3 {
+  font-size: 1.1rem;
+  margin: 0 0 .32rem;
+}
+
+.watering-reminder-routine p {
+  max-width: 46ch;
+  margin: 0;
+}
+
+.watering-reminder-guide {
+  display: grid;
+  align-items: center;
+  gap: .5rem 3rem;
+  border-block-start: 1px solid var(--color-border-subtle);
+  padding-block: clamp(1.75rem, 4vw, 3rem);
+}
+
+.watering-reminder-guide h2 {
+  margin-block-end: .65rem;
+}
+
+.watering-reminder-guide p {
+  max-width: 55ch;
+  margin-block-end: .25rem;
+}
+
+.watering-reminder-download {
+  justify-self: start;
+}
+
+@media (min-width: 48rem) {
+  .watering-reminder-hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+
+  .watering-reminder-screen-art img {
+    width: min(100%, 20rem);
+  }
+
+  .watering-reminder-routine ol {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .watering-reminder-guide {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+@media (min-width: 48rem) and (hover: hover) and (pointer: fine) {
+  .watering-reminder-qr {
+    display: flex;
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "en": {
+    "title": "Plant Watering Reminders for iPhone & iPad",
+    "description": "Set watering reminders for your houseplants with Lilora. Check the soil, log a watering or a check, and see the last care entry on iPhone and iPad.",
+    "heading": "Plant watering reminders",
+    "intro": "Know when to check each plant and when you last watered it. Lilora prompts you to check the soil, then records what your plant actually needed.",
+    "platform": "For iPhone and iPad. Free to download.",
+    "scan": "Scan with your iPhone or iPad to open the App Store.",
+    "screenAlt": "Lilora’s Today screen shows plant reminders with separate actions for watered and no water needed.",
+    "screenCaption": "Lilora’s Today screen with sample plants.",
+    "routine": "From the reminder to the care history",
+    "steps": [
+      ["Make time to check", "Add a plant, set a reminder and allow notifications. The Today screen shows which plants are due for a check."],
+      ["Look at the soil", "Check the soil before you reach for the watering can. If it’s still moist and your plant needs drier soil, you can record the check and leave watering for later."],
+      ["See what you did last time", "Lilora keeps waterings and checks separate in each plant’s history, so you can see when you actually watered it."]
+    ],
+    "guideHeading": "Not sure when to water?",
+    "guideBody": "Start with the soil and your plant’s needs. Pot size, light and the season can all change how quickly the soil dries.",
+    "guideLink": "Check whether it’s time to water"
+  },
+  "tr": {
+    "title": "iPhone ve iPad İçin Bitki Sulama Hatırlatıcısı",
+    "description": "Lilora ile ev bitkilerin için sulama hatırlatıcısı kur. Toprağı kontrol et, sulamayı veya kontrolü kaydet ve son bakım kaydını iPhone ya da iPad’de gör.",
+    "heading": "Bitki sulama hatırlatıcısı",
+    "intro": "Hangi bitkiye ne zaman bakacağını ve onu en son ne zaman suladığını bil. Lilora toprağı kontrol etmeni hatırlatır, sen de bitkinin ihtiyacına göre yaptığın bakımı kaydedersin.",
+    "platform": "iPhone ve iPad için ücretsiz indirilebilir.",
+    "scan": "App Store’u açmak için iPhone veya iPad’inle tara.",
+    "screenAlt": "Lilora’nın Bugün ekranında bitki hatırlatmaları, Suladım ve Suya ihtiyacı yok seçenekleriyle birlikte görünüyor.",
+    "screenCaption": "Örnek bitkilerle Lilora’nın Bugün ekranı.",
+    "routine": "Hatırlatmadan bakım geçmişine",
+    "steps": [
+      ["Kontrol için hatırlatıcı kur", "Bitkini ekle, hatırlatıcı kur ve bildirimlere izin ver. Kontrol zamanı gelen bitkileri Bugün ekranında görürsün."],
+      ["Toprağa bak", "Sulamadan önce toprağı kontrol et. Toprak hâlâ nemliyse ve bitkin daha kuru toprak istiyorsa kontrolü kaydedip sulamayı sonraya bırakabilirsin."],
+      ["Son bakım kaydını gör", "Lilora sulamaları ve kontrolleri her bitkinin geçmişinde ayrı tutar. Böylece bitkini en son ne zaman suladığını görebilirsin."]
+    ],
+    "guideHeading": "Sulama zamanı geldi mi?",
+    "guideBody": "Önce toprağa ve bitkinin ihtiyacına bak. Saksının boyutu, ışık ve mevsim, toprağın ne kadar çabuk kuruduğunu değiştirir.",
+    "guideLink": "Sulama zamanı gelip gelmediğini kontrol et"
+  },
+  "es": {
+    "title": "Recordatorios de riego para iPhone y iPad",
+    "description": "Configura recordatorios de riego con Lilora. Revisa la tierra, registra cada riego o revisión y consulta el historial de tus plantas en iPhone y iPad.",
+    "heading": "Recordatorios de riego para plantas",
+    "intro": "Sabrás cuándo revisar cada planta y cuándo la regaste por última vez. Lilora te avisa para que compruebes la tierra y registres los cuidados que necesitó.",
+    "platform": "Descarga gratuita para iPhone y iPad.",
+    "scan": "Escanea el código con tu iPhone o iPad para abrir el App Store.",
+    "screenAlt": "Pantalla Hoy de Lilora, con recordatorios y acciones separadas para registrar el riego o indicar que la planta no necesita agua.",
+    "screenCaption": "Pantalla Hoy de Lilora con plantas de ejemplo.",
+    "routine": "Del recordatorio al historial de cuidados",
+    "steps": [
+      ["Programa una revisión", "Añade una planta, configura un recordatorio y activa las notificaciones. En la pantalla Hoy verás qué plantas toca revisar."],
+      ["Comprueba la tierra", "Revisa la tierra antes de coger la regadera. Si aún está húmeda y tu planta necesita que se seque algo más, registra la revisión y deja el riego para otro momento."],
+      ["Consulta el último riego", "Lilora registra por separado los riegos y las revisiones de cada planta. Así puedes saber cuándo la regaste de verdad."]
+    ],
+    "guideHeading": "¿Es hora de regar?",
+    "guideBody": "Empieza por la tierra y las necesidades de tu planta. El tamaño de la maceta, la luz y la estación influyen en cuánto tarda en secarse la tierra.",
+    "guideLink": "Comprueba si ha llegado el momento de regar"
+  },
+  "de": {
+    "title": "Gießerinnerung für Pflanzen auf iPhone und iPad",
+    "description": "Mit Lilora Gießerinnerungen einrichten, die Erde prüfen und Gießen oder Kontrollen festhalten. Das Pflegeprotokoll für iPhone und iPad.",
+    "heading": "Gießerinnerungen für deine Pflanzen",
+    "intro": "Sieh, wann du nach einer Pflanze schauen solltest und wann du sie zuletzt gegossen hast. Lilora erinnert dich daran, die Erde zu prüfen. Du hältst fest, welche Pflege nötig war.",
+    "platform": "Kostenloser Download für iPhone und iPad.",
+    "scan": "Mit dem iPhone oder iPad scannen, um den App Store zu öffnen.",
+    "screenAlt": "Die Heute-Ansicht von Lilora zeigt Pflanzenerinnerungen und getrennte Aktionen für gegossen oder kein Wasser nötig.",
+    "screenCaption": "Heute-Ansicht von Lilora mit Beispielpflanzen.",
+    "routine": "Von der Erinnerung zum Pflegeprotokoll",
+    "steps": [
+      ["Eine Kontrolle einplanen", "Füge eine Pflanze hinzu, richte eine Erinnerung ein und erlaube Benachrichtigungen. In der Heute-Ansicht siehst du fällige Kontrollen."],
+      ["Die Erde prüfen", "Prüfe die Erde, bevor du zur Gießkanne greifst. Ist sie noch feucht und braucht deine Pflanze trockenere Erde, trägst du die Kontrolle ein und gießt später."],
+      ["Das letzte Gießen nachsehen", "Lilora speichert Gießen und Kontrollen getrennt im Protokoll jeder Pflanze. So siehst du, wann du sie zuletzt gegossen hast."]
+    ],
+    "guideHeading": "Ist es Zeit zum Gießen?",
+    "guideBody": "Schau zuerst auf die Erde und darauf, was deine Pflanze braucht. Topfgröße, Licht und Jahreszeit beeinflussen, wie schnell die Erde trocknet.",
+    "guideLink": "Prüfen, ob es Zeit zum Gießen ist"
+  },
+  "pt": {
+    "title": "Lembretes de rega para iPhone e iPad",
+    "description": "Configure lembretes de rega com o Lilora. Confira a terra, registre cada rega ou verificação e consulte o histórico das plantas no iPhone e iPad.",
+    "heading": "Lembretes de rega das plantas",
+    "intro": "Saiba quando conferir cada planta e quando você a regou pela última vez. O Lilora lembra você de verificar a terra e registra o cuidado que a planta precisou.",
+    "platform": "Download gratuito para iPhone e iPad.",
+    "scan": "Escaneie com o iPhone ou iPad para abrir a App Store.",
+    "screenAlt": "A tela Hoje do Lilora mostra lembretes de plantas e ações separadas para registrar uma rega ou indicar que não é preciso regar.",
+    "screenCaption": "Tela Hoje do Lilora com plantas de exemplo.",
+    "routine": "Do lembrete ao histórico de cuidados",
+    "steps": [
+      ["Programe uma verificação", "Adicione uma planta, configure um lembrete e ative as notificações. Na tela Hoje, veja quais plantas estão na hora de conferir."],
+      ["Confira a terra", "Verifique a terra antes de pegar o regador. Se ainda estiver úmida e a sua planta precisar de terra mais seca, registre a verificação e deixe a rega para depois."],
+      ["Veja a última rega", "O Lilora guarda as regas e as verificações separadamente no histórico de cada planta. Assim, você sabe quando realmente regou."]
+    ],
+    "guideHeading": "Já é hora de regar?",
+    "guideBody": "Comece pela terra e pelo que sua planta precisa. O tamanho do vaso, a luz e a época do ano afetam a rapidez com que a terra seca.",
+    "guideLink": "Confira se está na hora de regar"
+  },
+  "fr": {
+    "title": "Rappels d’arrosage pour iPhone et iPad",
+    "description": "Programmez des rappels d’arrosage avec Lilora. Vérifiez le terreau, notez un arrosage ou une vérification et retrouvez leur historique sur iPhone et iPad.",
+    "heading": "Rappels d’arrosage pour vos plantes",
+    "intro": "Sachez quand vérifier chaque plante et quand vous l’avez arrosée pour la dernière fois. Lilora vous rappelle de vérifier le terreau, puis vous permet de noter le soin effectué.",
+    "platform": "Téléchargement gratuit pour iPhone et iPad.",
+    "scan": "Scannez le code avec votre iPhone ou iPad pour ouvrir l’App Store.",
+    "screenAlt": "L’écran Aujourd’hui de Lilora affiche des rappels et des actions distinctes pour noter un arrosage ou indiquer que la plante n’en a pas besoin.",
+    "screenCaption": "Écran Aujourd’hui de Lilora avec des plantes d’exemple.",
+    "routine": "Du rappel à l’historique des soins",
+    "steps": [
+      ["Prévoyez une vérification", "Ajoutez une plante, programmez un rappel et autorisez les notifications. L’écran Aujourd’hui indique quelles plantes sont à vérifier."],
+      ["Vérifiez le terreau", "Examinez le terreau avant de prendre l’arrosoir. S’il est encore humide et que votre plante demande un terreau plus sec, notez la vérification et reportez l’arrosage."],
+      ["Retrouvez le dernier arrosage", "Lilora enregistre les arrosages et les vérifications séparément pour chaque plante. Vous retrouvez la date du dernier arrosage."]
+    ],
+    "guideHeading": "Est-ce le moment d’arroser ?",
+    "guideBody": "Commencez par le terreau et les besoins de votre plante. La taille du pot, la lumière et la saison influencent la vitesse à laquelle le terreau sèche.",
+    "guideLink": "Vérifiez s’il est temps d’arroser"
+  },
+  "ja": {
+    "title": "植物の水やりリマインダー｜iPhone・iPad",
+    "description": "Liloraで観葉植物の水やりリマインダーを設定。土を確認し、水やりと確認を別々に記録。iPhoneやiPadでお手入れ履歴を見返せます。",
+    "heading": "植物の水やりリマインダー",
+    "intro": "植物を確認する日と、前回水をやった日が分かります。Liloraから通知が来たら、まず土を見て、実際に行ったお手入れを記録しましょう。",
+    "platform": "iPhone・iPad向け。無料でダウンロードできます。",
+    "scan": "iPhoneまたはiPadで読み取ると、App Storeが開きます。",
+    "screenAlt": "Liloraの「今日」画面に植物のリマインダーが表示され、水やり済みと水やり不要を別々に記録できます。",
+    "screenCaption": "サンプルの植物を表示したLiloraの「今日」画面。",
+    "routine": "リマインダーからお手入れの記録まで",
+    "steps": [
+      ["確認の予定を立てる", "植物を追加し、リマインダーを設定して通知を許可します。「今日」の画面で、確認する植物が分かります。"],
+      ["土の状態を見る", "水をやる前に土を確認します。まだ湿っていて、もう少し乾燥させる必要がある植物なら、確認だけ記録して水やりは後日にしましょう。"],
+      ["前回のお手入れを確認する", "Liloraでは、植物ごとに水やりと状態の確認を分けて記録します。最後に水をやった日をすぐに見返せます。"]
+    ],
+    "guideHeading": "そろそろ水やりが必要？",
+    "guideBody": "まず土の状態と植物の性質を確認しましょう。鉢の大きさ、光、季節によって、土が乾く速さは変わります。",
+    "guideLink": "水やりのタイミングをチェックする"
+  },
+  "ko": {
+    "title": "식물 물주기 알림 | iPhone·iPad",
+    "description": "Lilora에서 반려식물 물주기 알림을 설정하세요. 흙을 확인하고 물주기와 상태 확인을 따로 기록해 iPhone과 iPad에서 관리 내역을 볼 수 있어요.",
+    "heading": "식물 물주기 알림",
+    "intro": "식물을 언제 확인할지, 마지막으로 언제 물을 줬는지 알 수 있어요. Lilora가 흙을 확인할 때를 알려 주면 실제로 한 관리를 기록하세요.",
+    "platform": "iPhone과 iPad에서 무료로 다운로드할 수 있어요.",
+    "scan": "iPhone이나 iPad로 스캔하면 App Store가 열려요.",
+    "screenAlt": "Lilora의 오늘 화면에 식물 알림과 물을 준 경우, 물이 필요 없는 경우를 따로 기록하는 버튼이 표시돼요.",
+    "screenCaption": "예시 식물을 담은 Lilora의 오늘 화면이에요.",
+    "routine": "알림부터 관리 기록까지",
+    "steps": [
+      ["확인할 때를 정해요", "식물을 추가하고 알림을 설정한 다음 알림을 허용하세요. 오늘 화면에서 확인할 식물을 볼 수 있어요."],
+      ["흙 상태를 살펴봐요", "물을 주기 전에 흙을 확인하세요. 흙이 아직 축축하고 식물이 더 마른 흙을 원한다면 상태 확인만 기록하고, 물주기는 미뤄도 돼요."],
+      ["지난 물주기 기록을 봐요", "Lilora는 식물마다 물주기와 상태 확인을 따로 기록해요. 실제로 언제 마지막 물을 줬는지 찾기 쉬워요."]
+    ],
+    "guideHeading": "지금 물을 줘야 할까요?",
+    "guideBody": "먼저 흙의 상태와 식물에 필요한 조건을 살펴보세요. 화분 크기, 빛, 계절에 따라 흙이 마르는 속도가 달라져요.",
+    "guideLink": "물을 줄 때인지 확인하기"
+  },
+  "it": {
+    "title": "Promemoria per annaffiare su iPhone e iPad",
+    "description": "Imposta promemoria per annaffiare con Lilora. Controlla il terriccio, registra annaffiature e controlli e consulta lo storico su iPhone e iPad.",
+    "heading": "Promemoria per annaffiare le piante",
+    "intro": "Scopri quando controllare ogni pianta e quando l’hai annaffiata l’ultima volta. Lilora ti ricorda di controllare il terriccio. Tu registri la cura che è servita.",
+    "platform": "Download gratuito per iPhone e iPad.",
+    "scan": "Scansiona con il tuo iPhone o iPad per aprire l’App Store.",
+    "screenAlt": "La schermata Oggi di Lilora mostra i promemoria delle piante e due azioni distinte per indicare se la pianta è stata annaffiata o non ha bisogno d’acqua.",
+    "screenCaption": "Schermata Oggi di Lilora con piante di esempio.",
+    "routine": "Dal promemoria allo storico delle cure",
+    "steps": [
+      ["Programma un controllo", "Aggiungi una pianta, imposta un promemoria e consenti le notifiche. Nella schermata Oggi trovi le piante da controllare."],
+      ["Controlla il terriccio", "Prima di annaffiare, esamina il terriccio. Se è ancora umido e la tua pianta sta meglio quando il terriccio si asciuga un po’, registra il controllo e rimanda l’annaffiatura."],
+      ["Ritrova l’ultima annaffiatura", "Lilora tiene separate le annaffiature e i controlli nello storico di ogni pianta. Così sai quando l’hai annaffiata l’ultima volta."]
+    ],
+    "guideHeading": "È ora di annaffiare?",
+    "guideBody": "Inizia dal terriccio e dalle esigenze della pianta. Le dimensioni del vaso, la luce e la stagione cambiano il tempo che impiega il terriccio ad asciugarsi.",
+    "guideLink": "Scopri se è il momento di annaffiare"
+  },
+  "zh-Hant": {
+    "title": "植物澆水提醒｜iPhone 和 iPad",
+    "description": "用 Lilora 為室內植物設定澆水提醒。查看土壤濕度、分開記錄澆水與檢查，並在 iPhone 或 iPad 上查看照護紀錄。",
+    "heading": "植物澆水提醒",
+    "intro": "掌握每盆植物該何時檢查、上次何時澆水。Lilora 提醒你查看土壤，再記錄植物當下需要的照護。",
+    "platform": "iPhone 和 iPad 皆可免費下載。",
+    "scan": "用 iPhone 或 iPad 掃描，即可開啟 App Store。",
+    "screenAlt": "Lilora 的「今日」畫面顯示植物提醒，並提供「已澆水」與「不需澆水」兩種操作。",
+    "screenCaption": "Lilora 的「今日」畫面，使用示範植物。",
+    "routine": "從收到提醒到留下照護紀錄",
+    "steps": [
+      ["安排下次檢查", "新增植物、設定提醒並允許通知。「今日」畫面會列出待檢查的植物。"],
+      ["先查看土壤", "澆水前先查看土壤。如果土壤還很濕，而你的植物需要等土乾一點，可以先記錄這次檢查，晚點再澆水。"],
+      ["查詢上次澆水時間", "Lilora 會在每盆植物的照護紀錄中分開儲存澆水和檢查，讓你知道上次實際澆水的時間。"]
+    ],
+    "guideHeading": "現在需要澆水嗎？",
+    "guideBody": "先觀察土壤和植物的需求。盆器大小、光照和季節，都會影響土壤乾燥的速度。",
+    "guideLink": "檢查看看是否該澆水了"
+  }
+}

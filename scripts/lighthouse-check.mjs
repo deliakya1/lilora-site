@@ -15,6 +15,7 @@ const thresholds = { performance: 0.90, accessibility: 0.95, 'best-practices': 0
 const pages = [
   { name: 'home', path: prefix(defaultLanguage) },
   { name: 'guide', path: prefix(defaultLanguage) + 'guides/watering-houseplants/' },
+  { name: 'watering-reminder', path: prefix(defaultLanguage) + 'plant-watering-reminder/' },
   { name: 'support', path: prefix(defaultLanguage) + 'support/' },
 ];
 const results = [];
