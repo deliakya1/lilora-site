@@ -59,11 +59,39 @@ const hero = 'a[data-analytics-cta="watering-reminder-hero"]';
       }
     }
 
+    for (const language of languages) {
+      const context = await browser.newContext({
+        viewport: { width: 320, height: 568 },
+        locale: 'en-US',
+        isMobile: true,
+        hasTouch: true,
+      });
+      try {
+        const page = await context.newPage();
+        for (const [path, action] of [[prefix(language), 'home-hero'],
+          [prefix(language) + 'plant-watering-reminder/', 'watering-reminder-hero']]) {
+          await page.goto(origin + path);
+          await page.locator('.cookie-banner').waitFor();
+          await page.evaluate(() => document.fonts.ready);
+          const badge = page.locator(`a[data-analytics-cta="${action}"] img`);
+          const clearOfConsent = await badge.evaluate(image => {
+            const rect = image.getBoundingClientRect();
+            const y = rect.top + rect.height / 2;
+            return rect.width > 0 && rect.height >= 40 &&
+              image === document.elementFromPoint(rect.left + rect.width / 2, y);
+          });
+          assert.ok(clearOfConsent, `${path}: download badge is reachable on first visit`);
+        }
+      } finally {
+        await context.close();
+      }
+    }
+
     const desktop = await browser.newPage({ viewport: { width: 1440, height: 900 } });
     await desktop.goto(origin + '/plant-watering-reminder/');
     await desktop.evaluate(() => document.fonts.ready);
     assert.equal(await desktop.locator('main img[src*="/app-store/qr/"]').first().isVisible(), true);
-    console.log('Watering reminder funnel verified in ten languages without JavaScript, plus the desktop QR.');
+    console.log('Watering reminder funnel verified in ten languages without JavaScript, with first-visit consent on a short phone, and on desktop.');
   } finally {
     await browser.close();
   }
