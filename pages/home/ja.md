@@ -1,8 +1,8 @@
 <div class="promo-home">
   <section class="promo-hero wrap">
-    <div class="promo-hero-copy"><div class="promo-app-identity"><img src="/assets/icon-144.png" width="56" height="56" alt="" aria-hidden="true"><div><span class="promo-app-name">Lilora</span><p class="eyebrow">iPhone・iPad向け植物ケアアプリ</p></div></div><h1>植物のお世話を、ひとつのアプリで。</h1><p class="promo-dek">写真で植物を調べ、確認のリマインダーを設定し、お世話を記録。iPhone・iPadにLiloraをダウンロードして、家族と植物のケアを共有しましょう。</p>
-    <p class="promo-free-promise">毎日のお世話は無料です。 · アカウントなしで始める</p>
+    <div class="promo-hero-copy"><div class="promo-app-identity"><img src="/assets/icon-144.png" width="56" height="56" alt="" aria-hidden="true"><div><span class="promo-app-name">Lilora</span><p class="eyebrow">iPhone・iPad向け植物ケアアプリ</p></div></div><h1>植物のお世話を、ひとつのアプリで。</h1><p class="promo-dek">写真で植物を調べ、確認の通知を設定。お世話の記録は家族と共有できます。iPhone・iPad対応。</p>
     <div class="promo-actions"><div class="promo-cta"><div class="app-store-action"><a class="app-store-badge" href="https://apps.apple.com/app/id6818604360" data-analytics-cta="home-hero"><img src="/assets/brand/app-store-badge/ja.svg" width="109" height="40" alt="App Storeからダウンロード" decoding="async"></a></div><small class="promo-language">無料ダウンロード・任意のアプリ内課金あり</small><small class="promo-language">アプリは10言語対応</small></div><a class="text-link" href="#how-it-works">使い方を見る <span aria-hidden="true">↓</span></a></div>
+    <p class="promo-free-promise">毎日のお世話は無料です。 · アカウントなしで始める</p>
     <figure class="promo-qr promo-hero-qr"><img src="/assets/brand/app-store/qr/lilora-app-store-qr-white-icon.jpg" width="120" height="120" alt="App StoreでLiloraを開くQRコード" loading="lazy" decoding="async"><figcaption>スマートフォンで読み取ると、App StoreでLiloraが開きます。</figcaption></figure></div>
     <figure class="promo-hero-media"><div class="promo-hero-frames"><div class="promo-hero-app"><picture><source type="image/webp" srcset="/assets/images/home/app-en-collection-320.webp 320w, /assets/images/home/app-en-collection-480.webp 480w, /assets/images/home/app-en-collection-720.webp 720w" sizes="(min-width: 1200px) 250px, (min-width: 900px) 23vw, (min-width: 600px) 260px, 43vw"><img src="/assets/brand/artwork/lilora-iphone-en-collection.png" width="1320" height="2868" alt="サンプルの植物写真と部屋名を表示したLiloraの植物一覧" fetchpriority="high" decoding="async"></picture></div><div class="promo-hero-app"><picture><source type="image/webp" srcset="/assets/images/home/app-en-care-320.webp 320w, /assets/images/home/app-en-care-480.webp 480w, /assets/images/home/app-en-care-720.webp 720w" sizes="(min-width: 1200px) 250px, (min-width: 900px) 23vw, (min-width: 600px) 260px, 43vw"><img src="/assets/brand/artwork/lilora-iphone-en-care.png" width="1320" height="2868" alt="確認が必要な植物と、Watered・No water neededの操作を英語で表示したLiloraのToday画面"  decoding="async"></picture></div></div><figcaption class="promo-hero-caption">サンプルの植物記録を表示した実際のアプリ画面による、ストア用画像です。 アプリは英語で表示しています。</figcaption></figure>
   </section>
@@ -15,7 +15,7 @@
   <section class="wrap promo-features" id="features"><header class="promo-section-heading"><p class="eyebrow">Lilora</p><h2>植物の居場所と、お世話の記録。</h2></header><div class="promo-feature-grid"><article class="promo-feature-card">
     <p class="promo-index" aria-hidden="true">01</p><h3>植物ごとに、部屋を決める</h3><p>部屋別に植物を整理します。種類が分からなくても、名前、写真、メモをまとめられます。</p>
   </article><article class="promo-feature-card">
-    <p class="promo-index" aria-hidden="true">02</p><h3>観察のきっかけになる通知</h3><p>リマインダーは、植物へ目を向けるきっかけです。まだ湿った用土に自動的に水を足すのではなく、確認を促します。</p>
+    <p class="promo-index" aria-hidden="true">02</p><h3><a class="text-link" href="/ja/plant-watering-reminder/" data-analytics-cta="home-watering-reminder">観察のきっかけになる通知</a></h3><p>リマインダーは、植物へ目を向けるきっかけです。まだ湿った用土に自動的に水を足すのではなく、確認を促します。</p>
   </article><article class="promo-feature-card">
     <p class="promo-index" aria-hidden="true">03</p><h3>確認と水やりを、分けて残す</h3><p>最後のお世話をすぐに見つけられます。水やりと確認を分けた記録で、誰がいつ何をしたかが分かります。</p>
   </article><article class="promo-feature-card">

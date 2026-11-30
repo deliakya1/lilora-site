@@ -34,6 +34,8 @@ import {
 import { careHandoverForm, handoverFormTitle } from "./care-handover-form.mjs";
 import { plantFinder, finderCopy, finderPath, finderHubLink } from "./plant-finder.mjs";
 import { lightCheck, lightCheckCopyPath, lightCheckImage, lightCheckTitle } from "./light-check.mjs";
+import { wateringCheck, wateringCheckCopyPath, wateringCheckTitle } from "./watering-check.mjs";
+import { wateringReminder, wateringReminderCopy, wateringReminderImage, wateringReminderPath } from "./watering-reminder.mjs";
 const articles = JSON.parse(readFileSync("editorial/articles.json", "utf8"));
 const plants = JSON.parse(readFileSync("editorial/plants.json", "utf8"));
 // Static, no-JS filter sections for the plant hub; labels live with the plant content.
@@ -242,11 +244,16 @@ for (const a of articles)
             ? "blog"
             : "guides";
     const hasLightCheck = a.slug === "indoor-plant-light-guide";
+    const hasWateringCheck = a.slug === "watering-houseplants";
+    const checkLink = hasWateringCheck
+      ? `<a class="article-check-link" href="#watering-check">${escape(wateringCheckTitle(l))} <span aria-hidden="true">↓</span></a>`
+      : "";
     const inlineImages = [...(a.inlineImages || [])];
     if (hasLightCheck) inlineImages.push(lightCheckImage);
     const images = [c.image || a.image || coverOf(a), ...inlineImages].filter(Boolean).map(absolute);
     const sources = [...contentSources("articles", a.slug, l), ...inlineImages.map((image) => image.slice(1))];
     if (hasLightCheck) sources.push("scripts/light-check.mjs", lightCheckCopyPath, "assets/light-check.css", "assets/light-check.js");
+    if (hasWateringCheck) sources.push("scripts/watering-check.mjs", wateringCheckCopyPath, "assets/watering-check.css", "assets/watering-check.js");
     const schema = [
       {
         "@context": "https://schema.org",
@@ -278,7 +285,7 @@ for (const a of articles)
       schema,
       sources,
       images: images,
-      body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p><p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p>${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</header>${a.image ? `<figure class="article-image"><img src="${c.image || a.image}" width="${a.imageWidth || 553}" height="${a.imageHeight || 1200}" alt="${escape(c.imageAlt || "")}" fetchpriority="high"><figcaption>${c.caption || ""}</figcaption></figure>` : coverOf(a) ? `<figure class="post-hero-cover"><img src="${coverOf(a)}" width="1200" height="675" alt="" aria-hidden="true" fetchpriority="high"></figure>` : ""}<div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${a.sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
+      body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p>${checkLink}<p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p>${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</header>${a.image ? `<figure class="article-image"><img src="${c.image || a.image}" width="${a.imageWidth || 553}" height="${a.imageHeight || 1200}" alt="${escape(c.imageAlt || "")}" fetchpriority="high"><figcaption>${c.caption || ""}</figcaption></figure>` : coverOf(a) ? `<figure class="post-hero-cover"><img src="${coverOf(a)}" width="1200" height="675" alt="" aria-hidden="true" fetchpriority="high"></figure>` : ""}<div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${hasWateringCheck ? `<li><a href="#watering-check">${escape(wateringCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${hasWateringCheck ? wateringCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${a.sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
         .map((x) => (coverOf(x) ? postCard(x, l) : card(x, l, "articles", "h3")))
         .join("")}</div></section></div>`,
     });
@@ -340,6 +347,29 @@ for (const l of finderLanguages) {
     body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><header class="article-heading"><h1>${escape(c.title)}</h1></header>${plantFinder(l, plants, articles, plantFilters[l])}</div>`,
   });
 }
+const wateringReminderSources = [
+  "scripts/watering-reminder.mjs",
+  "pages/plant-watering-reminder/copy.json",
+  "assets/watering-reminder.css",
+];
+const wateringReminderAlternates = Object.fromEntries(languages.map((l) => [l, wateringReminderPath(l)]));
+for (const l of languages) {
+  const { title, description } = wateringReminderCopy[l];
+  const path = wateringReminderPath(l);
+  render({
+    lang: l,
+    path,
+    title,
+    description,
+    alternates: wateringReminderAlternates,
+    sources: [...wateringReminderSources, wateringReminderImage(l).slice(1)],
+    images: [absolute(wateringReminderImage(l))],
+    schema: [breadcrumbs([[locales[l].home, prefix(l)], [title, path]])],
+    stylesheet: "/assets/watering-reminder.css",
+    showMobileDownload: false,
+    body: wateringReminder(l),
+  });
+}
 for (const slug of staticSlugs) {
   const meta = JSON.parse(readFileSync(`pages/${slug}/meta.json`));
   const available = languages.filter((l) =>
@@ -356,7 +386,7 @@ for (const slug of staticSlugs) {
       path,
       ...meta[l],
       alternates,
-      sources: [`pages/${slug}/meta.json`, `pages/${slug}/${l}.md`, ...(slug === "home" ? ["pages/home/copy.json"] : [])],
+      sources: [`pages/${slug}/meta.json`, `pages/${slug}/${l}.md`, ...(slug === "home" ? ["pages/home/copy.json", "scripts/home-promotion.mjs"] : [])],
       storeRedirect: slug === "download",
       schema:
         slug === "home"
@@ -397,11 +427,14 @@ const visualHub = (kind, l, selection, english) => {
     ? items.slice(1, 5)
     : startGuides.map((slug) => items.find((a) => a.slug === slug)).filter((a) => a && a !== featured);
   const topics = Object.keys(labels).filter((id) => items.some((a) => a.category === id));
+  const starterCheck = !blog && items.some((a) => a.slug === "watering-houseplants")
+    ? `<a class="article-check-link" href="${prefix(l)}guides/watering-houseplants/#watering-check">${escape(wateringCheckTitle(l))}</a>`
+    : "";
   const other = articles.filter((a) => a.type === (blog ? "guide" : "post") && a[l]);
   const otherSection = other.length
     ? `<section class="hub-other"><h2>${escape(blog ? t.blogGuidesTitle : t.blogFrom)}</h2>${blog ? `<p>${escape(t.blogGuidesIntro)}</p>` : ""}<ul>${other.sort((a, b) => a[l].title.localeCompare(b[l].title, htmlLang(l))).map((a) => `<li><a href="${articlePath(a, l)}">${escape(a[l].title)}</a></li>`).join("")}</ul><a class="text-link" href="${prefix(l)}${blog ? "guides" : "blog"}/">${escape(blog ? t.guides : t.blog)}</a></section>`
     : "";
-  return `<section class="hub-hero wrap"><div class="hub-hero-intro"><p class="eyebrow">LILORA / ${escape(t[kind])}</p><h1>${escape(t[kind])}</h1><p class="dek">${escape(t.hubDescription[kind])}</p>${topics.length ? `<nav class="hub-topics" aria-label="${escape(t.blogTopics)}">${topics.map((id) => `<a href="#topic-${id}">${escape(labels[id])}</a>`).join("")}</nav>` : ""}</div>${featured ? `<div class="hub-hero-grid">${postCard(featured, l, "feature")}${side.length ? `<div class="hub-hero-side"><h2>${escape(blog ? t.blogLatest : t.guidesStart)}</h2>${side.map((a) => postCard(a, l, "mini")).join("")}</div>` : ""}</div>` : `<p>${t.empty}</p>`}</section><div class="wrap collection hub-collection">${topics.map((id) => `<section class="hub-section" id="topic-${id}"><h2>${escape(labels[id])}</h2><div class="post-grid">${items.filter((a) => a.category === id).map((a) => postCard(a, l)).join("")}</div></section>`).join("")}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="post-grid">${english.map((a) => postCard(a, "en")).join("")}</div></section>` : ""}${otherSection}${appNote(l)}</div>`;
+  return `<section class="hub-hero wrap"><div class="hub-hero-intro"><p class="eyebrow">LILORA / ${escape(t[kind])}</p><h1>${escape(t[kind])}</h1><p class="dek">${escape(t.hubDescription[kind])}</p>${starterCheck}${topics.length ? `<nav class="hub-topics" aria-label="${escape(t.blogTopics)}">${topics.map((id) => `<a href="#topic-${id}">${escape(labels[id])}</a>`).join("")}</nav>` : ""}</div>${featured ? `<div class="hub-hero-grid">${postCard(featured, l, "feature")}${side.length ? `<div class="hub-hero-side"><h2>${escape(blog ? t.blogLatest : t.guidesStart)}</h2>${side.map((a) => postCard(a, l, "mini")).join("")}</div>` : ""}</div>` : `<p>${t.empty}</p>`}</section><div class="wrap collection hub-collection">${topics.map((id) => `<section class="hub-section" id="topic-${id}"><h2>${escape(labels[id])}</h2><div class="post-grid">${items.filter((a) => a.category === id).map((a) => postCard(a, l)).join("")}</div></section>`).join("")}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="post-grid">${english.map((a) => postCard(a, "en")).join("")}</div></section>` : ""}${otherSection}${appNote(l)}</div>`;
 };
 for (const kind of ["guides", "plants", "blog", "compare"])
   for (const l of languages) {

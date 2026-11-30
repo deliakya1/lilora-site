@@ -6,6 +6,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 import { prefix } from './locale-registry.mjs';
 import { appStoreBadge, appStoreQr } from "./app-store.mjs";
+import { wateringReminderPath } from "./watering-reminder.mjs";
 const locales = Object.fromEntries(Object.keys(copy).map((l) => [l, JSON.parse(readFileSync(`locales/${l}.json`, "utf8"))]));
 const illustration = (name, alt, caption, eager = false) => {
   const path = `/assets/images/home/${name}-640.webp`;
@@ -40,14 +41,14 @@ for (const [lang, t] of Object.entries(copy)) {
   // Two phone screens share one row on narrow screens, so each is about half the width.
   const pairSizes = "(min-width: 900px) 260px, (min-width: 600px) 240px, 44vw";
   const featureRows = t.features.map((f, i) => `<article class="promo-feature-card">
-    <p class="promo-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</p><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>
+    <p class="promo-index" aria-hidden="true">${String(i + 1).padStart(2, "0")}</p><h3>${f.id === "reminders" ? `<a class="text-link" href="${wateringReminderPath(lang)}" data-analytics-cta="home-watering-reminder">${esc(f.title)}</a>` : esc(f.title)}</h3><p>${esc(f.text)}</p>
   </article>`).join("");
   const howImages = [t.features.find(f => f.id === "reminders"), t.features.find(f => f.id === "history")];
   const body = `<div class="promo-home">
   <section class="promo-hero wrap">
     <div class="promo-hero-copy"><div class="promo-app-identity"><img src="/assets/icon-144.png" width="56" height="56" alt="" aria-hidden="true"><div><span class="promo-app-name">Lilora</span><p class="eyebrow">${esc(t.eyebrow)}</p></div></div><h1>${esc(t.title)}</h1><p class="promo-dek">${esc(t.dek)}</p>
-    <p class="promo-free-promise">${esc(t.freeTitle)} · ${esc(t.features.find(f => f.id === "guest").title)}</p>
     <div class="promo-actions">${cta("hero")}<a class="text-link" href="#how-it-works">${esc(t.seeHow)} <span aria-hidden="true">↓</span></a></div>
+    <p class="promo-free-promise">${esc(t.freeTitle)} · ${esc(t.features.find(f => f.id === "guest").title)}</p>
     <figure class="promo-qr promo-hero-qr">${appStoreQr(locales[lang], 120)}<figcaption>${esc(t.qrCaption)}</figcaption></figure></div>
     ${heroMedia(lang, t)}
   </section>

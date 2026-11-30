@@ -25,6 +25,7 @@ const fs=require('node:fs');
    ]);
    const expectedLinks=[
     ...(article.slug==='indoor-plant-light-guide'?['#light-check']:[]),
+    ...(article.slug==='watering-houseplants'?['#watering-check']:[]),
     ...sectionLinks,
     '#sources',
    ];

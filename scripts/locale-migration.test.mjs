@@ -17,7 +17,7 @@ test('English is the root default and all ten locales have the complete same set
   assert.equal(prefix('zh-Hant'), '/zh-hant/');
   assert.equal(htmlLang('zh-Hant'), 'zh-Hant');
   const en = routes.filter(path => languageOfPath(path) === 'en').map(path => path.slice(1)).sort();
-  assert.equal(en.length, 56);
+  assert.equal(en.length, 57);
   for (const language of languages) {
     const own = routes.filter(path => languageOfPath(path) === language);
     assert.deepEqual(own.map(path => path.slice(prefix(language).length)).sort(), en, language);
@@ -38,7 +38,8 @@ test('English is the root default and all ten locales have the complete same set
 
 test('every former English page redirects directly to its canonical root counterpart', () => {
   const canonical = new Set(routes);
-  for (const target of routes.filter(path => languageOfPath(path) === 'en')) {
+  const postMigrationRoutes = new Set(['/plant-watering-reminder/']);
+  for (const target of routes.filter(path => languageOfPath(path) === 'en' && !postMigrationRoutes.has(path))) {
     const from = '/en' + target;
     assert.equal(redirects[from], target, from);
   }

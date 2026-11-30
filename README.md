@@ -1,8 +1,8 @@
 # Lilora website
 
 Official Lilora website in ten languages, with English at the site root and
-Turkish under `/tr/`. The current content set contains **560 canonical pages:
-56 pages in each language**. The existing GitHub Pages deployment serves committed
+Turkish under `/tr/`. The current content set contains **570 canonical pages:
+57 pages in each language**. The existing GitHub Pages deployment serves committed
 static files from `main`. `CNAME` stays `lilora.app`; `.nojekyll` stays in place.
 The mobile app is available on the App Store in ten languages.
 `config/app-store.json` owns the verified listing URL.
@@ -33,7 +33,7 @@ maintained independently in each checker or client.
 Keep the case distinction for Traditional Chinese: source filenames and locale keys
 use `zh-Hant`; URL paths use `/zh-hant/`. Each language has the complete 30 article
 bodies, 12 plant profiles, nine static pages including home, four content hubs and
-one plant finder. Legal/support text, page metadata, navigation, consent, forms,
+one plant finder and one watering reminder feature page. Legal/support text, page metadata, navigation, consent, forms,
 filters, diagrams, handover tools and promotional copy are translated. Exact
 English app control labels remain explicitly marked as English where needed.
 Botanical names, citations and genuine research dates are preserved. Japanese

@@ -1,0 +1,302 @@
+{
+  "en": {
+    "title": "Should I water my plant today?",
+    "intro": "Check one established houseplant in potting mix. Use what you feel below the surface and how much drying the plant normally needs.",
+    "fallback": "If the mix is wet or still moist where you normally check, wait and check again. If it feels dry, check the plant’s usual moisture needs and make sure water can drain before watering.",
+    "moisture": {
+      "question": "How does the mix feel below the surface?",
+      "hint": "Check gently with a finger or a wooden skewer. The surface can dry before the roots do.",
+      "options": {"wet": "Wet or soggy", "damp": "Slightly moist", "dry": "Dry", "unknown": "I haven’t checked"}
+    },
+    "preference": {
+      "question": "How much drying does this plant need?",
+      "options": {"moist": "Keep it slightly moist", "partial": "Let the upper mix dry", "thorough": "Let most of the mix dry", "unknown": "I’m not sure"}
+    },
+    "drainage": {
+      "question": "Can excess water drain out of the pot?",
+      "options": {"open": "Yes, it has drainage holes", "closed": "It has no drainage holes", "unknown": "I’m not sure"}
+    },
+    "submit": "Show the next step",
+    "outcomes": {
+      "wet": {"title": "Hold off and check for standing water", "description": "Skip watering for now. Empty any water sitting in the saucer or outer pot. If the mix stays wet or the plant wilts despite wet mix, check the drainage and look for signs of root trouble."},
+      "wait": {"title": "Wait and check again", "description": "There is still moisture where you checked. Skip watering for now. If this plant likes evenly moist mix, check again soon before it dries out completely."},
+      "test": {"title": "Feel the mix first", "description": "Check below the surface and compare with the pot’s weight when it was just watered and drained. Wilting on its own can point to either too much or too little water."},
+      "drainage": {"title": "Check the drainage first", "description": "Lift the inner pot out of its decorative cover, if there is one, and look for open drainage holes. If the plant grows directly in a pot without holes, sort out a suitable draining container before soaking the mix."},
+      "preference": {"title": "Look up the plant’s moisture needs", "description": "A dry spot can mean different things for different plants. Some need water when the upper mix dries, while others need most of it to dry. Confirm how deep to check for this plant before watering."},
+      "deeper": {"title": "Check deeper before watering", "description": "This plant normally needs most of the mix to dry. Test farther down with a wooden skewer and compare the pot’s weight. If the deeper mix is still moist, wait."},
+      "water": {"title": "Water if the mix is dry at the right depth", "description": "If the mix is dry where you usually check for this plant, water slowly and evenly until the excess drains. Empty the saucer or outer pot after draining."}
+    },
+    "record": "Use Lilora to record whether you watered or checked and waited.",
+    "reminderLink": "See how Lilora reminders work"
+  },
+  "tr": {
+    "title": "Bitkimi bugün sulamalı mıyım?",
+    "intro": "Saksı harcında köklenmiş bir ev bitkisini kontrol edin. Harcın yüzeyinin altındaki neme ve bitkinin ne kadar kurumaya ihtiyaç duyduğuna bakın.",
+    "fallback": "Kontrol ettiğiniz derinlikte harç ıslak ya da hâlâ nemliyse bekleyip tekrar bakın. Kuruysa sulamadan önce bitkinin nem ihtiyacını ve suyun saksıdan çıkabildiğini kontrol edin.",
+    "moisture": {
+      "question": "Harcın yüzeyinin altı nasıl?",
+      "hint": "Parmağınızla veya tahta bir çubukla nazikçe kontrol edin. Köklerin çevresi hâlâ nemliyken yüzey kuruyabilir.",
+      "options": {"wet": "Islak veya suya doymuş", "damp": "Hafif nemli", "dry": "Kuru", "unknown": "Henüz kontrol etmedim"}
+    },
+    "preference": {
+      "question": "Bu bitkide harç ne kadar kurumalı?",
+      "options": {"moist": "Hafif nemli kalmalı", "partial": "Üst kısmı kurumalı", "thorough": "Büyük bölümü kurumalı", "unknown": "Emin değilim"}
+    },
+    "drainage": {
+      "question": "Fazla su saksıdan çıkabiliyor mu?",
+      "options": {"open": "Evet, drenaj delikleri var", "closed": "Drenaj deliği yok", "unknown": "Emin değilim"}
+    },
+    "submit": "Sonraki adımı göster",
+    "outcomes": {
+      "wet": {"title": "Bekleyin ve biriken suyu kontrol edin", "description": "Şimdilik sulamayın. Tabakta veya dış saksıda biriken suyu boşaltın. Harç ıslak kalıyorsa ya da bitki ıslak harca rağmen soluyorsa drenajı ve köklerde sorun belirtisi olup olmadığını kontrol edin."},
+      "wait": {"title": "Bekleyip tekrar kontrol edin", "description": "Baktığınız yer hâlâ nemli. Şimdilik sulamayı erteleyin. Bitkiniz harcın her zaman hafif nemli kalmasını istiyorsa tamamen kurumadan tekrar kontrol edin."},
+      "test": {"title": "Önce harcın nemini kontrol edin", "description": "Yüzeyin altına bakın. Saksının ağırlığını sulanıp suyu süzüldükten sonraki ağırlığıyla karşılaştırın. Solma hem fazla hem az sulamadan kaynaklanabilir."},
+      "drainage": {"title": "Önce drenajı kontrol edin", "description": "Varsa iç saksıyı dekoratif saksıdan çıkarıp drenaj deliklerinin açık olup olmadığına bakın. Bitki doğrudan deliksiz bir saksıdaysa harcı iyice sulamadan önce suyu tahliye edebilen uygun bir saksı kullanın."},
+      "preference": {"title": "Bitkinin nem ihtiyacını öğrenin", "description": "Harcın bir yerinin kuru olması her bitkide aynı anlama gelmez. Kimi bitki üst kısım, kimi de harcın büyük bölümü kuruyunca sulanır. Sulamadan önce bu bitkiyi hangi derinlikte kontrol etmeniz gerektiğini öğrenin."},
+      "deeper": {"title": "Sulamadan önce daha derine bakın", "description": "Bu bitkide genellikle harcın büyük bölümünün kuruması gerekir. Tahta bir çubukla daha derini kontrol edip saksının ağırlığını karşılaştırın. Derinde hâlâ nem varsa bekleyin."},
+      "water": {"title": "Harç gereken derinlikte kuruysa sulayın", "description": "Harç bu bitki için normalde kontrol ettiğiniz derinlikte kuruysa fazla su akana kadar yavaşça ve eşit biçimde sulayın. Süzüldükten sonra tabağı veya dış saksıyı boşaltın."}
+    },
+    "record": "Lilora’da suladığınızı veya kontrol edip beklediğinizi kaydedin.",
+    "reminderLink": "Lilora hatırlatıcıları nasıl çalışır?"
+  },
+  "de": {
+    "title": "Soll ich meine Pflanze heute gießen?",
+    "intro": "Prüfe eine eingewurzelte Zimmerpflanze in Topfsubstrat. Entscheidend sind die Feuchtigkeit unter der Oberfläche und der Wasserbedarf deiner Pflanze.",
+    "fallback": "Ist das Substrat in der Prüftiefe nass oder noch feucht, warte und prüfe später erneut. Ist es trocken, prüfe vor dem Gießen den Feuchtigkeitsbedarf der Pflanze und den Wasserablauf.",
+    "moisture": {
+      "question": "Wie fühlt sich das Substrat unter der Oberfläche an?",
+      "hint": "Prüfe vorsichtig mit einem Finger oder Holzstäbchen. Die Oberfläche kann trocknen, während es an den Wurzeln noch feucht ist.",
+      "options": {"wet": "Nass oder durchnässt", "damp": "Leicht feucht", "dry": "Trocken", "unknown": "Noch nicht geprüft"}
+    },
+    "preference": {
+      "question": "Wie weit soll das Substrat antrocknen?",
+      "options": {"moist": "Leicht feucht halten", "partial": "Obere Schicht antrocknen lassen", "thorough": "Weitgehend trocknen lassen", "unknown": "Ich bin nicht sicher"}
+    },
+    "drainage": {
+      "question": "Kann überschüssiges Wasser ablaufen?",
+      "options": {"open": "Ja, es gibt Abzugslöcher", "closed": "Es gibt keine Abzugslöcher", "unknown": "Ich bin nicht sicher"}
+    },
+    "submit": "Nächsten Schritt anzeigen",
+    "outcomes": {
+      "wet": {"title": "Warte und prüfe auf stehendes Wasser", "description": "Gieße vorerst nicht. Leere Wasser aus Untersetzer oder Übertopf. Bleibt das Substrat lange nass oder welkt die Pflanze trotz Nässe, prüfe den Ablauf und achte auf Anzeichen für Wurzelprobleme."},
+      "wait": {"title": "Warte und prüfe später erneut", "description": "Das Substrat ist an der Prüfstelle noch feucht. Gieße vorerst nicht. Braucht die Pflanze gleichmäßig leicht feuchtes Substrat, prüfe bald erneut, bevor es ganz austrocknet."},
+      "test": {"title": "Prüfe zuerst das Substrat", "description": "Fühle unter der Oberfläche und vergleiche das Topfgewicht mit dem Gewicht direkt nach dem Gießen und Abtropfen. Welke Blätter können auf zu viel oder zu wenig Wasser hinweisen."},
+      "drainage": {"title": "Prüfe zuerst den Wasserablauf", "description": "Hebe den Innentopf aus dem Übertopf, sofern vorhanden, und suche nach freien Abzugslöchern. Wächst die Pflanze direkt in einem Topf ohne Löcher, verwende vor dem gründlichen Gießen ein geeignetes Gefäß mit Ablauf."},
+      "preference": {"title": "Kläre den Feuchtigkeitsbedarf", "description": "Eine trockene Stelle kann je nach Pflanze etwas anderes bedeuten. Bei manchen Pflanzen reicht eine trockene Oberschicht, andere brauchen stärker getrocknetes Substrat. Kläre vor dem Gießen, in welcher Tiefe du prüfen solltest."},
+      "deeper": {"title": "Prüfe vor dem Gießen tiefer", "description": "Bei dieser Pflanze soll das Substrat weitgehend trocknen. Prüfe weiter unten mit einem Holzstäbchen und vergleiche das Topfgewicht. Ist es in der Tiefe noch feucht, warte."},
+      "water": {"title": "Gieße, wenn es in der richtigen Tiefe trocken ist", "description": "Ist das Substrat in der für deine Pflanze üblichen Prüftiefe trocken, gieße langsam und gleichmäßig, bis überschüssiges Wasser abläuft. Leere Untersetzer oder Übertopf danach."}
+    },
+    "record": "Halte in Lilora fest, ob du gegossen oder geprüft und gewartet hast.",
+    "reminderLink": "So funktionieren Lilora-Erinnerungen"
+  },
+  "es": {
+    "title": "¿Debo regar mi planta hoy?",
+    "intro": "Revisa una planta de interior ya enraizada en sustrato. Ten en cuenta la humedad bajo la superficie y cuánto suele necesitar secarse el sustrato.",
+    "fallback": "Si el sustrato está mojado o todavía húmedo a la profundidad que sueles comprobar, espera y vuelve a revisarlo. Si está seco, comprueba cuánta humedad necesita la planta y si el agua puede salir antes de regar.",
+    "moisture": {
+      "question": "¿Cómo está el sustrato bajo la superficie?",
+      "hint": "Compruébalo con cuidado con un dedo o un palillo de madera. La superficie puede secarse antes que las raíces.",
+      "options": {"wet": "Mojado o encharcado", "damp": "Ligeramente húmedo", "dry": "Seco", "unknown": "Aún no lo he comprobado"}
+    },
+    "preference": {
+      "question": "¿Cuánto debe secarse el sustrato?",
+      "options": {"moist": "Debe quedar algo húmedo", "partial": "Debe secarse la capa superior", "thorough": "Debe secarse casi por completo", "unknown": "No lo sé"}
+    },
+    "drainage": {
+      "question": "¿Puede salir el exceso de agua de la maceta?",
+      "options": {"open": "Sí, hay orificios de drenaje", "closed": "No hay orificios de drenaje", "unknown": "No lo sé"}
+    },
+    "submit": "Ver el siguiente paso",
+    "outcomes": {
+      "wet": {"title": "Espera y comprueba si hay agua estancada", "description": "De momento, no riegues. Vacía el agua del plato o cubremacetas. Si el sustrato sigue mojado o la planta se marchita a pesar de la humedad, comprueba el drenaje y busca señales de problemas en las raíces."},
+      "wait": {"title": "Espera y vuelve a comprobar", "description": "Todavía queda humedad donde has comprobado. De momento, no riegues. Si a la planta le gusta el sustrato siempre algo húmedo, vuelve a revisarlo pronto, antes de que se seque por completo."},
+      "test": {"title": "Comprueba primero el sustrato", "description": "Toca el sustrato bajo la superficie y compara el peso de la maceta con el que tiene después de regar y dejar escurrir. La planta puede marchitarse tanto por exceso como por falta de agua."},
+      "drainage": {"title": "Comprueba primero el drenaje", "description": "Saca la maceta interior del recipiente decorativo, si lo hay, y revisa que los orificios estén abiertos. Si la planta está directamente en una maceta sin agujeros, busca un recipiente con drenaje antes de empapar el sustrato."},
+      "preference": {"title": "Consulta cuánta humedad necesita la planta", "description": "Una zona seca no significa lo mismo para todas las plantas. En unas puede secarse solo la capa superior y en otras, casi todo el sustrato. Confirma a qué profundidad debes comprobarlo antes de regar."},
+      "deeper": {"title": "Comprueba más abajo antes de regar", "description": "Esta planta suele necesitar que se seque casi todo el sustrato. Introduce un palillo de madera algo más abajo y compara el peso de la maceta. Si sigue húmedo en profundidad, espera."},
+      "water": {"title": "Riega si está seco a la profundidad adecuada", "description": "Si el sustrato está seco donde sueles comprobarlo para esta planta, riega poco a poco y de manera uniforme hasta que salga el exceso. Cuando termine de escurrir, vacía el plato o cubremacetas."}
+    },
+    "record": "Registra en Lilora si has regado o si has revisado la planta y has decidido esperar.",
+    "reminderLink": "Cómo funcionan los recordatorios de Lilora"
+  },
+  "fr": {
+    "title": "Dois-je arroser ma plante aujourd’hui ?",
+    "intro": "Vérifiez une plante d’intérieur bien enracinée dans du terreau. Tenez compte de l’humidité sous la surface et du degré de séchage dont la plante a besoin.",
+    "fallback": "Si le terreau est mouillé ou encore humide à la profondeur habituelle, attendez et vérifiez à nouveau. S’il est sec, vérifiez les besoins de la plante et l’évacuation de l’eau avant d’arroser.",
+    "moisture": {
+      "question": "Comment est le terreau sous la surface ?",
+      "hint": "Vérifiez délicatement avec le doigt ou une baguette en bois. La surface peut sécher alors que les racines sont encore dans un terreau humide.",
+      "options": {"wet": "Mouillé ou détrempé", "damp": "Légèrement humide", "dry": "Sec", "unknown": "Je n’ai pas vérifié"}
+    },
+    "preference": {
+      "question": "À quel point le terreau doit-il sécher ?",
+      "options": {"moist": "Il doit rester un peu humide", "partial": "La couche supérieure doit sécher", "thorough": "Il doit sécher en grande partie", "unknown": "Je ne sais pas"}
+    },
+    "drainage": {
+      "question": "Le surplus d’eau peut-il s’écouler du pot ?",
+      "options": {"open": "Oui, le pot a des trous", "closed": "Le pot n’a pas de trous", "unknown": "Je ne sais pas"}
+    },
+    "submit": "Afficher la prochaine étape",
+    "outcomes": {
+      "wet": {"title": "Attendez et vérifiez si de l’eau stagne", "description": "N’arrosez pas pour le moment. Videz l’eau qui reste dans la soucoupe ou le cache-pot. Si le terreau reste mouillé ou si la plante flétrit malgré l’humidité, vérifiez le drainage et cherchez des signes de problème au niveau des racines."},
+      "wait": {"title": "Attendez et vérifiez à nouveau", "description": "Le terreau est encore humide à l’endroit vérifié. N’arrosez pas pour le moment. Si la plante préfère un terreau toujours légèrement humide, vérifiez à nouveau avant qu’il sèche complètement."},
+      "test": {"title": "Vérifiez d’abord le terreau", "description": "Touchez le terreau sous la surface et comparez le poids du pot à celui qu’il avait juste après l’arrosage et l’égouttage. Une plante peut flétrir par manque ou par excès d’eau."},
+      "drainage": {"title": "Vérifiez d’abord le drainage", "description": "Sortez le pot intérieur du cache-pot, s’il y en a un, et vérifiez que les trous d’évacuation sont libres. Si la plante pousse directement dans un pot sans trous, prévoyez un contenant adapté avant d’arroser abondamment."},
+      "preference": {"title": "Renseignez-vous sur les besoins de la plante", "description": "Une zone sèche ne signifie pas la même chose pour toutes les plantes. Chez certaines, la surface peut sécher, tandis que d’autres demandent un terreau sec en profondeur. Confirmez la profondeur de vérification avant d’arroser."},
+      "deeper": {"title": "Vérifiez plus profond avant d’arroser", "description": "Cette plante préfère que la majeure partie du terreau sèche. Enfoncez un peu plus une baguette en bois et comparez le poids du pot. Si le terreau est encore humide en profondeur, attendez."},
+      "water": {"title": "Arrosez si le terreau est sec à la bonne profondeur", "description": "Si le terreau est sec à la profondeur habituelle pour cette plante, arrosez lentement et uniformément jusqu’à l’écoulement du surplus. Videz ensuite la soucoupe ou le cache-pot."}
+    },
+    "record": "Notez dans Lilora si vous avez arrosé ou si vous avez vérifié et décidé d’attendre.",
+    "reminderLink": "Comment fonctionnent les rappels Lilora"
+  },
+  "it": {
+    "title": "Devo annaffiare la mia pianta oggi?",
+    "intro": "Controlla una pianta d’appartamento già radicata nel terriccio. Valuta l’umidità sotto la superficie e quanto il terriccio deve asciugarsi per questa pianta.",
+    "fallback": "Se il terriccio è bagnato o ancora umido alla profondità che controlli di solito, aspetta e riprova. Se è asciutto, controlla le esigenze della pianta e verifica che l’acqua possa defluire prima di annaffiare.",
+    "moisture": {
+      "question": "Com’è il terriccio sotto la superficie?",
+      "hint": "Controlla delicatamente con un dito o uno stecchino di legno. La superficie può asciugarsi prima della zona delle radici.",
+      "options": {"wet": "Bagnato o zuppo", "damp": "Leggermente umido", "dry": "Asciutto", "unknown": "Non ho ancora controllato"}
+    },
+    "preference": {
+      "question": "Quanto deve asciugarsi il terriccio?",
+      "options": {"moist": "Deve restare leggermente umido", "partial": "Deve asciugarsi lo strato superiore", "thorough": "Deve asciugarsi quasi tutto", "unknown": "Non lo so"}
+    },
+    "drainage": {
+      "question": "L’acqua in eccesso può uscire dal vaso?",
+      "options": {"open": "Sì, ci sono fori di drenaggio", "closed": "Non ci sono fori di drenaggio", "unknown": "Non lo so"}
+    },
+    "submit": "Mostra il prossimo passo",
+    "outcomes": {
+      "wet": {"title": "Aspetta e verifica se ristagna acqua", "description": "Per il momento non annaffiare. Svuota l’acqua dal sottovaso o dal coprivaso. Se il terriccio resta bagnato o la pianta appassisce nonostante l’umidità, verifica il drenaggio e cerca segni di problemi alle radici."},
+      "wait": {"title": "Aspetta e controlla di nuovo", "description": "Il terriccio è ancora umido dove hai controllato. Rimanda l’annaffiatura. Se la pianta vuole un terriccio sempre leggermente umido, ricontrolla prima che si asciughi del tutto."},
+      "test": {"title": "Controlla prima il terriccio", "description": "Tocca sotto la superficie e confronta il peso del vaso con quello che ha subito dopo aver annaffiato e lasciato scolare. L’appassimento può essere dovuto sia a troppa sia a poca acqua."},
+      "drainage": {"title": "Controlla prima il drenaggio", "description": "Togli il vaso interno dal coprivaso, se c’è, e controlla che i fori siano aperti. Se la pianta cresce direttamente in un vaso senza fori, procurati un contenitore con drenaggio prima di bagnare a fondo il terriccio."},
+      "preference": {"title": "Verifica di quanta umidità ha bisogno la pianta", "description": "Un punto asciutto può significare cose diverse. Per alcune piante basta che asciughi lo strato superiore, mentre per altre deve asciugarsi quasi tutto il terriccio. Prima di annaffiare, verifica a quale profondità controllare."},
+      "deeper": {"title": "Controlla più a fondo prima di annaffiare", "description": "Questa pianta richiede che il terriccio si asciughi in gran parte. Controlla più in basso con uno stecchino di legno e confronta il peso del vaso. Se in profondità è ancora umido, aspetta."},
+      "water": {"title": "Annaffia se è asciutto alla profondità giusta", "description": "Se il terriccio è asciutto alla profondità adatta alla pianta, annaffia lentamente e in modo uniforme finché l’acqua in eccesso non defluisce. Poi svuota il sottovaso o il coprivaso."}
+    },
+    "record": "Segna in Lilora se hai annaffiato o se hai controllato e deciso di aspettare.",
+    "reminderLink": "Come funzionano i promemoria di Lilora"
+  },
+  "pt": {
+    "title": "Devo regar minha planta hoje?",
+    "intro": "Observe uma planta de interior já enraizada em substrato. Considere a umidade abaixo da superfície e quanto o substrato precisa secar para essa planta.",
+    "fallback": "Se o substrato estiver molhado ou ainda úmido na profundidade que você costuma conferir, espere e verifique de novo. Se estiver seco, confira a necessidade da planta e se a água pode escoar antes de regar.",
+    "moisture": {
+      "question": "Como está o substrato abaixo da superfície?",
+      "hint": "Confira com cuidado usando o dedo ou um palito de madeira. A superfície pode secar antes da região das raízes.",
+      "options": {"wet": "Molhado ou encharcado", "damp": "Levemente úmido", "dry": "Seco", "unknown": "Ainda não conferi"}
+    },
+    "preference": {
+      "question": "Quanto o substrato precisa secar?",
+      "options": {"moist": "Deve ficar levemente úmido", "partial": "A camada superior deve secar", "thorough": "A maior parte deve secar", "unknown": "Não sei"}
+    },
+    "drainage": {
+      "question": "O excesso de água pode sair do vaso?",
+      "options": {"open": "Sim, há furos de drenagem", "closed": "Não há furos de drenagem", "unknown": "Não sei"}
+    },
+    "submit": "Ver o próximo passo",
+    "outcomes": {
+      "wet": {"title": "Espere e veja se há água acumulada", "description": "Por enquanto, não regue. Esvazie a água que ficou no pratinho ou no cachepô. Se o substrato continuar molhado ou a planta murchar apesar da umidade, confira a drenagem e procure sinais de problemas nas raízes."},
+      "wait": {"title": "Espere e confira novamente", "description": "O substrato ainda está úmido onde você conferiu. Deixe a rega para depois. Se a planta prefere o substrato sempre levemente úmido, confira logo, antes que seque por completo."},
+      "test": {"title": "Confira primeiro o substrato", "description": "Toque abaixo da superfície e compare o peso do vaso com o peso depois de regar e deixar escorrer. Uma planta pode murchar tanto por excesso quanto por falta de água."},
+      "drainage": {"title": "Confira primeiro a drenagem", "description": "Retire o vaso interno do cachepô, se houver, e veja se os furos estão livres. Se a planta cresce diretamente em um vaso sem furos, use um recipiente com drenagem antes de regar a fundo."},
+      "preference": {"title": "Consulte a necessidade de umidade da planta", "description": "Um ponto seco pode significar coisas diferentes. Para algumas plantas basta a camada superior secar. Para outras, quase todo o substrato precisa secar. Confirme em que profundidade conferir antes de regar."},
+      "deeper": {"title": "Confira mais fundo antes de regar", "description": "Essa planta normalmente precisa que a maior parte do substrato seque. Use um palito de madeira para conferir mais fundo e compare o peso do vaso. Se ainda houver umidade no fundo, espere."},
+      "water": {"title": "Regue se estiver seco na profundidade certa", "description": "Se o substrato estiver seco na profundidade adequada para a planta, regue devagar e por igual até sair o excesso. Deixe escorrer e esvazie o pratinho ou o cachepô."}
+    },
+    "record": "Registre no Lilora se você regou ou se conferiu e resolveu esperar.",
+    "reminderLink": "Como funcionam os lembretes do Lilora"
+  },
+  "ja": {
+    "title": "今日は水やりをしたほうがいい？",
+    "intro": "鉢植えの土に根づいた観葉植物を、1鉢ずつ確認しましょう。表面の下の湿り具合と、その植物に合った土の乾き方を目安にします。",
+    "fallback": "いつも確認する深さで土が濡れているか、まだ湿っているなら、水やりを待ってもう一度確認します。乾いていたら、植物に合った土の湿り具合と鉢の水はけを確かめてから水をあげましょう。",
+    "moisture": {
+      "question": "土の表面の下は、どのくらい湿っていますか？",
+      "hint": "指や竹串でやさしく確認します。表面が乾いていても、根の周りはまだ湿っていることがあります。",
+      "options": {"wet": "濡れている、または水を含みすぎている", "damp": "少し湿っている", "dry": "乾いている", "unknown": "まだ確認していない"}
+    },
+    "preference": {
+      "question": "この植物は、土がどのくらい乾いてから水をあげますか？",
+      "options": {"moist": "少し湿った状態を保つ", "partial": "上のほうが乾いてから", "thorough": "土の大部分が乾いてから", "unknown": "わからない"}
+    },
+    "drainage": {
+      "question": "鉢から余分な水が抜けますか？",
+      "options": {"open": "はい、鉢底に穴がある", "closed": "鉢底に穴がない", "unknown": "わからない"}
+    },
+    "submit": "次にすることを表示",
+    "outcomes": {
+      "wet": {"title": "水やりを待ち、たまった水を確認", "description": "今は水をあげず、受け皿や鉢カバーにたまった水を捨てます。土が濡れたままのときや、濡れているのに葉がしおれているときは、水はけと根の異常がないかを確認しましょう。"},
+      "wait": {"title": "水やりを待ち、もう一度確認", "description": "確認した場所はまだ湿っています。今は水やりを待ちましょう。少し湿った土を好む植物なら、完全に乾く前にもう一度確認します。"},
+      "test": {"title": "まず土の湿り具合を確認", "description": "表面より下を触り、水をあげて余分な水が抜けた直後と鉢の重さを比べます。葉がしおれる原因には、水の不足と与えすぎの両方が考えられます。"},
+      "drainage": {"title": "まず水の出口を確認", "description": "鉢カバーがあれば中の鉢を取り出し、底穴がふさがっていないかを確認します。穴のない容器に直接植わっている場合は、土にたっぷり水をあげる前に水はけのよい容器を用意しましょう。"},
+      "preference": {"title": "この植物に合った土の湿り具合を調べる", "description": "上のほうが乾いたら水をあげる植物も、土の大部分が乾くまで待つ植物もあります。水をあげる前に、この植物ではどの深さを確認するのか調べましょう。"},
+      "deeper": {"title": "水やりの前にもう少し深く確認", "description": "この植物は、土の大部分が乾いてから水をあげます。竹串で深いところを確認し、鉢の重さも比べてみましょう。奥の土がまだ湿っていれば待ちます。"},
+      "water": {"title": "適した深さまで乾いていたら水やり", "description": "この植物で普段確認する深さの土が乾いていれば、水が底から流れるまでゆっくり全体に与えます。水が抜けたら、受け皿や鉢カバーの水を捨てます。"}
+    },
+    "record": "水をあげた日も、確認して見送った日も、Liloraに記録できます。",
+    "reminderLink": "Liloraのリマインダーの使い方"
+  },
+  "ko": {
+    "title": "오늘 식물에 물을 줄까요?",
+    "intro": "화분 흙에 뿌리가 자리 잡은 실내 식물 한 포기를 확인하세요. 표면 아래의 습기와 이 식물에 맞는 마름 정도를 기준으로 판단합니다.",
+    "fallback": "평소 확인하는 깊이의 흙이 젖어 있거나 아직 촉촉하면 기다렸다 다시 확인하세요. 흙이 말랐다면 물을 주기 전에 이 식물에 맞는 습기와 배수 상태를 살펴보세요.",
+    "moisture": {
+      "question": "흙 표면 아래는 어떤 상태인가요?",
+      "hint": "손가락이나 나무 꼬치로 살살 확인하세요. 표면이 말라도 뿌리 주변은 촉촉할 수 있어요.",
+      "options": {"wet": "젖었거나 흠뻑 젖음", "damp": "약간 촉촉함", "dry": "말라 있음", "unknown": "아직 확인 안 함"}
+    },
+    "preference": {
+      "question": "이 식물은 흙이 얼마나 말라야 하나요?",
+      "options": {"moist": "약간 촉촉하게 유지", "partial": "윗부분이 마를 때까지", "thorough": "흙 대부분이 마를 때까지", "unknown": "잘 모르겠어요"}
+    },
+    "drainage": {
+      "question": "화분 밖으로 여분의 물이 빠지나요?",
+      "options": {"open": "네, 배수구가 있어요", "closed": "배수구가 없어요", "unknown": "잘 모르겠어요"}
+    },
+    "submit": "다음 단계 보기",
+    "outcomes": {
+      "wet": {"title": "물을 주지 말고 고인 물 확인하기", "description": "지금은 물을 주지 말고 받침이나 겉화분에 고인 물을 비우세요. 흙이 계속 젖어 있거나 젖은 상태에서 식물이 시들면 배수와 뿌리에 문제가 없는지 확인하세요."},
+      "wait": {"title": "기다렸다가 다시 확인하기", "description": "확인한 곳에 아직 습기가 남아 있어요. 물주기를 미루세요. 흙이 고르게 촉촉한 상태를 좋아하는 식물이라면 완전히 마르기 전에 다시 확인하세요."},
+      "test": {"title": "흙 상태 먼저 확인하기", "description": "표면 아래를 만져 보고 물을 준 뒤 여분의 물이 빠졌을 때의 화분 무게와 비교하세요. 물이 부족해도, 너무 많아도 식물이 시들 수 있어요."},
+      "drainage": {"title": "배수 먼저 확인하기", "description": "겉화분이 있다면 속화분을 꺼내 배수구가 막히지 않았는지 확인하세요. 구멍이 없는 화분에 바로 심었다면 흙을 충분히 적시기 전에 물이 빠지는 용기를 마련하세요."},
+      "preference": {"title": "이 식물에 맞는 습기 알아보기", "description": "흙의 한 곳이 말랐다고 해서 모든 식물에 같은 의미는 아니에요. 윗부분만 마르면 물을 주는 식물도 있고 대부분이 말라야 하는 식물도 있어요. 물을 주기 전에 어느 깊이까지 확인해야 하는지 알아보세요."},
+      "deeper": {"title": "물을 주기 전 더 깊이 확인하기", "description": "이 식물은 보통 흙 대부분이 말라야 해요. 나무 꼬치로 더 깊은 곳을 확인하고 화분의 무게도 비교해 보세요. 안쪽이 아직 촉촉하면 기다리세요."},
+      "water": {"title": "알맞은 깊이까지 말랐다면 물 주기", "description": "이 식물에서 평소 확인하는 깊이까지 흙이 말랐다면 여분의 물이 빠질 때까지 천천히 고르게 주세요. 물이 빠진 뒤 받침과 겉화분에 남은 물을 비우세요."}
+    },
+    "record": "물을 주었는지, 확인 후 미루었는지 Lilora에 기록하세요.",
+    "reminderLink": "Lilora 알림 사용 방법"
+  },
+  "zh-Hant": {
+    "title": "今天該幫植物澆水嗎？",
+    "intro": "一次檢查一盆已在介質中扎根的室內植物。摸摸表層下方的濕度，再考慮這種植物適合讓介質乾到什麼程度。",
+    "fallback": "如果平常檢查的深度仍然很濕或有些潮濕，先等一等，之後再檢查。如果介質已乾，先確認這種植物的濕度需求與花盆能否排水，再決定要不要澆水。",
+    "moisture": {
+      "question": "介質表層下方摸起來如何？",
+      "hint": "用手指或木籤輕輕檢查。表面可能已乾，根部周圍卻還有水分。",
+      "options": {"wet": "很濕或有積水", "damp": "微濕", "dry": "乾燥", "unknown": "還沒檢查"}
+    },
+    "preference": {
+      "question": "這種植物的介質需要乾到什麼程度？",
+      "options": {"moist": "維持微濕", "partial": "上層乾燥即可", "thorough": "大部分介質都要乾", "unknown": "不確定"}
+    },
+    "drainage": {
+      "question": "多餘的水能從花盆流出嗎？",
+      "options": {"open": "可以，花盆有排水孔", "closed": "花盆沒有排水孔", "unknown": "不確定"}
+    },
+    "submit": "查看下一步",
+    "outcomes": {
+      "wet": {"title": "先別澆水，檢查是否積水", "description": "暫時不要澆水，倒掉底盤或套盆裡積著的水。若介質一直很濕，或植物在介質潮濕時仍然萎垂，請檢查排水並留意根部是否有異常。"},
+      "wait": {"title": "先等一等，之後再檢查", "description": "剛才檢查的位置還有水分，這次先不澆水。若這種植物喜歡介質均勻微濕，請在介質全乾之前再檢查。"},
+      "test": {"title": "先摸摸介質", "description": "摸摸表層下方，並把花盆的重量與剛澆完、水已瀝乾時相比。水太少或太多，都可能讓植物萎垂。"},
+      "drainage": {"title": "先檢查排水", "description": "如果有套盆，先把內盆拿出來，確認排水孔沒有堵住。若植物直接種在無孔的花盆裡，請先準備能排水的容器，再把介質澆透。"},
+      "preference": {"title": "查查這種植物的濕度需求", "description": "同樣是某一處介質乾了，對不同植物的意義也不同。有些只要上層乾，有些要等大部分介質乾。澆水前先查清楚這種植物該檢查多深。"},
+      "deeper": {"title": "澆水前再往深處檢查", "description": "這種植物通常需要等大部分介質乾透。用木籤檢查更深的位置，也可以比較花盆的重量。如果深處還是潮濕，請再等一等。"},
+      "water": {"title": "介質在適合的深度已乾，就能澆水", "description": "如果介質在這種植物平常要檢查的深度已乾，就慢慢澆勻，直到多餘的水流出。等水瀝完後，倒掉底盤或套盆裡的水。"}
+    },
+    "record": "在 Lilora 記下這次有澆水，還是檢查後決定再等等。",
+    "reminderLink": "了解 Lilora 提醒怎麼用"
+  }
+}

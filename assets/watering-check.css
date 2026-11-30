@@ -1,0 +1,147 @@
+.watering-check {
+  container-type: inline-size;
+  margin-block: 32px 48px;
+  padding: clamp(16px, 4vw, 28px);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-surface);
+  scroll-margin-block-start: 84px;
+}
+
+.watering-check [hidden] {
+  display: none;
+}
+
+.prose .watering-check h2 {
+  margin: 0 0 10px;
+  font-size: clamp(29px, 4vw, 37px);
+  text-wrap: balance;
+}
+
+.prose .watering-check p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.watering-check-question {
+  min-inline-size: 0;
+  margin: 18px 0;
+  padding: 0;
+  border: 0;
+}
+
+.watering-check-question legend {
+  max-inline-size: 100%;
+  margin-block-end: 7px;
+  padding: 0;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.prose .watering-check-question p {
+  margin-block-end: 8px;
+  color: var(--color-text-secondary);
+  font-size: 15px;
+}
+
+.watering-check-options {
+  display: grid;
+  gap: 6px;
+}
+
+.watering-check-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-block-size: 44px;
+  padding: 9px 10px;
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-canvas);
+  font-size: 16px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.watering-check-options label:has(:checked) {
+  border-color: var(--color-action-primary);
+  background: var(--color-action-secondaryBg);
+}
+
+@media (hover: hover) {
+  .watering-check-options label:hover {
+    border-color: var(--color-action-primary);
+  }
+}
+
+.watering-check-options label:has(:focus-visible),
+.watering-check-result h3:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.watering-check-options input {
+  flex: 0 0 auto;
+  inline-size: 17px;
+  block-size: 17px;
+  margin: 0;
+  accent-color: var(--color-action-primary);
+}
+
+.watering-check button {
+  max-inline-size: 100%;
+  min-block-size: 44px;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.watering-check-result {
+  margin-block-start: 24px;
+  padding-block-start: 20px;
+  border-block-start: 1px solid var(--color-border-default);
+}
+
+.prose .watering-check-result h3 {
+  inline-size: fit-content;
+  margin: 0 0 8px;
+  font-size: clamp(24px, 3.5vw, 30px);
+  line-height: 1.2;
+  scroll-margin-block-start: 84px;
+}
+
+.watering-check-handoff {
+  margin-block-start: 20px;
+}
+
+.watering-check-handoff > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+
+.watering-check-handoff a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}
+
+@container (min-width: 440px) {
+  .watering-check-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  body:has(.watering-check-in-view) .back-to-top:not(:focus) {
+    display: none;
+  }
+}
+
+@media print {
+  .watering-check {
+    display: none;
+  }
+}

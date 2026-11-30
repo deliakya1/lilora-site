@@ -4,13 +4,18 @@
 const {chromium}=require('playwright-core'),assert=require('node:assert/strict');
 const {languages,prefix,htmlLang,languageOfPath,isCJK,descRange,defaultLanguage}=require('./locale-registry.cjs');
 const origin='http://127.0.0.1:4173';
-const templates={home:'',guidesHub:'guides/',guide:'guides/watering-houseplants/',plantsHub:'plants/',plant:'plants/monstera-deliciosa/',journalHub:'blog/',post:'blog/check-before-you-water/',compareHub:'compare/',comparison:'compare/lilora-vs-planta/',support:'support/',privacy:'privacy/',contact:'contact/',about:'about/',legal:'legal/',download:'download/',editorial:'editorial/',press:'press/'};
+const templates={home:'',guidesHub:'guides/',guide:'guides/watering-houseplants/',plantsHub:'plants/',plant:'plants/monstera-deliciosa/',journalHub:'blog/',post:'blog/check-before-you-water/',compareHub:'compare/',comparison:'compare/lilora-vs-planta/',support:'support/',privacy:'privacy/',contact:'contact/',about:'about/',legal:'legal/',download:'download/',wateringReminder:'plant-watering-reminder/',editorial:'editorial/',press:'press/'};
 const articles=['guide','post','comparison'],hubs=['guidesHub','plantsHub','journalHub','compareHub'];
 const pages=languages.flatMap(lang=>Object.keys(templates).map(name=>({lang,name,path:prefix(lang)+templates[name]})));
 const consent=analytics=>localStorage.setItem('lilora.cookie-preferences.v2',JSON.stringify({version:2,analytics,savedAt:Date.now()}));
 // Visible main text, one trimmed line per entry; closed <details> bodies stay in the HTML but are not counted here.
-// The share control is a JavaScript-only enhancement (hidden without JS), so it is left out of the comparison.
-const mainLines=page=>page.locator('main').evaluate(main=>{for(const el of main.querySelectorAll('.share-tools'))el.hidden=true;return main.innerText.split('\n').map(line=>line.trim()).filter(Boolean);});
+// Compare the editorial content. The watering-check suite separately verifies its
+// JavaScript controls and static fallback, which intentionally differ.
+const mainLines=page=>page.locator('main').evaluate(main=>{
+ const dynamic='.share-tools, [data-watering-check-form], [data-watering-check-fallback], [data-watering-check-results]';
+ for(const el of main.querySelectorAll(dynamic))el.hidden=true;
+ return main.innerText.split('\n').map(line=>line.trim()).filter(Boolean);
+});
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
  let checks=0;
@@ -71,7 +76,7 @@ const mainLines=page=>page.locator('main').evaluate(main=>{for(const el of main.
    }
    if(hubs.includes(name))assert.ok(await page.locator(`main a[href^="${prefix(lang)}${templates[name]}"]:visible`).count()>=2,label+' hub items');
    // Live: the App Store action works without JavaScript and always uses the canonical listing URL.
-   if(['home','download','guide','plant'].includes(name))assert.ok(await page.locator('a[data-analytics-cta][href="https://apps.apple.com/app/id6818604360"]:visible').count()>=1,label+' App Store CTA');
+   if(['home','download','guide','plant','wateringReminder'].includes(name))assert.ok(await page.locator('a[data-analytics-cta][href="https://apps.apple.com/app/id6818604360"]:visible').count()>=1,label+' App Store CTA');
    assert.deepEqual([...new Set(await page.locator('a[href*="id6818604360"]').evaluateAll(links=>links.map(a=>a.href)))],['https://apps.apple.com/app/id6818604360'],label+' canonical store link');
    checks++;
   }

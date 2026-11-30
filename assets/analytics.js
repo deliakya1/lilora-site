@@ -219,6 +219,7 @@
     const rest=language?'/'+path.slice(language.path.length):path;
     if(rest==='/'||rest==='')return 'home';
     const section=rest.split('/')[1];
+    if(section==='plant-watering-reminder')return 'feature';
     const types={guides:'guide',plants:'plant',blog:'blog',compare:'compare',download:'download',support:'support',about:'about',editorial:'editorial',press:'press'};
     if(!types[section])return 'other';
     return rest.split('/').filter(Boolean).length>1?types[section]:types[section]+'_index';
@@ -236,6 +237,16 @@
     const name=lightCheckEvents.get(event.detail?.action);
     if(name)window.gtag('event',name,pageParams());
   });
+  const wateringCheckEvents = new Map([
+    ['start','watering_check_start'],
+    ['complete','watering_check_complete'],
+    ['reminder_click','watering_check_reminder_click']
+  ]);
+  document.addEventListener('lilora:watering-check',event=>{
+    if(!started||!read()?.analytics||!event.target.closest?.('[data-watering-check]'))return;
+    const name=wateringCheckEvents.get(event.detail?.action);
+    if(name)window.gtag('event',name,pageParams());
+  });
   document.addEventListener('click',event=>{
     if(!started||!read()?.analytics)return;
     const link=event.target.closest('a[data-analytics-cta]');if(!link)return;
@@ -246,6 +257,7 @@
     if(target.protocol==='https:'&&target.hostname==='apps.apple.com'&&storeListing.test(target.pathname)){
       window.gtag('event','app_store_click',params);
       if(placement==='light-check'&&link.closest('[data-light-check]'))window.gtag('event','light_check_store_click',params);
+      if(placement==='watering-check'&&link.closest('[data-watering-check]'))window.gtag('event','watering_check_store_click',params);
     }else if(target.origin===location.origin){
       window.gtag('event','app_info_click',{...params,destination_path:target.pathname});
     }
