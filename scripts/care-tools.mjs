@@ -44,7 +44,7 @@ export function articleToolLink(slug, lang) {
 function toolHub(lang) {
   const c = copy[lang], base = prefix(lang);
   const cards = Object.entries(tools).map(([key, spec]) => `<li><a class="tool-card" href="${pathFor(lang, key)}">
-    ${fieldImage(spec.image, lang, "card", true)}
+    ${fieldImage(spec.image, lang, "toolCard", true)}
     <div class="tool-card-body"><h2>${escape(c[key].title)}</h2><p>${escape(c[key].teaser)}</p>${arrow}</div></a></li>`);
   const existing = [
     [finderPath(lang), finderCopy[lang].title],
@@ -84,7 +84,7 @@ function toolDetail(lang, key, articles) {
   const guides = spec.guides.map(slug => articles.find(article => article.slug === slug));
   return `<div class="wrap care-tools tool-${key}">
     <nav class="breadcrumbs" aria-label="${escape(t.home)}"><a href="${prefix(lang)}">lilora</a><span>/</span><a href="${pathFor(lang)}">${escape(t.tools)}</a></nav>
-    <header class="tool-heading"><div><h1>${escape(c.heading)}</h1><p>${escape(c.description)}</p></div>${fieldImage(spec.image, lang, "document")}</header>
+    <header class="tool-heading"><div><h1>${escape(c.heading)}</h1><p>${escape(c.description)}</p></div>${fieldImage(spec.image, lang, "toolThumb")}</header>
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="${key}">
         <h2 id="tool-form-title">${escape(isLight ? common.measurements : common.observations)}</h2>
@@ -127,7 +127,7 @@ export function renderCareTools(render, breadcrumbs, articles) {
         lang, path, title: entry.title, description: entry.description, images: [origin + pageImage],
         alternates: Object.fromEntries(languages.map(l => [l, pathFor(l, key)])),
         schema: [entity, breadcrumbs([[t.home, prefix(lang)], [c.hub.title, pathFor(lang)], ...(key ? [[entry.title, path]] : [])])],
-        sources: [`pages/tools/${lang}.json`, "scripts/care-tools.mjs", "assets/care-tools.css", "content/field-images.json", pageImage.slice(1), ...(key ? ["assets/care-tools.js"] : [])],
+        sources: [`pages/tools/${lang}.json`, "scripts/care-tools.mjs", "scripts/field-images.mjs", "assets/care-tools.css", "content/field-images.json", pageImage.slice(1), ...(key ? ["assets/care-tools.js"] : [])],
         stylesheet: "/assets/care-tools.css", showMobileDownload: false,
         body: key ? toolDetail(lang, key, articles) : toolHub(lang),
       });

@@ -28,7 +28,7 @@ const examples = {
 async function checkLanguage(browser, lang) {
   const copy = JSON.parse(readFileSync(`pages/tools/${lang}.json`, "utf8"));
   const path = prefix(lang) + "tools/";
-  const context = await browser.newContext({ locale: htmlLang(lang), viewport: { width: 320, height: 760 }, reducedMotion: "reduce" });
+  const context = await browser.newContext({ locale: htmlLang(lang), viewport: { width: 320, height: 760 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, reducedMotion: "reduce" });
   const offlineJS = await browser.newContext({ javaScriptEnabled: false, locale: htmlLang(lang) });
   try {
     await context.addInitScript(() => localStorage.setItem("lilora.cookie-preferences.v2", JSON.stringify({ version: 2, analytics: false, savedAt: Date.now() })));
@@ -38,11 +38,18 @@ async function checkLanguage(browser, lang) {
     page.on("request", req => { if (["xhr", "fetch"].includes(req.resourceType()) || new URL(req.url()).origin !== origin) requests.push(req.url()); });
     await page.goto(origin + path);
     assert.deepEqual(await page.locator(".tool-card").evaluateAll(links => links.map(link => link.getAttribute("href"))), Object.values(slugs).map(slug => path + slug + "/"));
+    const thumbnails = await page.locator(".tool-card img").evaluateAll(images => Promise.all(images.map(async image => {
+      image.loading = "eager";
+      await image.decode();
+      return new URL(image.currentSrc).pathname;
+    })));
+    assert.ok(thumbnails.every(path => path.endsWith("-360.webp")), "small mobile cards use the small images");
     assert.equal(await page.locator(`.mobile-nav a[href="${path}"]`).count(), 1);
     for (const [key, slug] of Object.entries(slugs)) {
       const url = origin + path + slug + "/";
       await page.goto(url);
       await fallback.goto(url);
+      assert.ok(await page.locator(".tool-heading img").evaluate(async image => { await image.decode(); return image.currentSrc.endsWith("-360.webp"); }));
       const form = page.locator(".tool-panel form"), submit = form.locator("[type=submit]");
       const result = page.locator(".tool-result");
       assert.equal(await fallback.locator(".tool-panel form").isVisible(), false);
