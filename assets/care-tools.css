@@ -58,6 +58,8 @@
 .tool-panel { background: #fffdf8; border: 1px solid var(--tool-line); border-top: 4px solid var(--tool-accent); border-radius: 12px; padding: clamp(20px, 3vw, 38px); }
 .tool-panel > h2 { font-size: clamp(27px, 2.5vw, 35px); margin-bottom: 22px; }
 .tool-panel fieldset { border: 0; padding: 0; margin: 0 0 23px; min-width: 0; }
+.tool-panel .tool-controls { margin: 0; }
+@media (scripting: none) { .tool-panel form { display: none; } }
 .tool-panel legend, .tool-number label { font: 650 16px/1.4 var(--font-text); padding: 0; }
 .tool-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
 .tool-options label {

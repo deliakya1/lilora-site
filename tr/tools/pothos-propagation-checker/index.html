@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">Bitkinde ne görüyorsun?</h2>
-        <p data-tool-fallback>Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin. <a href="#tool-method">Çeliği sudan toprağa ne zaman alabilirsin?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>Çelik nasıl görünüyor?</legend>
+        <noscript><p data-tool-fallback>Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin. <a href="#tool-method">Çeliği sudan toprağa ne zaman alabilirsin?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>Çelik nasıl görünüyor?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>Boğumu olan diri bir gövde</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>Yalnızca yaprak ve yaprak sapı</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>Yumuşamış veya çökmüş gövde</span></label></div>
     <p class="tool-error" id="stem-error" hidden>Bir seçenek işaretle.</p></fieldset><fieldset data-field="roots"><legend>Yeni köklerin uzunluğu ne kadar?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>Henüz kök yok</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>2,5 cm’den kısa</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>Yaklaşık 2,5 cm veya daha uzun</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>Bir seçenek işaretle.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Çeliğimi kontrol et <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>Bir seçenek işaretle.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Çeliğimi kontrol et <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Sıradaki adımın</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

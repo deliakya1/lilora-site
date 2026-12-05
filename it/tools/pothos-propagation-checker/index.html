@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">Cosa osservi sulla pianta?</h2>
-        <p data-tool-fallback>Puoi fare la verifica anche seguendo le indicazioni qui sotto. <a href="#tool-method">Quando si può mettere la talea di pothos in terra?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>Che aspetto ha la talea?</legend>
+        <noscript><p data-tool-fallback>Puoi fare la verifica anche seguendo le indicazioni qui sotto. <a href="#tool-method">Quando si può mettere la talea di pothos in terra?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>Che aspetto ha la talea?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>Fusto sodo con un nodo</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>Solo una foglia con il picciolo</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>Fusto molle o afflosciato</span></label></div>
     <p class="tool-error" id="stem-error" hidden>Scegli una risposta.</p></fieldset><fieldset data-field="roots"><legend>Quanto sono lunghe le nuove radici?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>Non ci sono ancora radici</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>Meno di 2,5 cm</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>Circa 2,5 cm o più</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>Scegli una risposta.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Controlla la talea <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>Scegli una risposta.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Controlla la talea <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Il prossimo passo</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

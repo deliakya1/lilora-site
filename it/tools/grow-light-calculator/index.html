@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">Le misure della tua lampada</h2>
-        <p data-tool-fallback>Puoi fare la verifica anche seguendo le indicazioni qui sotto. <a href="#tool-method">Come si calcola l’integrale di luce giornaliero?</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>Puoi fare la verifica anche seguendo le indicazioni qui sotto. <a href="#tool-method">Come si calcola l’integrale di luce giornaliero?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">Intensità all’altezza delle foglie (PPFD)</label><p id="ppfd-hint">Usa un misuratore PAR in µmol·m⁻²·s⁻¹ oppure stima il valore dalla mappa PPFD della lampada, alla stessa distanza e potenza.</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>Inserisci zero o un numero positivo.</p></div><div class="tool-number" data-field="hours">
     <label for="hours">Ore di accensione al giorno</label><p id="hours-hint">Somma i periodi di accensione del timer nell’arco di 24 ore.</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>Inserisci un numero tra 0 e 24.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Calcola il DLI <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Prova l’esempio</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>Inserisci un numero tra 0 e 24.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Calcola il DLI <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Prova l’esempio</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Luce giornaliera della lampada</p>
           <h3 tabindex="-1"></h3><p data-advice>Il valore riguarda la luce della lampada nel punto di misura. Confrontalo con le esigenze della specie che coltivi.</p></div>
       </section>

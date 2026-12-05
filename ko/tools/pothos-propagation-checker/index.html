@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">식물이 어떤 상태인가요?</h2>
-        <p data-tool-fallback>아래 설명을 보면서 직접 확인할 수도 있어요. <a href="#tool-method">스킨답서스 물꽂이는 언제 흙으로 옮기나요?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>삽수는 어떤 상태인가요?</legend>
+        <noscript><p data-tool-fallback>아래 설명을 보면서 직접 확인할 수도 있어요. <a href="#tool-method">스킨답서스 물꽂이는 언제 흙으로 옮기나요?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>삽수는 어떤 상태인가요?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>마디가 있고 줄기가 단단해요</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>잎과 잎자루만 있어요</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>줄기가 물러지거나 주저앉았어요</span></label></div>
     <p class="tool-error" id="stem-error" hidden>한 가지를 선택해 주세요.</p></fieldset><fieldset data-field="roots"><legend>새로 난 뿌리는 얼마나 긴가요?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>아직 뿌리가 없어요</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>2.5cm보다 짧아요</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>약 2.5cm 이상이에요</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>한 가지를 선택해 주세요.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">삽수 상태 확인하기 <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>한 가지를 선택해 주세요.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">삽수 상태 확인하기 <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">다음에 할 일</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

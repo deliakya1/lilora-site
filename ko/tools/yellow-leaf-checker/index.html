@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">식물이 어떤 상태인가요?</h2>
-        <p data-tool-fallback>아래 설명을 보면서 직접 확인할 수도 있어요. <a href="#tool-method">노란 잎을 보면 무엇을 알 수 있나요?</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>가장 눈에 띄는 변화는 무엇인가요?</legend>
+        <noscript><p data-tool-fallback>아래 설명을 보면서 직접 확인할 수도 있어요. <a href="#tool-method">노란 잎을 보면 무엇을 알 수 있나요?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>가장 눈에 띄는 변화는 무엇인가요?</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>아래쪽 오래된 잎 한 장이 노래요</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>여러 잎이 노랗게 변하고 있어요</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>잎이 끈적이거나 가는 거미줄이 보여요</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>한 가지를 선택해 주세요.</p></fieldset><fieldset data-field="soil"><legend>뿌리 주변의 흙은 어떤가요?</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>오래도록 축축해요</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>속까지 말랐어요</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>살짝 촉촉해요</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>아직 만져 보지 않았어요</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>한 가지를 선택해 주세요.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">먼저 확인할 일 보기 <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>한 가지를 선택해 주세요.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">먼저 확인할 일 보기 <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">다음에 할 일</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

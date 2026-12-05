@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">Bitkinde ne görüyorsun?</h2>
-        <p data-tool-fallback>Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin. <a href="#tool-method">Sararan bir yaprak ne anlatır?</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>En çok ne dikkatini çekiyor?</legend>
+        <noscript><p data-tool-fallback>Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin. <a href="#tool-method">Sararan bir yaprak ne anlatır?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>En çok ne dikkatini çekiyor?</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>Altta tek bir yaşlı yaprak</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>Birkaç yaprak birden sararıyor</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>Yapışkan yapraklar veya ince ağlar</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>Bir seçenek işaretle.</p></fieldset><fieldset data-field="soil"><legend>Köklerin çevresindeki toprak nasıl?</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>Uzun süre ıslak kalıyor</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>İçine kadar kuru</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>Hafif nemli</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>Henüz bakmadım</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>Bir seçenek işaretle.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">İlk adımı göster <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>Bir seçenek işaretle.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">İlk adımı göster <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Sıradaki adımın</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

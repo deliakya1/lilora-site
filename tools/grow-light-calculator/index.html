@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">Your lamp measurements</h2>
-        <p data-tool-fallback>Use the reference below to work through this check by hand. <a href="#tool-method">How is daily light integral calculated?</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>Use the reference below to work through this check by hand. <a href="#tool-method">How is daily light integral calculated?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">Light intensity at leaf height (PPFD)</label><p id="ppfd-hint">Use a PAR meter in µmol·m⁻²·s⁻¹, or estimate from the lamp’s PPFD chart at the same distance and setting.</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>Enter a number of zero or more.</p></div><div class="tool-number" data-field="hours">
     <label for="hours">Hours the lamp is on per day</label><p id="hours-hint">Count all the hours the timer is on in a 24-hour day.</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>Enter a number between 0 and 24.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Calculate DLI <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Try the example</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>Enter a number between 0 and 24.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Calculate DLI <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Try the example</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Daily light from your lamp</p>
           <h3 tabindex="-1"></h3><p data-advice>This is the light delivered by the lamp at the point you measured. Compare it with the needs of your plant species.</p></div>
       </section>

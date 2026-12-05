@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">What do you see?</h2>
-        <p data-tool-fallback>Use the reference below to work through this check by hand. <a href="#tool-method">What can a yellow leaf tell you?</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>Which sign stands out?</legend>
+        <noscript><p data-tool-fallback>Use the reference below to work through this check by hand. <a href="#tool-method">What can a yellow leaf tell you?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>Which sign stands out?</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>One older, lower leaf</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>Several leaves are yellowing</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>Sticky leaves or fine webbing</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>Choose one option.</p></fieldset><fieldset data-field="soil"><legend>How does the soil feel near the roots?</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>It stays wet</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>Dry throughout</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>Lightly moist</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>I haven’t checked</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>Choose one option.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Find my next step <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>Choose one option.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Find my next step <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Your next step</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

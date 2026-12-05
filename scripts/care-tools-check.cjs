@@ -25,6 +25,27 @@ const examples = {
   ],
 };
 
+async function openWithDelayedScript(page, url) {
+  let resume;
+  const hold = new Promise(resolve => { resume = resolve; });
+  const path = "**/assets/care-tools.js";
+  await page.route(path, async route => { await hold; await route.continue(); });
+  try {
+    await page.goto(url, { waitUntil: "commit" });
+    const method = page.locator("#tool-method");
+    await method.waitFor();
+    await page.evaluate(() => document.fonts.ready);
+    const before = await method.boundingBox();
+    resume();
+    await page.waitForLoadState("load");
+    const after = await method.boundingBox();
+    assert.ok(Math.abs(after.y - before.y) <= 1, url + " must reserve its form height before JavaScript loads");
+  } finally {
+    resume();
+    await page.unroute(path);
+  }
+}
+
 async function checkLanguage(browser, lang) {
   const copy = JSON.parse(readFileSync(`pages/tools/${lang}.json`, "utf8"));
   const path = prefix(lang) + "tools/";
@@ -47,7 +68,8 @@ async function checkLanguage(browser, lang) {
     assert.equal(await page.locator(`.mobile-nav a[href="${path}"]`).count(), 1);
     for (const [key, slug] of Object.entries(slugs)) {
       const url = origin + path + slug + "/";
-      await page.goto(url);
+      if (lang === "en") await openWithDelayedScript(page, url);
+      else await page.goto(url);
       await fallback.goto(url);
       assert.ok(await page.locator(".tool-heading img").evaluate(async image => { await image.decode(); return image.currentSrc.endsWith("-360.webp"); }));
       const form = page.locator(".tool-panel form"), submit = form.locator("[type=submit]");

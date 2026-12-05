@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">O que você vê na planta?</h2>
-        <p data-tool-fallback>Você também pode fazer a verificação seguindo as orientações abaixo. <a href="#tool-method">Quando passar a muda de jiboia para a terra?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>Como está a muda?</legend>
+        <noscript><p data-tool-fallback>Você também pode fazer a verificação seguindo as orientações abaixo. <a href="#tool-method">Quando passar a muda de jiboia para a terra?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>Como está a muda?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>Caule firme com um nó</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>Só uma folha com pecíolo</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>Caule mole ou murcho e cedendo</span></label></div>
     <p class="tool-error" id="stem-error" hidden>Selecione uma opção.</p></fieldset><fieldset data-field="roots"><legend>Quanto medem as raízes novas?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>Ainda não há raízes</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>Menos de 2,5 cm</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>Cerca de 2,5 cm ou mais</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>Selecione uma opção.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Conferir minha muda <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>Selecione uma opção.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Conferir minha muda <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Seu próximo passo</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

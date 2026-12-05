@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">Messwerte deiner Lampe</h2>
-        <p data-tool-fallback>Mit den Hinweisen unten kannst du die Prüfung auch selbst durchführen. <a href="#tool-method">Wie berechnet man das tägliche Lichtintegral?</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>Mit den Hinweisen unten kannst du die Prüfung auch selbst durchführen. <a href="#tool-method">Wie berechnet man das tägliche Lichtintegral?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">Lichtstärke auf Blatthöhe (PPFD)</label><p id="ppfd-hint">Nutze ein PAR-Messgerät (µmol·m⁻²·s⁻¹) oder schätze den Wert anhand der PPFD-Karte der Lampe bei gleichem Abstand und gleicher Leistung.</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>Gib null oder eine positive Zahl ein.</p></div><div class="tool-number" data-field="hours">
     <label for="hours">Leuchtdauer in Stunden pro Tag</label><p id="hours-hint">Addiere die Einschaltzeiten der Zeitschaltuhr über 24 Stunden.</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>Gib eine Zahl zwischen 0 und 24 ein.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">DLI berechnen <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Beispiel ausprobieren</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>Gib eine Zahl zwischen 0 und 24 ein.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">DLI berechnen <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Beispiel ausprobieren</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Tägliche Lichtmenge deiner Lampe</p>
           <h3 tabindex="-1"></h3><p data-advice>Der Wert gilt für das Lampenlicht am Messpunkt. Vergleiche ihn mit dem Lichtbedarf deiner Pflanzenart.</p></div>
       </section>

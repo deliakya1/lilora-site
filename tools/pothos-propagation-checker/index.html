@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">What do you see?</h2>
-        <p data-tool-fallback>Use the reference below to work through this check by hand. <a href="#tool-method">When can a pothos cutting go into soil?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>What does the cutting look like?</legend>
+        <noscript><p data-tool-fallback>Use the reference below to work through this check by hand. <a href="#tool-method">When can a pothos cutting go into soil?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>What does the cutting look like?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>Firm stem with a node</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>Just a leaf and its stalk</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>Soft or collapsing stem</span></label></div>
     <p class="tool-error" id="stem-error" hidden>Choose one option.</p></fieldset><fieldset data-field="roots"><legend>How long are the new roots?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>No roots yet</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>Under 2.5 cm (1 in)</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>About 2.5 cm (1 in) or longer</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>Choose one option.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Check my cutting <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>Choose one option.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Check my cutting <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Your next step</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

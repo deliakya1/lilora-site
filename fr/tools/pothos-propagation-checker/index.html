@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">Qu’observez-vous sur la plante ?</h2>
-        <p data-tool-fallback>Vous pouvez aussi suivre les indications ci-dessous pour faire cette vérification. <a href="#tool-method">Quand passer une bouture de pothos en terre ?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>Quel est l’aspect de la bouture ?</legend>
+        <noscript><p data-tool-fallback>Vous pouvez aussi suivre les indications ci-dessous pour faire cette vérification. <a href="#tool-method">Quand passer une bouture de pothos en terre ?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>Quel est l’aspect de la bouture ?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>Tige ferme avec un nœud</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>Une feuille avec son pétiole seul</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>Tige molle ou affaissée</span></label></div>
     <p class="tool-error" id="stem-error" hidden>Choisissez une réponse.</p></fieldset><fieldset data-field="roots"><legend>Quelle est la longueur des nouvelles racines ?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>Pas encore de racines</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>Moins de 2,5 cm</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>Environ 2,5 cm ou plus</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>Choisissez une réponse.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Vérifier ma bouture <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>Choisissez une réponse.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Vérifier ma bouture <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">La prochaine étape</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

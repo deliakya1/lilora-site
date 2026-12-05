@@ -88,8 +88,8 @@ function toolDetail(lang, key, articles) {
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="${key}">
         <h2 id="tool-form-title">${escape(isLight ? common.measurements : common.observations)}</h2>
-        <p data-tool-fallback>${escape(common.fallback)} <a href="#tool-method">${escape(c.methodTitle)}</a></p>
-        <form hidden>${fields}<div class="tool-actions"><button class="button tool-submit" type="submit">${escape(c.action)} ${arrow}</button>${isLight ? `<button class="tool-demo" type="button" data-fill-example>${escape(c.tryExample)}</button>` : ""}</div></form>
+        <noscript><p data-tool-fallback>${escape(common.fallback)} <a href="#tool-method">${escape(c.methodTitle)}</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled>${fields}<div class="tool-actions"><button class="button tool-submit" type="submit">${escape(c.action)} ${arrow}</button>${isLight ? `<button class="tool-demo" type="button" data-fill-example>${escape(c.tryExample)}</button>` : ""}</div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">${escape(isLight ? c.resultLabel : common.result)}</p>
           <h3 tabindex="-1"></h3><p data-advice>${isLight ? escape(c.resultNote) : ""}</p></div>
       </section>

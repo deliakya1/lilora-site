@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">Medidas de tu lámpara</h2>
-        <p data-tool-fallback>Puedes hacer la comprobación con las indicaciones de la página. <a href="#tool-method">¿Cómo se calcula la integral de luz diaria?</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>Puedes hacer la comprobación con las indicaciones de la página. <a href="#tool-method">¿Cómo se calcula la integral de luz diaria?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">Intensidad a la altura de las hojas (PPFD)</label><p id="ppfd-hint">Usa un medidor PAR en µmol·m⁻²·s⁻¹ o estima el valor con el mapa PPFD de la lámpara a la misma distancia y potencia.</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>Introduce un número igual o mayor que cero.</p></div><div class="tool-number" data-field="hours">
     <label for="hours">Horas de encendido al día</label><p id="hours-hint">Suma las horas que marca el temporizador en un día de 24 horas.</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>Introduce un número entre 0 y 24.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Calcular la DLI <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Probar el ejemplo</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>Introduce un número entre 0 y 24.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Calcular la DLI <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Probar el ejemplo</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Luz diaria de tu lámpara</p>
           <h3 tabindex="-1"></h3><p data-advice>Es la luz que aporta la lámpara en el punto donde has medido. Compárala con las necesidades de tu especie.</p></div>
       </section>

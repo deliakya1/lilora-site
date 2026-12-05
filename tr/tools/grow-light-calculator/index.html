@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">Lambanın ölçümleri</h2>
-        <p data-tool-fallback>Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin. <a href="#tool-method">Günlük ışık integrali nasıl hesaplanır?</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin. <a href="#tool-method">Günlük ışık integrali nasıl hesaplanır?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">Yaprak hizasındaki ışık şiddeti (PPFD)</label><p id="ppfd-hint">PAR ölçerindeki µmol·m⁻²·s⁻¹ değerini gir. Ölçerin yoksa lambanın PPFD tablosunda aynı mesafe ve güç ayarına bak.</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>Sıfır veya daha büyük bir sayı gir.</p></div><div class="tool-number" data-field="hours">
     <label for="hours">Lambanın günde açık kaldığı saat</label><p id="hours-hint">Zamanlayıcının 24 saat içinde açık kaldığı süreleri topla.</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>0 ile 24 arasında bir sayı gir.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Günlük ışığı hesapla <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Örneği dene</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>0 ile 24 arasında bir sayı gir.</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">Günlük ışığı hesapla <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>Örneği dene</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Lambandan gelen günlük ışık</p>
           <h3 tabindex="-1"></h3><p data-advice>Bu değer, ölçüm yaptığın noktaya lambadan ulaşan ışığı gösterir. Sonucu bitki türünün ışık ihtiyacıyla karşılaştır.</p></div>
       </section>

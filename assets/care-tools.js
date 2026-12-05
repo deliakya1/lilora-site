@@ -80,6 +80,5 @@
   });
 
   form.noValidate = true;
-  form.hidden = false;
-  panel.querySelector("[data-tool-fallback]").hidden = true;
+  form.querySelector(".tool-controls").disabled = false;
 })();

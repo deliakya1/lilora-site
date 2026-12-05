@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">¿Qué observas en tu planta?</h2>
-        <p data-tool-fallback>Puedes hacer la comprobación con las indicaciones de la página. <a href="#tool-method">¿Qué indica una hoja amarilla?</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>¿Qué señal destaca?</legend>
+        <noscript><p data-tool-fallback>Puedes hacer la comprobación con las indicaciones de la página. <a href="#tool-method">¿Qué indica una hoja amarilla?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>¿Qué señal destaca?</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>Una hoja vieja en la base</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>Varias hojas amarillas</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>Hojas pegajosas o telarañas finas</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>Elige una opción.</p></fieldset><fieldset data-field="soil"><legend>¿Cómo está la tierra junto a las raíces?</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>Sigue empapada</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>Seca por completo</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>Ligeramente húmeda</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>Todavía no la he tocado</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>Elige una opción.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Ver qué revisar <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>Elige una opción.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Ver qué revisar <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Tu siguiente paso</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

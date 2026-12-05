@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">植物燈的測量數據</h2>
-        <p data-tool-fallback>也可以依照下方說明自行檢查。 <a href="#tool-method">每日光積量怎麼算？</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>也可以依照下方說明自行檢查。 <a href="#tool-method">每日光積量怎麼算？</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">葉片高度的光強度（PPFD）</label><p id="ppfd-hint">使用 PAR 光量子計的讀值（µmol·m⁻²·s⁻¹），或參考燈具在相同距離與輸出設定下的 PPFD 分布圖來估算。</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>請輸入大於或等於零的數字。</p></div><div class="tool-number" data-field="hours">
     <label for="hours">每天開燈時數</label><p id="hours-hint">加總定時器在 24 小時內開燈的時數。</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>請輸入 0 到 24 之間的數字。</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">計算每日光積量 <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>試算範例</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>請輸入 0 到 24 之間的數字。</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">計算每日光積量 <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>試算範例</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">植物燈提供的每日光積量</p>
           <h3 tabindex="-1"></h3><p data-advice>這個數值代表燈具照到測量點的光量，可與你栽培的植物所需光量比較。</p></div>
       </section>

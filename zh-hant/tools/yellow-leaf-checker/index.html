@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">你在植株上看到什麼？</h2>
-        <p data-tool-fallback>也可以依照下方說明自行檢查。 <a href="#tool-method">一片黃葉能告訴你什麼？</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>哪個現象最明顯？</legend>
+        <noscript><p data-tool-fallback>也可以依照下方說明自行檢查。 <a href="#tool-method">一片黃葉能告訴你什麼？</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>哪個現象最明顯？</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>底部一片老葉變黃</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>好幾片葉子陸續變黃</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>葉面黏黏的或有細絲網</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>請選擇一個選項。</p></fieldset><fieldset data-field="soil"><legend>根部附近的介質摸起來如何？</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>一直很濕</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>從表面到裡面都乾了</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>微微濕潤</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>還沒摸過</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>請選擇一個選項。</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">查看下一步 <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>請選擇一個選項。</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">查看下一步 <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">接下來可以做的事</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

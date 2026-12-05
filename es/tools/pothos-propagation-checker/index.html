@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="cutting">
         <h2 id="tool-form-title">¿Qué observas en tu planta?</h2>
-        <p data-tool-fallback>Puedes hacer la comprobación con las indicaciones de la página. <a href="#tool-method">¿Cuándo se puede pasar el poto a tierra?</a></p>
-        <form hidden><fieldset data-field="stem"><legend>¿Qué aspecto tiene el esqueje?</legend>
+        <noscript><p data-tool-fallback>Puedes hacer la comprobación con las indicaciones de la página. <a href="#tool-method">¿Cuándo se puede pasar el poto a tierra?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="stem"><legend>¿Qué aspecto tiene el esqueje?</legend>
     <div class="tool-options"><label><input type="radio" name="stem" value="firm" required aria-describedby="stem-error"><span>Tallo firme con un nudo</span></label><label><input type="radio" name="stem" value="leaf" required aria-describedby="stem-error"><span>Solo una hoja con su pecíolo</span></label><label><input type="radio" name="stem" value="soft" required aria-describedby="stem-error"><span>Tallo blando o hundido</span></label></div>
     <p class="tool-error" id="stem-error" hidden>Elige una opción.</p></fieldset><fieldset data-field="roots"><legend>¿Cuánto miden las raíces nuevas?</legend>
     <div class="tool-options"><label><input type="radio" name="roots" value="none" required aria-describedby="roots-error"><span>Todavía no hay raíces</span></label><label><input type="radio" name="roots" value="short" required aria-describedby="roots-error"><span>Menos de 2,5 cm</span></label><label><input type="radio" name="roots" value="long" required aria-describedby="roots-error"><span>Unos 2,5 cm o más</span></label></div>
-    <p class="tool-error" id="roots-error" hidden>Elige una opción.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Comprobar mi esqueje <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="roots-error" hidden>Elige una opción.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Comprobar mi esqueje <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Tu siguiente paso</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

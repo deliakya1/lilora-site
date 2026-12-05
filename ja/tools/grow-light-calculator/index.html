@@ -4,14 +4,14 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="light">
         <h2 id="tool-form-title">ライトの測定値</h2>
-        <p data-tool-fallback>下の解説を使って自分で確認することもできます。 <a href="#tool-method">日積算光量はどう計算する？</a></p>
-        <form hidden><div class="tool-number" data-field="ppfd">
+        <noscript><p data-tool-fallback>下の解説を使って自分で確認することもできます。 <a href="#tool-method">日積算光量はどう計算する？</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><div class="tool-number" data-field="ppfd">
     <label for="ppfd">葉の高さでの光の強さ（PPFD）</label><p id="ppfd-hint">PARメーターの値（µmol·m⁻²·s⁻¹）を使います。測定器がなければ、ライトのPPFD分布図から同じ距離・出力での値を見積もれます。</p>
     <input id="ppfd" name="ppfd" type="text" inputmode="decimal" required maxlength="16" placeholder="150" aria-describedby="ppfd-hint ppfd-error">
     <p class="tool-error" id="ppfd-error" hidden>0以上の数値を入力してください。</p></div><div class="tool-number" data-field="hours">
     <label for="hours">1日あたりの点灯時間</label><p id="hours-hint">24時間のうち、タイマーが点灯させる時間を合計します。</p>
     <input id="hours" name="hours" type="text" inputmode="decimal" required maxlength="16" placeholder="12" aria-describedby="hours-hint hours-error">
-    <p class="tool-error" id="hours-error" hidden>0から24までの数値を入力してください。</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">DLIを計算する <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>例の数値で試す</button></div></form>
+    <p class="tool-error" id="hours-error" hidden>0から24までの数値を入力してください。</p></div><div class="tool-actions"><button class="button tool-submit" type="submit">DLIを計算する <span aria-hidden="true" class="tool-arrow">→</span></button><button class="tool-demo" type="button" data-fill-example>例の数値で試す</button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">ライトによる日積算光量</p>
           <h3 tabindex="-1"></h3><p data-advice>測定した位置にライトが届ける光の量です。育てている植物が必要とする光量と比べてみましょう。</p></div>
       </section>

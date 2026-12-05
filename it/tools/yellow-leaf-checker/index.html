@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">Cosa osservi sulla pianta?</h2>
-        <p data-tool-fallback>Puoi fare la verifica anche seguendo le indicazioni qui sotto. <a href="#tool-method">Cosa può indicare una foglia gialla?</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>Quale segnale si nota di più?</legend>
+        <noscript><p data-tool-fallback>Puoi fare la verifica anche seguendo le indicazioni qui sotto. <a href="#tool-method">Cosa può indicare una foglia gialla?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>Quale segnale si nota di più?</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>Una vecchia foglia in basso</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>Più foglie che ingialliscono</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>Foglie appiccicose o sottili ragnatele</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>Scegli una risposta.</p></fieldset><fieldset data-field="soil"><legend>Com’è il terriccio vicino alle radici?</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>Rimane bagnato a lungo</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>Asciutto anche in profondità</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>Leggermente umido</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>Non ho ancora controllato</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>Scegli una risposta.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Mostra cosa controllare <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>Scegli una risposta.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Mostra cosa controllare <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">Il prossimo passo</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

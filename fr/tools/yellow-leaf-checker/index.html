@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">Qu’observez-vous sur la plante ?</h2>
-        <p data-tool-fallback>Vous pouvez aussi suivre les indications ci-dessous pour faire cette vérification. <a href="#tool-method">Que peut indiquer une feuille jaune ?</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>Quel signe vous frappe le plus ?</legend>
+        <noscript><p data-tool-fallback>Vous pouvez aussi suivre les indications ci-dessous pour faire cette vérification. <a href="#tool-method">Que peut indiquer une feuille jaune ?</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>Quel signe vous frappe le plus ?</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>Une vieille feuille du bas jaunit</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>Plusieurs feuilles jaunissent</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>Des feuilles collantes ou de fines toiles</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>Choisissez une réponse.</p></fieldset><fieldset data-field="soil"><legend>Comment est le terreau près des racines ?</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>Il reste détrempé</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>Sec en profondeur</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>Légèrement humide</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>Je n’ai pas encore vérifié</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>Choisissez une réponse.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Voir quoi vérifier <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>Choisissez une réponse.</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">Voir quoi vérifier <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">La prochaine étape</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>

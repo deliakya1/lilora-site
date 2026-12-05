@@ -4,12 +4,12 @@
     <div class="tool-workspace">
       <section class="tool-panel" aria-labelledby="tool-form-title" data-care-tool="leaf">
         <h2 id="tool-form-title">株の様子を教えてください</h2>
-        <p data-tool-fallback>下の解説を使って自分で確認することもできます。 <a href="#tool-method">黄色い葉から何が分かる？</a></p>
-        <form hidden><fieldset data-field="pattern"><legend>最も目立つのはどれですか？</legend>
+        <noscript><p data-tool-fallback>下の解説を使って自分で確認することもできます。 <a href="#tool-method">黄色い葉から何が分かる？</a></p></noscript>
+        <form><fieldset class="tool-controls" aria-labelledby="tool-form-title" disabled><fieldset data-field="pattern"><legend>最も目立つのはどれですか？</legend>
     <div class="tool-options"><label><input type="radio" name="pattern" value="older" required aria-describedby="pattern-error"><span>下の古い葉が1枚だけ黄色い</span></label><label><input type="radio" name="pattern" value="several" required aria-describedby="pattern-error"><span>複数の葉が黄色くなっている</span></label><label><input type="radio" name="pattern" value="pests" required aria-describedby="pattern-error"><span>葉がべたつく、または細い糸がある</span></label></div>
     <p class="tool-error" id="pattern-error" hidden>選択肢を1つ選んでください。</p></fieldset><fieldset data-field="soil"><legend>根の周りの土を触るとどうですか？</legend>
     <div class="tool-options"><label><input type="radio" name="soil" value="wet" required aria-describedby="soil-error"><span>いつまでも濡れている</span></label><label><input type="radio" name="soil" value="dry" required aria-describedby="soil-error"><span>中まで乾いている</span></label><label><input type="radio" name="soil" value="moist" required aria-describedby="soil-error"><span>少し湿っている</span></label><label><input type="radio" name="soil" value="unknown" required aria-describedby="soil-error"><span>まだ確かめていない</span></label></div>
-    <p class="tool-error" id="soil-error" hidden>選択肢を1つ選んでください。</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">確認することを見る <span aria-hidden="true" class="tool-arrow">→</span></button></div></form>
+    <p class="tool-error" id="soil-error" hidden>選択肢を1つ選んでください。</p></fieldset><div class="tool-actions"><button class="button tool-submit" type="submit">確認することを見る <span aria-hidden="true" class="tool-arrow">→</span></button></div></fieldset></form>
         <div class="tool-result" hidden><p class="tool-result-label">次にできること</p>
           <h3 tabindex="-1"></h3><p data-advice></p></div>
       </section>
