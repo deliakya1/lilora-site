@@ -9,6 +9,7 @@
     "yellow-leaf": "A single yellow pothos leaf among green leaves on the same vine.",
     "window-light": "A rubber plant beside a curtained window, just outside a patch of direct sun.",
     "care-bench": "A watering can, pruning shears and a potted plant on a wooden workbench.",
+    "grow-lamp": "A lit grow lamp hangs above a rubber plant in a terracotta pot.",
     "brown-leaf-tip": "The green and cream blade of a spider plant ends in a dry brown tip.",
     "mealybugs": "White, oval mealybugs cluster on the underside of a leaf where it joins the stalk."
   },
@@ -22,6 +23,7 @@
     "yellow-leaf": "Aynı salon sarmaşığı dalındaki yeşil yapraklar arasında sararmış bir yaprak.",
     "window-light": "Perdeli pencerenin yanındaki kauçuk bitkisi, zemine düşen güneş ışığının dışında duruyor.",
     "care-bench": "Ahşap tezgahta sulama kabı, budama makası ve bir saksı bitkisi.",
+    "grow-lamp": "Yanan bir bitki lambasının altında, toprak saksıda bir kauçuk bitkisi.",
     "brown-leaf-tip": "Kurdele çiçeğinin yeşil ve krem çizgili yaprağının ucunda kuru, kahverengi bir bölüm.",
     "mealybugs": "Yaprağın alt yüzünde, sapla birleşme noktasında beyaz, oval unlu bitler."
   },
@@ -35,6 +37,7 @@
     "yellow-leaf": "Una hoja amarilla entre varias hojas verdes del mismo poto.",
     "window-light": "Un ficus junto a una ventana con cortina, fuera de la franja de sol directo.",
     "care-bench": "Regadera, tijeras de poda y planta en maceta sobre una mesa de madera.",
+    "grow-lamp": "Una lámpara de cultivo encendida ilumina un ficus en una maceta de terracota.",
     "brown-leaf-tip": "La hoja verde y crema de una cinta acaba en una punta seca y marrón.",
     "mealybugs": "Cochinillas blancas y ovaladas en el envés de una hoja, junto al pecíolo."
   },
@@ -48,6 +51,7 @@
     "yellow-leaf": "Ein gelbes Blatt zwischen grünen Blättern am selben Trieb einer Efeutute.",
     "window-light": "Ein Gummibaum neben einem Fenster mit Vorhang, außerhalb des direkten Sonnenlichts.",
     "care-bench": "Gießkanne, Gartenschere und Topfpflanze auf einem Holztisch.",
+    "grow-lamp": "Eine eingeschaltete Pflanzenlampe beleuchtet einen Gummibaum im Tontopf.",
     "brown-leaf-tip": "Das grün und cremefarben gestreifte Blatt einer Grünlilie hat eine trockene braune Spitze.",
     "mealybugs": "Weiße, ovale Wollläuse an der Blattunterseite nahe dem Stielansatz."
   },
@@ -61,6 +65,7 @@
     "yellow-leaf": "Uma folha amarela entre folhas verdes de um mesmo ramo de jiboia.",
     "window-light": "Falsa-seringueira junto à janela com cortina, fora da faixa de sol direto.",
     "care-bench": "Regador, tesoura de poda e planta em vaso sobre uma bancada de madeira.",
+    "grow-lamp": "Uma lâmpada de cultivo acesa ilumina uma falsa-seringueira em um vaso de barro.",
     "brown-leaf-tip": "A folha verde e creme de um clorofito termina em uma ponta marrom e seca.",
     "mealybugs": "Cochonilhas brancas e ovais na face inferior de uma folha, perto do pecíolo."
   },
@@ -74,6 +79,7 @@
     "yellow-leaf": "Une feuille jaune parmi les feuilles vertes de la même tige de pothos.",
     "window-light": "Un caoutchouc près d’une fenêtre à rideau, juste en dehors d’une tache de soleil direct.",
     "care-bench": "Arrosoir, sécateur et plante en pot sur un établi en bois.",
+    "grow-lamp": "Une lampe horticole allumée éclaire un caoutchouc dans un pot en terre cuite.",
     "brown-leaf-tip": "La feuille verte et crème d’un chlorophytum se termine par une pointe brune et sèche.",
     "mealybugs": "Des cochenilles farineuses blanches et ovales sous une feuille, à la base du limbe."
   },
@@ -87,6 +93,7 @@
     "yellow-leaf": "Una foglia gialla fra le foglie verdi dello stesso tralcio di pothos.",
     "window-light": "Un ficus elastica accanto a una finestra con tenda, appena fuori dalla chiazza di sole diretto.",
     "care-bench": "Annaffiatoio, cesoie e pianta in vaso su un banco di legno.",
+    "grow-lamp": "Una lampada da coltivazione accesa illumina un ficus elastica in un vaso di terracotta.",
     "brown-leaf-tip": "La foglia verde e crema di un falangio termina con una punta marrone e secca.",
     "mealybugs": "Cocciniglie farinose bianche e ovali sulla pagina inferiore della foglia vicino al picciolo."
   },
@@ -100,6 +107,7 @@
     "yellow-leaf": "同じポトスのつるに付いた緑の葉の間に黄色い葉が一枚ある。",
     "window-light": "カーテンの掛かった窓辺で、直射日光を避けた位置にゴムノキが置かれている。",
     "care-bench": "木の作業台に置かれたじょうろ、剪定ばさみ、鉢植え。",
+    "grow-lamp": "テラコッタの鉢に植えたゴムノキを、点灯した育成ライトが上から照らしている。",
     "brown-leaf-tip": "緑とクリーム色のしまがあるオリヅルランの葉先が茶色く乾いている。",
     "mealybugs": "葉の裏側の付け根に、白くて楕円形のコナカイガラムシが集まっている。"
   },
@@ -113,6 +121,7 @@
     "yellow-leaf": "같은 스킨답서스 줄기의 초록 잎 사이에 노랗게 변한 잎 한 장이 보인다.",
     "window-light": "커튼이 달린 창가에서 직사광선이 비치는 자리를 비켜 놓인 고무나무.",
     "care-bench": "나무 작업대 위 물뿌리개와 전지가위, 화분에 심은 식물.",
+    "grow-lamp": "토분에 심은 인도고무나무 위에서 식물등이 잎을 비추고 있다.",
     "brown-leaf-tip": "초록색과 크림색 줄무늬가 있는 접란 잎의 끝이 갈색으로 말라 있다.",
     "mealybugs": "잎 뒷면과 잎자루가 만나는 곳에 흰색 타원형 가루깍지벌레가 모여 있다."
   },
@@ -126,6 +135,7 @@
     "yellow-leaf": "同一條黃金葛藤蔓上，綠葉之間有一片泛黃的葉子。",
     "window-light": "窗簾旁的橡膠樹避開了地面上的直射陽光。",
     "care-bench": "木製工作臺上放著澆水壺、修枝剪和盆栽。",
+    "grow-lamp": "一盞亮著的植物燈從上方照著陶盆裡的橡皮樹。",
     "brown-leaf-tip": "吊蘭綠白相間的葉片末端有乾燥的褐色葉尖。",
     "mealybugs": "葉片背面接近葉柄處聚集著白色橢圓形的粉介殼蟲。"
   }

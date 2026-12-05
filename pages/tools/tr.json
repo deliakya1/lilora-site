@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Ücretsiz bitki bakım araçları",
+    "description": "Sararan yaprakları kontrol et, bitki lambanın günlük ışık miktarını hesapla veya salon sarmaşığı çeliğini saksıya alma zamanını öğren. Üç araç da ücretsiz."
+  },
+  "more": "Diğer bitki bakım araçları",
+  "observations": "Bitkinde ne görüyorsun?",
+  "measurements": "Lambanın ölçümleri",
+  "required": "Bir seçenek işaretle.",
+  "fallback": "Bu kontrolü aşağıdaki açıklamalarla kendin de yapabilirsin.",
+  "compare": "Olası sonuçları karşılaştır",
+  "example": "Örnek hesaplama",
+  "result": "Sıradaki adımın",
+  "leaf": {
+    "title": "Sararan yaprak kontrolü",
+    "heading": "Bitkimin yaprakları neden sararıyor?",
+    "description": "Hangi yapraklar önce sarardı? Yaprakların durumunu ve kök çevresindeki nemi seç, bitkinin bakımını değiştirmeden önce neyi kontrol edeceğini öğren.",
+    "teaser": "Yaprakların görünümüne ve toprağın nemine göre ilk adımını seç.",
+    "action": "İlk adımı göster",
+    "methodTitle": "Sararan bir yaprak ne anlatır?",
+    "method": "Bitki büyürken alt kısımdaki yaşlı bir yaprak sararabilir. Birkaç yaprak birden sararıyorsa sulama düzenini değiştirmeden önce kök çevresine ve yaprakların altına bak.",
+    "pattern": {
+      "question": "En çok ne dikkatini çekiyor?",
+      "older": "Altta tek bir yaşlı yaprak",
+      "several": "Birkaç yaprak birden sararıyor",
+      "pests": "Yapışkan yapraklar veya ince ağlar"
+    },
+    "soil": {
+      "question": "Köklerin çevresindeki toprak nasıl?",
+      "wet": "Uzun süre ıslak kalıyor",
+      "dry": "İçine kadar kuru",
+      "moist": "Hafif nemli",
+      "unknown": "Henüz bakmadım"
+    },
+    "results": {
+      "pests": [
+        "Yaprakların altını incele",
+        "Damarlar boyunca küçük böcek, yapışkan kalıntı veya ince ağ ara. Kontrol ederken bitkiyi diğerlerinden biraz uzaklaştır."
+      ],
+      "wet": [
+        "Saksıdan suyun çıkabildiğini kontrol et",
+        "Tabakta biriken suyu boşalt ve saksının deliklerine bak. Tekrar sulamadan önce toprağın nemini bitki türünün ihtiyacına göre değerlendir."
+      ],
+      "dry": [
+        "Köklerin ortasına su ulaşıyor mu, bak",
+        "Bitkinin sulama zamanı geldiyse toprağı eşitçe ıslat ve fazla suyu süzdür. Suyun saksının ortasına kadar ulaştığını kontrol et."
+      ],
+      "unknown": [
+        "Köklerin çevresindeki toprağa dokun",
+        "Yüzeyi kuru olan toprağın içi nemli kalabilir. Biraz daha derini kontrol edip aracı bulduğun neme göre tekrar kullan."
+      ],
+      "older": [
+        "Sıradaki yaprağı izle",
+        "Tek bir alt yaprak ömrünü tamamlıyor olabilir. Bakım düzenini koru ve yeni yaprakların sağlıklı kalıp kalmadığını gözle."
+      ],
+      "changes": [
+        "Yakın zamandaki değişikliklere bak",
+        "Bitkinin yerinin, aldığı ışığın veya soğuk hava akımına maruz kalmasının değişip değişmediğine bak. Bakımı değiştirmeden önce sırada hangi yaprakların sarardığını not et."
+      ]
+    }
+  },
+  "light": {
+    "title": "Bitki lambası ışık hesaplayıcısı",
+    "heading": "Bitki lambam günde ne kadar ışık veriyor?",
+    "description": "Yaprak hizasındaki ışık şiddetini (PPFD) ve lambanın günlük çalışma süresini gir. Günlük ışık integralini (DLI) hesapla, farklı süreleri karşılaştır.",
+    "teaser": "Lambanın ışık ölçümünü ve çalışma süresini günlük ışık miktarına çevir.",
+    "action": "Günlük ışığı hesapla",
+    "methodTitle": "Günlük ışık integrali nasıl hesaplanır?",
+    "method": "Sabit şiddette yanan bir lamba için yaprak hizasındaki PPFD değerini günlük çalışma saatiyle ve 0,0036 ile çarp. Sonuç lambanın günlük ışık integralidir. Pencereden gelen ışık gün içinde değişir ve ayrı ölçülür.",
+    "ppfd": "Yaprak hizasındaki ışık şiddeti (PPFD)",
+    "ppfdHint": "PAR ölçerindeki µmol·m⁻²·s⁻¹ değerini gir. Ölçerin yoksa lambanın PPFD tablosunda aynı mesafe ve güç ayarına bak.",
+    "tryExample": "Örneği dene",
+    "ppfdError": "Sıfır veya daha büyük bir sayı gir.",
+    "hours": "Lambanın günde açık kaldığı saat",
+    "hoursHint": "Zamanlayıcının 24 saat içinde açık kaldığı süreleri topla.",
+    "hoursError": "0 ile 24 arasında bir sayı gir.",
+    "example": "12 saat boyunca 150 µmol·m⁻²·s⁻¹ ışık veren bir lamba günde 6,48 mol·m⁻²·d⁻¹ sağlar.",
+    "resultLabel": "Lambandan gelen günlük ışık",
+    "resultNote": "Bu değer, ölçüm yaptığın noktaya lambadan ulaşan ışığı gösterir. Sonucu bitki türünün ışık ihtiyacıyla karşılaştır."
+  },
+  "cutting": {
+    "title": "Salon sarmaşığı çeliği kontrolü",
+    "heading": "Salon sarmaşığı çeliğim saksıya hazır mı?",
+    "description": "Suda köklendirdiğin salon sarmaşığı çeliğinin boğumuna ve kök uzunluğuna bak. Beklemek, yeni bir çelik almak veya saksıya geçirmek için ipuçları al.",
+    "teaser": "Sudaki çeliğini toprağa almadan önce boğumunu ve köklerini kontrol et.",
+    "action": "Çeliğimi kontrol et",
+    "methodTitle": "Çeliği sudan toprağa ne zaman alabilirsin?",
+    "method": "Yaprak sapının sarmaşığın gövdesiyle birleştiği yer boğumdur. Gövde diriyse ve suda gelişen sağlıklı kökler yaklaşık 2,5 cm’ye ulaştıysa çeliği altı delikli küçük bir saksıya alabilirsin.",
+    "stem": {
+      "question": "Çelik nasıl görünüyor?",
+      "firm": "Boğumu olan diri bir gövde",
+      "leaf": "Yalnızca yaprak ve yaprak sapı",
+      "soft": "Yumuşamış veya çökmüş gövde"
+    },
+    "roots": {
+      "question": "Yeni köklerin uzunluğu ne kadar?",
+      "none": "Henüz kök yok",
+      "short": "2,5 cm’den kısa",
+      "long": "Yaklaşık 2,5 cm veya daha uzun"
+    },
+    "results": {
+      "leaf": [
+        "Boğum içeren bir çelik al",
+        "Yaprak sapını ana gövdeye kadar takip et. Yeni sürgünün gelişebileceği bir boğumu olan sağlıklı bir gövde parçası al."
+      ],
+      "soft": [
+        "Diri bir gövdeyle yeniden başla",
+        "Sağlıklı bir gövde parçası ve temiz bir bardak seç. Yapraksız bir boğum suyun içinde, yapraklar yüzeyin üstünde kalsın."
+      ],
+      "none": [
+        "Boğumu suyun içinde tut",
+        "Bardağı aydınlık, doğrudan güneş almayan bir yere koy. Suyu haftada bir veya iki kez yenile ve alt boğumu suyun içinde tut."
+      ],
+      "short": [
+        "Köklere biraz daha zaman ver",
+        "Kökler suyun içinde kalsın. Suyu yenilerken kontrol et ve diri köklerin yaklaşık 2,5 cm’ye ulaşmasını bekle."
+      ],
+      "long": [
+        "Çeliği küçük bir saksıya al",
+        "Kökleri altı delikli küçük bir saksıda, hafifçe nemlendirilmiş toprağa yerleştir. Sula, fazla suyu süzdür ve ilk günlerde toprağı hafif nemli tut."
+      ]
+    }
+  }
+}

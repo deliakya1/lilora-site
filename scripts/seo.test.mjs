@@ -83,7 +83,7 @@ test("canonical URLs are self-referencing, slash-terminated and free of index.ht
 });
 
 test("structured data stays within the allowed types and matches the page", () => {
-  const allowed = new Set(["Organization", "WebSite", "Article", "BlogPosting", "BreadcrumbList", "MobileApplication"]);
+  const allowed = new Set(["Organization", "WebSite", "Article", "BlogPosting", "BreadcrumbList", "MobileApplication", "WebApplication", "CollectionPage"]);
   for (const f of pages) {
     const s = read(f);
     const blocks = [...s.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
@@ -96,6 +96,17 @@ test("structured data stays within the allowed types and matches the page", () =
         assert.equal(b.url, "https://apps.apple.com/app/id6818604360", f);
         assert.equal(b.offers.price, "0", f);
         assert.ok(!("aggregateRating" in b) && !("review" in b), `${f}: rating markup`);
+      }
+      if (b["@type"] === "WebApplication" || b["@type"] === "CollectionPage") {
+        assert.equal(b.url, "https://lilora.app" + pathOf(f), f);
+        assert.equal(b.inLanguage, s.match(/<html lang="([^"]+)"/)[1], f);
+        if (b["@type"] === "WebApplication") {
+          assert.equal(b.isAccessibleForFree, true, f);
+          assert.ok(b.citation.length && b.citation.every(url => s.includes(`href="${url}"`)), f);
+        } else {
+          assert.equal(b.mainEntity["@type"], "ItemList", f);
+          assert.ok(b.mainEntity.itemListElement.every(item => s.includes(`href="${new URL(item.url).pathname}"`)), f);
+        }
       }
       if (b["@type"] === "BreadcrumbList") assert.equal(b.itemListElement.at(-1).item, "https://lilora.app" + pathOf(f), f);
       if (b["@type"] === "Article" || b["@type"] === "BlogPosting") {

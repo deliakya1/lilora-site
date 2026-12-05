@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Ferramentas grátis para cuidar das plantas",
+    "description": "Confira folhas amarelas, calcule a luz diária da sua lâmpada de cultivo e descubra quando a muda de jiboia enraizada na água pode ir para o vaso."
+  },
+  "more": "Mais ferramentas para suas plantas",
+  "observations": "O que você vê na planta?",
+  "measurements": "Medidas da sua lâmpada",
+  "required": "Selecione uma opção.",
+  "fallback": "Você também pode fazer a verificação seguindo as orientações abaixo.",
+  "compare": "Comparar os possíveis resultados",
+  "example": "Exemplo de cálculo",
+  "result": "Seu próximo passo",
+  "leaf": {
+    "title": "Verificador de folhas amarelas",
+    "heading": "Por que as folhas da minha planta estão amarelando?",
+    "description": "Observe quais folhas estão ficando amarelas e sinta a umidade perto das raízes. Veja o que conferir antes de mudar os cuidados com sua planta de interior.",
+    "teaser": "Cruze a aparência das folhas com a umidade do substrato.",
+    "action": "Ver o que conferir",
+    "methodTitle": "O que uma folha amarela pode indicar?",
+    "method": "Uma folha mais velha da base pode amarelar à medida que a planta cresce. Se várias mudarem ao mesmo tempo, examine a região das raízes e o verso das folhas.",
+    "pattern": {
+      "question": "Qual sinal chama mais atenção?",
+      "older": "Uma folha velha na base",
+      "several": "Várias folhas amarelando",
+      "pests": "Folhas pegajosas ou teias finas"
+    },
+    "soil": {
+      "question": "Como está o substrato perto das raízes?",
+      "wet": "Permanece encharcado",
+      "dry": "Seco por inteiro",
+      "moist": "Levemente úmido",
+      "unknown": "Ainda não conferi"
+    },
+    "results": {
+      "pests": [
+        "Examine o verso das folhas",
+        "Procure insetos, resíduos pegajosos ou teias finas junto às nervuras. Afaste a planta das vizinhas enquanto faz a inspeção."
+      ],
+      "wet": [
+        "Confira a drenagem do vaso",
+        "Esvazie o pratinho e verifique os furos do vaso. Antes de regar, toque o substrato e considere a umidade de que sua espécie precisa."
+      ],
+      "dry": [
+        "Confira o centro do torrão",
+        "Se a espécie precisa de água agora, umedeça o substrato por igual e deixe o excesso escorrer. Veja se a água chegou ao centro do vaso."
+      ],
+      "unknown": [
+        "Sinta o substrato junto às raízes",
+        "A superfície pode parecer seca mesmo com umidade mais abaixo. Verifique um pouco mais fundo e refaça o teste."
+      ],
+      "older": [
+        "Acompanhe a próxima folha",
+        "Uma folha antiga pode estar no fim do seu ciclo. Mantenha a rotina e observe se as folhas novas continuam saudáveis."
+      ],
+      "changes": [
+        "Confira o que mudou recentemente",
+        "Veja se houve mudança de lugar, de luz ou uma corrente de ar frio. Anote quais folhas amarelam em seguida antes de mudar os cuidados."
+      ]
+    }
+  },
+  "light": {
+    "title": "Calculadora de DLI para luz de cultivo",
+    "heading": "Quanta luz minha lâmpada de cultivo fornece?",
+    "description": "Informe a PPFD na altura das folhas e as horas de uso da lâmpada. Calcule a integral de luz diária (DLI) e compare diferentes ajustes do temporizador.",
+    "teaser": "Transforme a intensidade da luz e as horas de uso em luz diária.",
+    "action": "Calcular a DLI",
+    "methodTitle": "Como calcular a integral de luz diária?",
+    "method": "Para uma lâmpada de intensidade constante, multiplique a PPFD na altura das folhas pelas horas diárias de uso e por 0,0036. A luz que entra pela janela varia e deve ser medida separadamente.",
+    "ppfd": "Intensidade na altura das folhas (PPFD)",
+    "ppfdHint": "Use um medidor PAR em µmol·m⁻²·s⁻¹ ou estime o valor pelo mapa de PPFD da lâmpada para a mesma distância e potência.",
+    "tryExample": "Testar o exemplo",
+    "ppfdError": "Digite zero ou um número positivo.",
+    "hours": "Horas de uso da lâmpada por dia",
+    "hoursHint": "Some os períodos em que o temporizador fica ligado em 24 horas.",
+    "hoursError": "Digite um número entre 0 e 24.",
+    "example": "Uma lâmpada a 150 µmol·m⁻²·s⁻¹ por 12 horas fornece 6,48 mol·m⁻²·d⁻¹.",
+    "resultLabel": "Luz diária da sua lâmpada",
+    "resultNote": "Este valor representa a luz da lâmpada no ponto medido. Compare com a necessidade de luz da espécie."
+  },
+  "cutting": {
+    "title": "Verificador de raízes da muda de jiboia",
+    "heading": "Minha muda de jiboia já pode ir para a terra?",
+    "description": "Observe o nó do caule e o comprimento das raízes da muda de jiboia na água. Veja se é hora de esperar, tirar outra estaca ou plantar em um vaso.",
+    "teaser": "Confira o nó e as raízes da sua jiboia antes de tirar a muda da água.",
+    "action": "Conferir minha muda",
+    "methodTitle": "Quando passar a muda de jiboia para a terra?",
+    "method": "Procure um caule firme com um nó, o ponto onde a folha se une ao ramo. Quando as raízes saudáveis chegarem a cerca de 2,5 cm, a muda pode ir para um vaso pequeno com furos.",
+    "stem": {
+      "question": "Como está a muda?",
+      "firm": "Caule firme com um nó",
+      "leaf": "Só uma folha com pecíolo",
+      "soft": "Caule mole ou murcho e cedendo"
+    },
+    "roots": {
+      "question": "Quanto medem as raízes novas?",
+      "none": "Ainda não há raízes",
+      "short": "Menos de 2,5 cm",
+      "long": "Cerca de 2,5 cm ou mais"
+    },
+    "results": {
+      "leaf": [
+        "Tire uma estaca com um nó",
+        "Siga o pecíolo até o ramo principal. Escolha um trecho saudável que inclua um nó, de onde a planta pode brotar."
+      ],
+      "soft": [
+        "Recomece com um caule firme",
+        "Escolha um ramo saudável e um copo limpo. Mantenha um nó sem folhas dentro da água e as folhas acima da superfície."
+      ],
+      "none": [
+        "Mantenha o nó na água",
+        "Deixe o copo sob luz indireta e abundante. Troque a água uma ou duas vezes por semana e mantenha o nó inferior submerso."
+      ],
+      "short": [
+        "Espere as raízes crescerem",
+        "Mantenha as raízes na água e observe ao renovar o copo. Espere que estejam firmes e com cerca de 2,5 cm."
+      ],
+      "long": [
+        "Plante em um vaso pequeno",
+        "Acomode as raízes em substrato levemente úmido, em um vaso com furos. Regue, deixe escorrer e mantenha o substrato levemente úmido no início."
+      ]
+    }
+  }
+}

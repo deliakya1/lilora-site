@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Strumenti gratuiti per le piante da appartamento",
+    "description": "Controlla le foglie gialle, calcola la luce giornaliera della tua lampada e scopri quando trasferire in vaso una talea di pothos che ha radicato in acqua."
+  },
+  "more": "Altri strumenti per le tue piante",
+  "observations": "Cosa osservi sulla pianta?",
+  "measurements": "Le misure della tua lampada",
+  "required": "Scegli una risposta.",
+  "fallback": "Puoi fare la verifica anche seguendo le indicazioni qui sotto.",
+  "compare": "Confronta i possibili risultati",
+  "example": "Esempio di calcolo",
+  "result": "Il prossimo passo",
+  "leaf": {
+    "title": "Controllo delle foglie gialle",
+    "heading": "Perché le foglie della mia pianta ingialliscono?",
+    "description": "Indica quali foglie ingialliscono e com’è il terriccio vicino alle radici. Scopri cosa controllare prima di cambiare la cura della tua pianta.",
+    "teaser": "Confronta l’aspetto delle foglie con l’umidità del terriccio.",
+    "action": "Mostra cosa controllare",
+    "methodTitle": "Cosa può indicare una foglia gialla?",
+    "method": "Una vecchia foglia alla base può ingiallire durante la crescita. Se cambiano più foglie insieme, controlla il terriccio intorno alle radici e la pagina inferiore delle foglie.",
+    "pattern": {
+      "question": "Quale segnale si nota di più?",
+      "older": "Una vecchia foglia in basso",
+      "several": "Più foglie che ingialliscono",
+      "pests": "Foglie appiccicose o sottili ragnatele"
+    },
+    "soil": {
+      "question": "Com’è il terriccio vicino alle radici?",
+      "wet": "Rimane bagnato a lungo",
+      "dry": "Asciutto anche in profondità",
+      "moist": "Leggermente umido",
+      "unknown": "Non ho ancora controllato"
+    },
+    "results": {
+      "pests": [
+        "Esamina la pagina inferiore delle foglie",
+        "Cerca piccoli insetti, residui appiccicosi o sottili ragnatele lungo le nervature. Tieni la pianta distante dalle altre mentre la controlli."
+      ],
+      "wet": [
+        "Controlla il drenaggio del vaso",
+        "Svuota il sottovaso e verifica che i fori siano liberi. Prima di annaffiare, senti il terriccio e considera l’umidità adatta alla specie."
+      ],
+      "dry": [
+        "Controlla il centro della zolla",
+        "Se la pianta ha bisogno d’acqua, inumidisci il substrato in modo uniforme e lascia scolare l’eccesso. Controlla che l’acqua raggiunga il centro."
+      ],
+      "unknown": [
+        "Tocca il terriccio vicino alle radici",
+        "La superficie può essere asciutta mentre sotto resta umidità. Controlla un po’ più a fondo e ripeti la verifica."
+      ],
+      "older": [
+        "Osserva la prossima foglia",
+        "Una singola foglia vecchia può essere alla fine del suo ciclo. Mantieni le cure abituali e osserva se le nuove foglie restano sane."
+      ],
+      "changes": [
+        "Ripensa ai cambiamenti recenti",
+        "Verifica se la pianta è stata spostata, riceve luce diversa o è esposta a una corrente fredda. Annota quali foglie ingialliscono in seguito."
+      ]
+    }
+  },
+  "light": {
+    "title": "Calcolatore DLI per lampade da coltivazione",
+    "heading": "Quanta luce fornisce la mia lampada ogni giorno?",
+    "description": "Inserisci la PPFD all’altezza delle foglie e le ore di accensione della lampada. Calcola l’integrale di luce giornaliero (DLI) e confronta diversi orari.",
+    "teaser": "Ricava la luce giornaliera dall’intensità e dalle ore di accensione.",
+    "action": "Calcola il DLI",
+    "methodTitle": "Come si calcola l’integrale di luce giornaliero?",
+    "method": "Per una lampada a intensità costante, moltiplica la PPFD all’altezza delle foglie per le ore giornaliere di accensione e per 0,0036. La luce che entra dalla finestra varia e si misura separatamente.",
+    "ppfd": "Intensità all’altezza delle foglie (PPFD)",
+    "ppfdHint": "Usa un misuratore PAR in µmol·m⁻²·s⁻¹ oppure stima il valore dalla mappa PPFD della lampada, alla stessa distanza e potenza.",
+    "tryExample": "Prova l’esempio",
+    "ppfdError": "Inserisci zero o un numero positivo.",
+    "hours": "Ore di accensione al giorno",
+    "hoursHint": "Somma i periodi di accensione del timer nell’arco di 24 ore.",
+    "hoursError": "Inserisci un numero tra 0 e 24.",
+    "example": "Con 150 µmol·m⁻²·s⁻¹ per 12 ore si ottengono 6,48 mol·m⁻²·d⁻¹.",
+    "resultLabel": "Luce giornaliera della lampada",
+    "resultNote": "Il valore riguarda la luce della lampada nel punto di misura. Confrontalo con le esigenze della specie che coltivi."
+  },
+  "cutting": {
+    "title": "Controllo delle radici della talea di pothos",
+    "heading": "La mia talea di pothos è pronta per il vaso?",
+    "description": "Controlla il nodo e la lunghezza delle radici della tua talea di pothos in acqua. Scopri se aspettare, prendere una nuova talea o trasferirla in vaso.",
+    "teaser": "Guarda nodo e radici prima di trasferire la talea dall’acqua alla terra.",
+    "action": "Controlla la talea",
+    "methodTitle": "Quando si può mettere la talea di pothos in terra?",
+    "method": "Cerca un fusto sodo con un nodo, il punto in cui si inserisce la foglia. Quando le radici sane cresciute in acqua sono lunghe circa 2,5 cm, puoi piantare la talea in un vasetto forato.",
+    "stem": {
+      "question": "Che aspetto ha la talea?",
+      "firm": "Fusto sodo con un nodo",
+      "leaf": "Solo una foglia con il picciolo",
+      "soft": "Fusto molle o afflosciato"
+    },
+    "roots": {
+      "question": "Quanto sono lunghe le nuove radici?",
+      "none": "Non ci sono ancora radici",
+      "short": "Meno di 2,5 cm",
+      "long": "Circa 2,5 cm o più"
+    },
+    "results": {
+      "leaf": [
+        "Preleva una talea con un nodo",
+        "Segui il picciolo fino al fusto principale. Preleva un tratto sano con un nodo da cui possa svilupparsi un germoglio."
+      ],
+      "soft": [
+        "Riparti da un fusto sodo",
+        "Scegli un nuovo tratto di fusto sano e un bicchiere pulito. Immergi un nodo senza foglie e tieni le foglie sopra l’acqua."
+      ],
+      "none": [
+        "Mantieni il nodo in acqua",
+        "Metti il bicchiere in luce intensa e indiretta. Cambia l’acqua una o due volte a settimana e mantieni immerso il nodo inferiore."
+      ],
+      "short": [
+        "Lascia crescere ancora le radici",
+        "Tieni le radici immerse e osservale al cambio dell’acqua. Aspetta che siano sode e lunghe circa 2,5 cm."
+      ],
+      "long": [
+        "Trasferisci la talea in un vasetto",
+        "Sistema le radici in terriccio leggermente umido in un vaso forato. Annaffia, lascia scolare e mantieni il terriccio appena umido per i primi giorni."
+      ]
+    }
+  }
+}
