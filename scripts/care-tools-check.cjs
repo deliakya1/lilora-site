@@ -34,7 +34,13 @@ async function openWithDelayedScript(page, url) {
     await page.goto(url, { waitUntil: "commit" });
     const method = page.locator("#tool-method");
     await method.waitFor();
-    await page.evaluate(() => document.fonts.ready);
+    // A remote document can be parsed before its render-blocking styles arrive.
+    await page.waitForFunction(() => [...document.querySelectorAll('link[rel="stylesheet"]')].every(link => link.sheet));
+    await method.evaluate(async element => {
+      element.getBoundingClientRect();
+      await document.fonts.ready;
+      await new Promise(requestAnimationFrame);
+    });
     const before = await method.boundingBox();
     resume();
     await page.waitForLoadState("load");
