@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Kostenlose Werkzeuge für die Zimmerpflanzenpflege",
+    "description": "Prüfe gelbe Blätter, berechne die tägliche Lichtmenge deiner Pflanzenlampe und finde heraus, wann dein Efeututen-Steckling vom Wasserglas in die Erde kann."
+  },
+  "more": "Weitere Werkzeuge für deine Pflanzen",
+  "observations": "Was fällt dir an der Pflanze auf?",
+  "measurements": "Messwerte deiner Lampe",
+  "required": "Wähle eine Antwort aus.",
+  "fallback": "Mit den Hinweisen unten kannst du die Prüfung auch selbst durchführen.",
+  "compare": "Mögliche Ergebnisse vergleichen",
+  "example": "Rechenbeispiel",
+  "result": "Dein nächster Schritt",
+  "leaf": {
+    "title": "Gelbe Blätter prüfen",
+    "heading": "Warum bekommt meine Zimmerpflanze gelbe Blätter?",
+    "description": "Welche Blätter werden gelb und wie feucht ist die Erde an den Wurzeln? Finde heraus, was du zuerst prüfen kannst, bevor du die Pflege änderst.",
+    "teaser": "Vergleiche das Blattbild mit der Feuchte im Wurzelbereich.",
+    "action": "Nächsten Schritt anzeigen",
+    "methodTitle": "Was verrät ein gelbes Blatt?",
+    "method": "Ein einzelnes älteres Blatt kann beim Wachstum der Pflanze gelb werden. Verfärben sich mehrere gleichzeitig, prüfe die Erde an den Wurzeln und sieh dir die Blattunterseiten an.",
+    "pattern": {
+      "question": "Welches Merkmal fällt am meisten auf?",
+      "older": "Ein älteres unteres Blatt wird gelb",
+      "several": "Mehrere Blätter werden gelb",
+      "pests": "Klebrige Blätter oder feine Gespinste"
+    },
+    "soil": {
+      "question": "Wie fühlt sich die Erde an den Wurzeln an?",
+      "wet": "Sie bleibt lange nass",
+      "dry": "Durchgehend trocken",
+      "moist": "Leicht feucht",
+      "unknown": "Noch nicht geprüft"
+    },
+    "results": {
+      "pests": [
+        "Prüfe die Blattunterseiten",
+        "Suche entlang der Blattadern nach Insekten, klebrigen Rückständen oder Gespinsten. Stell die Pflanze während der Kontrolle etwas abseits."
+      ],
+      "wet": [
+        "Prüfe den Wasserabzug",
+        "Leere den Untersetzer und kontrolliere die Abzugslöcher. Fühle vor dem nächsten Gießen die Erde und berücksichtige den Wasserbedarf der Art."
+      ],
+      "dry": [
+        "Prüfe die Mitte des Wurzelballens",
+        "Wenn die Pflanze Wasser braucht, befeuchte das Substrat gleichmäßig und lass überschüssiges Wasser ablaufen. Prüfe, ob die Mitte feucht wird."
+      ],
+      "unknown": [
+        "Fühle die Erde bei den Wurzeln",
+        "Eine trockene Oberfläche kann feuchte Erde verdecken. Prüfe etwas tiefer und wiederhole den Check mit deinem Ergebnis."
+      ],
+      "older": [
+        "Beobachte das nächste Blatt",
+        "Ein einzelnes älteres Blatt kann sein Lebensende erreicht haben. Behalte die Pflege bei und beobachte, ob neue Blätter gesund bleiben."
+      ],
+      "changes": [
+        "Achte auf Veränderungen am Standort",
+        "Wurde die Pflanze umgestellt, bekommt sie anderes Licht oder kalte Zugluft? Notiere, welche Blätter als Nächstes gelb werden."
+      ]
+    }
+  },
+  "light": {
+    "title": "DLI-Rechner für Pflanzenlampen",
+    "heading": "Wie viel Licht liefert meine Pflanzenlampe am Tag?",
+    "description": "Gib die PPFD auf Blatthöhe und die tägliche Leuchtdauer ein. Berechne das tägliche Lichtintegral (DLI) deiner Pflanzenlampe und vergleiche Leuchtzeiten.",
+    "teaser": "Ermittle aus Lichtstärke und Leuchtdauer die tägliche Lichtmenge.",
+    "action": "DLI berechnen",
+    "methodTitle": "Wie berechnet man das tägliche Lichtintegral?",
+    "method": "Bei einer Lampe mit konstanter Lichtstärke multiplizierst du die PPFD auf Blatthöhe mit den täglichen Betriebsstunden und mit 0,0036. Tageslicht vom Fenster schwankt und wird separat erfasst.",
+    "ppfd": "Lichtstärke auf Blatthöhe (PPFD)",
+    "ppfdHint": "Nutze ein PAR-Messgerät (µmol·m⁻²·s⁻¹) oder schätze den Wert anhand der PPFD-Karte der Lampe bei gleichem Abstand und gleicher Leistung.",
+    "tryExample": "Beispiel ausprobieren",
+    "ppfdError": "Gib null oder eine positive Zahl ein.",
+    "hours": "Leuchtdauer in Stunden pro Tag",
+    "hoursHint": "Addiere die Einschaltzeiten der Zeitschaltuhr über 24 Stunden.",
+    "hoursError": "Gib eine Zahl zwischen 0 und 24 ein.",
+    "example": "150 µmol·m⁻²·s⁻¹ über 12 Stunden ergeben 6,48 mol·m⁻²·d⁻¹.",
+    "resultLabel": "Tägliche Lichtmenge deiner Lampe",
+    "resultNote": "Der Wert gilt für das Lampenlicht am Messpunkt. Vergleiche ihn mit dem Lichtbedarf deiner Pflanzenart."
+  },
+  "cutting": {
+    "title": "Wurzelcheck für Efeututen-Stecklinge",
+    "heading": "Kann mein Efeututen-Steckling schon in die Erde?",
+    "description": "Schau dir Knoten und Wurzellänge deines Efeututen-Stecklings im Wasser an. Prüfe, ob du noch wartest, neu schneidest oder ihn in einen Topf pflanzt.",
+    "teaser": "Prüfe Knoten und Wurzeln, bevor dein Steckling vom Glas in den Topf zieht.",
+    "action": "Steckling prüfen",
+    "methodTitle": "Wann kann ein Efeututen-Steckling in die Erde?",
+    "method": "Suche einen festen Trieb mit einem Knoten, an dem ein Blatt ansetzt. Sind die gesunden Wasserwurzeln etwa 2,5 cm lang, kannst du den Steckling in einen kleinen Topf mit Abzugslöchern pflanzen.",
+    "stem": {
+      "question": "Wie sieht der Steckling aus?",
+      "firm": "Fester Trieb mit einem Knoten",
+      "leaf": "Nur ein Blatt mit Blattstiel",
+      "soft": "Weicher oder eingesunkener Trieb"
+    },
+    "roots": {
+      "question": "Wie lang sind die neuen Wurzeln?",
+      "none": "Noch keine Wurzeln",
+      "short": "Unter 2,5 cm",
+      "long": "Etwa 2,5 cm oder länger"
+    },
+    "results": {
+      "leaf": [
+        "Schneide einen Steckling mit Knoten",
+        "Folge dem Blattstiel bis zur Ranke. Wähle einen gesunden Triebabschnitt mit einem Knoten, aus dem ein neuer Trieb wachsen kann."
+      ],
+      "soft": [
+        "Beginne mit einem festen Trieb",
+        "Nimm einen frischen, gesunden Triebabschnitt und ein sauberes Glas. Ein blattloser Knoten gehört ins Wasser, die Blätter bleiben darüber."
+      ],
+      "none": [
+        "Halte den Knoten unter Wasser",
+        "Stell das Glas hell und ohne direkte Sonne auf. Wechsle das Wasser ein- bis zweimal pro Woche und halte den unteren Knoten unter Wasser."
+      ],
+      "short": [
+        "Lass die Wurzeln weiterwachsen",
+        "Halte die Wurzeln im Wasser und schau beim Wasserwechsel nach. Warte auf feste Wurzeln von etwa 2,5 cm Länge."
+      ],
+      "long": [
+        "Pflanze in einen kleinen Topf",
+        "Setze die Wurzeln in leicht feuchtes Substrat in einen Topf mit Abzugslöchern. Gieße an, lass das Wasser ablaufen und halte die Erde anfangs leicht feucht."
+      ]
+    }
+  }
+}

@@ -23,7 +23,7 @@ test('English is the root default and all ten locales have the complete same set
   assert.equal(prefix('zh-Hant'), '/zh-hant/');
   assert.equal(htmlLang('zh-Hant'), 'zh-Hant');
   const en = routes.filter(path => languageOfPath(path) === 'en').map(path => path.slice(1)).sort();
-  const expected = [...originalSections, '/plant-watering-reminder/', ...catalog.map(item => item.path)];
+  const expected = [...originalSections, '/plant-watering-reminder/', '/tools/', '/tools/yellow-leaf-checker/', '/tools/grow-light-calculator/', '/tools/pothos-propagation-checker/', ...catalog.map(item => item.path)];
   assert.deepEqual(en, expected.map(path => path.slice(1)).sort());
   for (const language of languages) {
     const own = routes.filter(path => languageOfPath(path) === language);

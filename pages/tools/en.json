@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Free houseplant care tools",
+    "description": "Check yellow leaves, calculate the daily light from your grow lamp, or find out when a pothos cutting is ready for soil. Use all three tools for free."
+  },
+  "more": "More plant care tools",
+  "observations": "What do you see?",
+  "measurements": "Your lamp measurements",
+  "required": "Choose one option.",
+  "fallback": "Use the reference below to work through this check by hand.",
+  "compare": "Compare the possible results",
+  "example": "Worked example",
+  "result": "Your next step",
+  "leaf": {
+    "title": "Yellow leaf checker",
+    "heading": "Why are my plant’s leaves turning yellow?",
+    "description": "Which leaves turned yellow first? Compare their pattern with the moisture around the roots to decide what to check before you change your plant’s care.",
+    "teaser": "Match the leaf pattern and the feel of the soil to a first check.",
+    "action": "Find my next step",
+    "methodTitle": "What can a yellow leaf tell you?",
+    "method": "A single older leaf can yellow as a plant grows. If several leaves change at once, check the root zone and the undersides of the leaves before changing your routine.",
+    "pattern": {
+      "question": "Which sign stands out?",
+      "older": "One older, lower leaf",
+      "several": "Several leaves are yellowing",
+      "pests": "Sticky leaves or fine webbing"
+    },
+    "soil": {
+      "question": "How does the soil feel near the roots?",
+      "wet": "It stays wet",
+      "dry": "Dry throughout",
+      "moist": "Lightly moist",
+      "unknown": "I haven’t checked"
+    },
+    "results": {
+      "pests": [
+        "Inspect the undersides of leaves",
+        "Look along the veins for insects, sticky residue or fine webs. Move the plant away from its neighbours while you inspect it."
+      ],
+      "wet": [
+        "Check that the pot drains",
+        "Empty the saucer and check the drainage holes. Feel the mix again before watering and compare its moisture with what your species needs."
+      ],
+      "dry": [
+        "Check for a dry root ball",
+        "If your plant is due for water, wet the mix evenly and let the surplus drain. Check that water reaches the centre of the pot."
+      ],
+      "unknown": [
+        "Feel the soil near the roots",
+        "A dry surface can hide damp mix. Probe a little deeper, then repeat the check with what you find."
+      ],
+      "older": [
+        "Watch the next leaf",
+        "One older leaf may be reaching the end of its life. Keep the routine steady and watch whether new leaves stay healthy."
+      ],
+      "changes": [
+        "Look for a recent change",
+        "Check for a move, a change in light or a cold draught. Note which leaves turn yellow next before adjusting the care routine."
+      ]
+    }
+  },
+  "light": {
+    "title": "Grow light DLI calculator",
+    "heading": "How much light does my grow lamp provide?",
+    "description": "Enter the PPFD at leaf height and the hours your grow light runs each day. Calculate its daily light integral (DLI) and compare different timer settings.",
+    "teaser": "Turn a light reading and timer setting into a daily light integral.",
+    "action": "Calculate DLI",
+    "methodTitle": "How is daily light integral calculated?",
+    "method": "For a steady lamp, multiply PPFD at leaf height by daily operating hours and by 0.0036. This gives the lamp’s daily light integral. Daylight through the window varies and needs separate measurement.",
+    "ppfd": "Light intensity at leaf height (PPFD)",
+    "ppfdHint": "Use a PAR meter in µmol·m⁻²·s⁻¹, or estimate from the lamp’s PPFD chart at the same distance and setting.",
+    "tryExample": "Try the example",
+    "ppfdError": "Enter a number of zero or more.",
+    "hours": "Hours the lamp is on per day",
+    "hoursHint": "Count all the hours the timer is on in a 24-hour day.",
+    "hoursError": "Enter a number between 0 and 24.",
+    "example": "150 µmol·m⁻²·s⁻¹ for 12 hours gives 6.48 mol·m⁻²·d⁻¹.",
+    "resultLabel": "Daily light from your lamp",
+    "resultNote": "This is the light delivered by the lamp at the point you measured. Compare it with the needs of your plant species."
+  },
+  "cutting": {
+    "title": "Pothos cutting root check",
+    "heading": "Is my pothos cutting ready for soil?",
+    "description": "Look at the stem node and the length of the roots on your pothos cutting in water. See whether to wait, take a fresh cutting or move it into potting mix.",
+    "teaser": "Check the node and roots before moving your cutting out of water.",
+    "action": "Check my cutting",
+    "methodTitle": "When can a pothos cutting go into soil?",
+    "method": "Look for a firm stem with a node, the joint where a leaf meets the vine. When healthy water-grown roots reach about 2.5 cm (1 in), you can move the cutting to a small pot with drainage.",
+    "stem": {
+      "question": "What does the cutting look like?",
+      "firm": "Firm stem with a node",
+      "leaf": "Just a leaf and its stalk",
+      "soft": "Soft or collapsing stem"
+    },
+    "roots": {
+      "question": "How long are the new roots?",
+      "none": "No roots yet",
+      "short": "Under 2.5 cm (1 in)",
+      "long": "About 2.5 cm (1 in) or longer"
+    },
+    "results": {
+      "leaf": [
+        "Take a cutting with a node",
+        "Follow the leaf stalk back to the vine. Take a healthy stem section that includes a node, where new growth can form."
+      ],
+      "soft": [
+        "Start with a firm stem",
+        "Choose a fresh, healthy section of vine and a clean glass. Keep a bare node underwater and leaves above the surface."
+      ],
+      "none": [
+        "Keep the node in water",
+        "Place the glass in bright, indirect light. Refresh the water once or twice a week and keep the lower node submerged."
+      ],
+      "short": [
+        "Give the roots more time",
+        "Keep the roots under water and check them when you refresh the glass. Look for firm roots around 2.5 cm (1 in) long."
+      ],
+      "long": [
+        "Move the cutting to a small pot",
+        "Set the roots into lightly moistened potting mix in a pot with drainage holes. Water, let it drain and keep the mix lightly moist at first."
+      ]
+    }
+  }
+}

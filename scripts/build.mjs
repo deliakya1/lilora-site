@@ -32,6 +32,7 @@ import {
   htmlLang,
   organization,
 } from "./layout.mjs";
+import { articleToolLink, renderCareTools } from "./care-tools.mjs";
 import { careHandoverForm, handoverFormTitle } from "./care-handover-form.mjs";
 import { plantFinder, finderCopy, finderPath, finderHubLink } from "./plant-finder.mjs";
 import { lightCheck, lightCheckCopyPath, lightCheckImage, lightCheckTitle } from "./light-check.mjs";
@@ -269,11 +270,12 @@ for (const a of articles)
     const hasWateringCheck = a.slug === "watering-houseplants";
     const checkLink = hasWateringCheck
       ? `<a class="article-check-link" href="#watering-check">${escape(wateringCheckTitle(l))} <span aria-hidden="true">↓</span></a>`
-      : "";
+      : articleToolLink(a.slug, l);
     const inlineImages = [...(a.inlineImages || [])];
     if (hasLightCheck) inlineImages.push(lightCheckImage);
     const images = [c.image || a.image || coverOf(a), ...inlineImages].filter(Boolean).map(absolute);
     const sources = [...contentSources("articles", a.slug, l), ...inlineImages.map((image) => image.slice(1))];
+    if (checkLink && !hasWateringCheck) sources.push(`pages/tools/${l}.json`, "scripts/care-tools.mjs");
     if (a.fieldImage) sources.push(fieldImagePath(a.fieldImage).slice(1), "content/field-images.json");
     if (hasLightCheck) sources.push("scripts/light-check.mjs", lightCheckCopyPath, "assets/light-check.css", "assets/light-check.js");
     if (hasWateringCheck) sources.push("scripts/watering-check.mjs", wateringCheckCopyPath, "assets/watering-check.css", "assets/watering-check.js");
@@ -371,6 +373,7 @@ for (const l of finderLanguages) {
     body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><header class="article-heading field-heading compact-heading"><h1>${escape(c.title)}</h1>${fieldImage("low-light-plants", l, "compact", true)}</header>${plantFinder(l, plants, articles, plantFilters[l])}</div>`,
   });
 }
+renderCareTools(render, breadcrumbs, articles);
 const wateringReminderSources = [
   "scripts/watering-reminder.mjs",
   "pages/plant-watering-reminder/copy.json",

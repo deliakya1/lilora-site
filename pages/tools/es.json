@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Herramientas gratuitas para cuidar tus plantas",
+    "description": "Revisa las hojas amarillas, calcula cuánta luz aporta tu lámpara de cultivo y comprueba si tu esqueje de poto está listo para pasar del agua a la tierra."
+  },
+  "more": "Más herramientas para tus plantas",
+  "observations": "¿Qué observas en tu planta?",
+  "measurements": "Medidas de tu lámpara",
+  "required": "Elige una opción.",
+  "fallback": "Puedes hacer la comprobación con las indicaciones de la página.",
+  "compare": "Comparar los posibles resultados",
+  "example": "Ejemplo de cálculo",
+  "result": "Tu siguiente paso",
+  "leaf": {
+    "title": "Comprobador de hojas amarillas",
+    "heading": "¿Por qué amarillean las hojas de mi planta?",
+    "description": "Indica qué hojas amarillean y cómo está la tierra cerca de las raíces. Descubre qué revisar primero antes de cambiar los cuidados de tu planta de interior.",
+    "teaser": "Observa las hojas y toca la tierra para saber por dónde empezar.",
+    "action": "Ver qué revisar",
+    "methodTitle": "¿Qué indica una hoja amarilla?",
+    "method": "Una hoja vieja de la base puede amarillear a medida que la planta crece. Si cambian varias a la vez, revisa la humedad junto a las raíces y el envés de las hojas.",
+    "pattern": {
+      "question": "¿Qué señal destaca?",
+      "older": "Una hoja vieja en la base",
+      "several": "Varias hojas amarillas",
+      "pests": "Hojas pegajosas o telarañas finas"
+    },
+    "soil": {
+      "question": "¿Cómo está la tierra junto a las raíces?",
+      "wet": "Sigue empapada",
+      "dry": "Seca por completo",
+      "moist": "Ligeramente húmeda",
+      "unknown": "Todavía no la he tocado"
+    },
+    "results": {
+      "pests": [
+        "Revisa el envés de las hojas",
+        "Busca insectos, restos pegajosos o telarañas finas a lo largo de los nervios. Aparta la planta de las demás mientras la revisas."
+      ],
+      "wet": [
+        "Comprueba el drenaje",
+        "Vacía el plato y revisa los agujeros de la maceta. Vuelve a tocar el sustrato antes de regar y ten en cuenta la humedad que necesita tu especie."
+      ],
+      "dry": [
+        "Comprueba el centro del cepellón",
+        "Si toca regar esta especie, humedece el sustrato de manera uniforme y deja salir el agua sobrante. Comprueba que llega al centro."
+      ],
+      "unknown": [
+        "Toca la tierra cerca de las raíces",
+        "La superficie puede estar seca aunque quede humedad más abajo. Introduce un dedo un poco más y repite la comprobación."
+      ],
+      "older": [
+        "Observa la siguiente hoja",
+        "Una sola hoja vieja puede estar al final de su ciclo. Mantén los cuidados y observa si las hojas nuevas siguen sanas."
+      ],
+      "changes": [
+        "Repasa los cambios recientes",
+        "Comprueba si cambiaste la planta de sitio, si recibe otra luz o si le llega una corriente fría. Anota qué hojas amarillean a continuación."
+      ]
+    }
+  },
+  "light": {
+    "title": "Calculadora DLI para luces de cultivo",
+    "heading": "¿Cuánta luz aporta mi lámpara de cultivo?",
+    "description": "Introduce la PPFD a la altura de las hojas y las horas de encendido de tu lámpara. Calcula la integral de luz diaria (DLI) y compara distintos horarios.",
+    "teaser": "Convierte la intensidad y las horas de encendido en luz diaria.",
+    "action": "Calcular la DLI",
+    "methodTitle": "¿Cómo se calcula la integral de luz diaria?",
+    "method": "Con una lámpara de intensidad constante, multiplica la PPFD a la altura de las hojas por las horas diarias de encendido y por 0,0036. La luz que entra por la ventana varía y se mide por separado.",
+    "ppfd": "Intensidad a la altura de las hojas (PPFD)",
+    "ppfdHint": "Usa un medidor PAR en µmol·m⁻²·s⁻¹ o estima el valor con el mapa PPFD de la lámpara a la misma distancia y potencia.",
+    "tryExample": "Probar el ejemplo",
+    "ppfdError": "Introduce un número igual o mayor que cero.",
+    "hours": "Horas de encendido al día",
+    "hoursHint": "Suma las horas que marca el temporizador en un día de 24 horas.",
+    "hoursError": "Introduce un número entre 0 y 24.",
+    "example": "Una intensidad de 150 µmol·m⁻²·s⁻¹ durante 12 horas aporta 6,48 mol·m⁻²·d⁻¹.",
+    "resultLabel": "Luz diaria de tu lámpara",
+    "resultNote": "Es la luz que aporta la lámpara en el punto donde has medido. Compárala con las necesidades de tu especie."
+  },
+  "cutting": {
+    "title": "Control de raíces del esqueje de poto",
+    "heading": "¿Puedo plantar mi esqueje de poto?",
+    "description": "Observa el nudo y la longitud de las raíces de tu esqueje de poto en agua. Comprueba si conviene esperar, tomar otro esqueje o pasarlo a una maceta.",
+    "teaser": "Revisa el nudo y las raíces antes de pasar tu esqueje a tierra.",
+    "action": "Comprobar mi esqueje",
+    "methodTitle": "¿Cuándo se puede pasar el poto a tierra?",
+    "method": "Busca un tallo firme con un nudo, la unión de la hoja con el tallo principal. Cuando las raíces sanas midan unos 2,5 cm, puedes pasar el esqueje a una maceta pequeña con drenaje.",
+    "stem": {
+      "question": "¿Qué aspecto tiene el esqueje?",
+      "firm": "Tallo firme con un nudo",
+      "leaf": "Solo una hoja con su pecíolo",
+      "soft": "Tallo blando o hundido"
+    },
+    "roots": {
+      "question": "¿Cuánto miden las raíces nuevas?",
+      "none": "Todavía no hay raíces",
+      "short": "Menos de 2,5 cm",
+      "long": "Unos 2,5 cm o más"
+    },
+    "results": {
+      "leaf": [
+        "Toma un esqueje con nudo",
+        "Sigue el pecíolo de la hoja hasta el tallo principal. Corta un tramo sano que incluya un nudo del que pueda salir un brote."
+      ],
+      "soft": [
+        "Empieza con un tallo firme",
+        "Elige otro tramo sano y un vaso limpio. Sumerge un nudo sin hojas y deja las hojas por encima del agua."
+      ],
+      "none": [
+        "Mantén el nudo en el agua",
+        "Pon el vaso en un lugar luminoso con luz indirecta. Renueva el agua una o dos veces por semana y mantén el nudo inferior sumergido."
+      ],
+      "short": [
+        "Deja crecer las raíces",
+        "Mantén las raíces sumergidas y revísalas al cambiar el agua. Espera a que estén firmes y midan unos 2,5 cm."
+      ],
+      "long": [
+        "Pasa el esqueje a una maceta pequeña",
+        "Coloca las raíces en sustrato ligeramente húmedo en una maceta con agujeros. Riega, deja escurrir y mantén algo de humedad al principio."
+      ]
+    }
+  }
+}

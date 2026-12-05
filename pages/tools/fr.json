@@ -1,0 +1,124 @@
+{
+  "hub": {
+    "title": "Outils gratuits pour plantes d’intérieur",
+    "description": "Examinez les feuilles jaunes, calculez la lumière quotidienne de votre lampe horticole et vérifiez si votre bouture de pothos peut passer de l’eau en pot."
+  },
+  "more": "Autres outils pour vos plantes",
+  "observations": "Qu’observez-vous sur la plante ?",
+  "measurements": "Mesures de votre lampe",
+  "required": "Choisissez une réponse.",
+  "fallback": "Vous pouvez aussi suivre les indications ci-dessous pour faire cette vérification.",
+  "compare": "Comparer les résultats possibles",
+  "example": "Exemple de calcul",
+  "result": "La prochaine étape",
+  "leaf": {
+    "title": "Feuilles jaunes, que vérifier ?",
+    "heading": "Pourquoi les feuilles de ma plante jaunissent-elles ?",
+    "description": "Observez quelles feuilles jaunissent et vérifiez l’humidité près des racines pour savoir quoi examiner avant de modifier les soins de votre plante.",
+    "teaser": "Croisez l’aspect des feuilles avec l’humidité du terreau.",
+    "action": "Voir quoi vérifier",
+    "methodTitle": "Que peut indiquer une feuille jaune ?",
+    "method": "Une vieille feuille du bas peut jaunir à mesure que la plante pousse. Si plusieurs feuilles changent à la fois, regardez sous les feuilles et vérifiez le terreau près des racines.",
+    "pattern": {
+      "question": "Quel signe vous frappe le plus ?",
+      "older": "Une vieille feuille du bas jaunit",
+      "several": "Plusieurs feuilles jaunissent",
+      "pests": "Des feuilles collantes ou de fines toiles"
+    },
+    "soil": {
+      "question": "Comment est le terreau près des racines ?",
+      "wet": "Il reste détrempé",
+      "dry": "Sec en profondeur",
+      "moist": "Légèrement humide",
+      "unknown": "Je n’ai pas encore vérifié"
+    },
+    "results": {
+      "pests": [
+        "Inspectez le revers des feuilles",
+        "Examinez les nervures à la recherche d’insectes, de traces collantes ou de fines toiles. Éloignez la plante de ses voisines pendant la vérification."
+      ],
+      "wet": [
+        "Vérifiez l’écoulement de l’eau",
+        "Videz la soucoupe et vérifiez les trous du pot. Avant d’arroser, tâtez le terreau et tenez compte des besoins de votre espèce."
+      ],
+      "dry": [
+        "Vérifiez le cœur de la motte",
+        "Si la plante a besoin d’eau, humidifiez tout le terreau et laissez l’excédent s’écouler. Vérifiez que l’eau atteint le centre."
+      ],
+      "unknown": [
+        "Touchez le terreau près des racines",
+        "La surface peut être sèche alors que le terreau reste humide en profondeur. Vérifiez un peu plus bas puis refaites le test."
+      ],
+      "older": [
+        "Observez la feuille suivante",
+        "Une seule vieille feuille peut arriver en fin de vie. Conservez vos habitudes et regardez si les nouvelles feuilles restent saines."
+      ],
+      "changes": [
+        "Repérez un changement récent",
+        "La plante a-t-elle été déplacée ou exposée à une lumière différente ou à un courant d’air froid ? Notez quelles feuilles jaunissent ensuite."
+      ]
+    }
+  },
+  "light": {
+    "title": "Calculateur de DLI pour lampe horticole",
+    "heading": "Quelle lumière ma lampe apporte-t-elle chaque jour ?",
+    "description": "Saisissez la PPFD à hauteur des feuilles et la durée d’éclairage de la lampe. Calculez l’intégrale lumineuse journalière et comparez les durées.",
+    "teaser": "Convertissez une mesure de lumière et une durée d’éclairage en DLI.",
+    "action": "Calculer la DLI",
+    "methodTitle": "Comment calculer l’intégrale lumineuse journalière ?",
+    "method": "Pour une lampe d’intensité constante, multipliez la PPFD à hauteur des feuilles par le nombre d’heures d’éclairage quotidien et par 0,0036. La lumière qui entre par la fenêtre varie et se mesure séparément.",
+    "ppfd": "Intensité à hauteur des feuilles (PPFD)",
+    "ppfdHint": "Utilisez un capteur PAR (µmol·m⁻²·s⁻¹) ou estimez la valeur avec la carte PPFD de la lampe à la même distance et au même réglage.",
+    "tryExample": "Essayer l’exemple",
+    "ppfdError": "Saisissez un nombre positif ou zéro.",
+    "hours": "Heures d’éclairage par jour",
+    "hoursHint": "Additionnez les plages de fonctionnement sur 24 heures.",
+    "hoursError": "Saisissez un nombre entre 0 et 24.",
+    "example": "Un éclairage de 150 µmol·m⁻²·s⁻¹ pendant 12 heures fournit 6,48 mol·m⁻²·d⁻¹.",
+    "resultLabel": "Lumière quotidienne de votre lampe",
+    "resultNote": "Cette valeur représente l’apport de la lampe au point de mesure. Comparez-la aux besoins de votre espèce."
+  },
+  "cutting": {
+    "title": "Bouture de pothos, quand la rempoter ?",
+    "heading": "Ma bouture de pothos est-elle prête à être plantée ?",
+    "description": "Examinez le nœud et la longueur des racines de votre bouture de pothos dans l’eau. Voyez s’il vaut mieux attendre, refaire une bouture ou la mettre en pot.",
+    "teaser": "Vérifiez le nœud et les racines avant de passer la bouture en terre.",
+    "action": "Vérifier ma bouture",
+    "methodTitle": "Quand passer une bouture de pothos en terre ?",
+    "method": "Repérez un nœud sur une tige ferme, à la jonction d’une feuille et de la tige. Quand les racines saines atteignent environ 2,5 cm, installez la bouture dans un petit pot percé.",
+    "stem": {
+      "question": "Quel est l’aspect de la bouture ?",
+      "firm": "Tige ferme avec un nœud",
+      "leaf": "Une feuille avec son pétiole seul",
+      "soft": "Tige molle ou affaissée"
+    },
+    "roots": {
+      "question": "Quelle est la longueur des nouvelles racines ?",
+      "none": "Pas encore de racines",
+      "short": "Moins de 2,5 cm",
+      "long": "Environ 2,5 cm ou plus"
+    },
+    "results": {
+      "leaf": [
+        "Prélevez une bouture avec un nœud",
+        "Suivez le pétiole jusqu’à la tige principale. Prélevez un tronçon sain portant un nœud d’où pourra se développer une pousse."
+      ],
+      "soft": [
+        "Repartez d’une tige ferme",
+        "Choisissez un tronçon sain et un verre propre. Plongez un nœud sans feuille dans l’eau et gardez les feuilles au-dessus de la surface."
+      ],
+      "none": [
+        "Gardez le nœud dans l’eau",
+        "Placez le verre dans un endroit lumineux sans soleil direct. Renouvelez l’eau une ou deux fois par semaine et gardez le nœud inférieur immergé."
+      ],
+      "short": [
+        "Laissez grandir les racines",
+        "Gardez les racines immergées et vérifiez-les au changement d’eau. Attendez qu’elles soient fermes et mesurent environ 2,5 cm."
+      ],
+      "long": [
+        "Plantez dans un petit pot percé",
+        "Installez les racines dans un terreau légèrement humide. Arrosez, laissez égoutter et gardez un peu d’humidité dans le terreau au début."
+      ]
+    }
+  }
+}

@@ -629,6 +629,34 @@
       "image": "/assets/brand/share/de-support.png"
     },
     {
+      "path": "/de/tools/",
+      "lang": "de",
+      "title": "Kostenlose Werkzeuge für die Zimmerpflanzenpflege",
+      "description": "Prüfe gelbe Blätter, berechne die tägliche Lichtmenge deiner Pflanzenlampe und finde heraus, wann dein Efeututen-Steckling vom Wasserglas in die Erde kann.",
+      "image": "/assets/brand/share/de-tools.png"
+    },
+    {
+      "path": "/de/tools/grow-light-calculator/",
+      "lang": "de",
+      "title": "DLI-Rechner für Pflanzenlampen",
+      "description": "Gib die PPFD auf Blatthöhe und die tägliche Leuchtdauer ein. Berechne das tägliche Lichtintegral (DLI) deiner Pflanzenlampe und vergleiche Leuchtzeiten.",
+      "image": "/assets/brand/share/de-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/de/tools/pothos-propagation-checker/",
+      "lang": "de",
+      "title": "Wurzelcheck für Efeututen-Stecklinge",
+      "description": "Schau dir Knoten und Wurzellänge deines Efeututen-Stecklings im Wasser an. Prüfe, ob du noch wartest, neu schneidest oder ihn in einen Topf pflanzt.",
+      "image": "/assets/brand/share/de-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/de/tools/yellow-leaf-checker/",
+      "lang": "de",
+      "title": "Gelbe Blätter prüfen",
+      "description": "Welche Blätter werden gelb und wie feucht ist die Erde an den Wurzeln? Finde heraus, was du zuerst prüfen kannst, bevor du die Pflege änderst.",
+      "image": "/assets/brand/share/de-tools--yellow-leaf-checker.png"
+    },
+    {
       "path": "/download/",
       "lang": "en",
       "title": "A shared notebook for your plants",
@@ -1063,6 +1091,34 @@
       "image": "/assets/brand/share/es-support.png"
     },
     {
+      "path": "/es/tools/",
+      "lang": "es",
+      "title": "Herramientas gratuitas para cuidar tus plantas",
+      "description": "Revisa las hojas amarillas, calcula cuánta luz aporta tu lámpara de cultivo y comprueba si tu esqueje de poto está listo para pasar del agua a la tierra.",
+      "image": "/assets/brand/share/es-tools.png"
+    },
+    {
+      "path": "/es/tools/grow-light-calculator/",
+      "lang": "es",
+      "title": "Calculadora DLI para luces de cultivo",
+      "description": "Introduce la PPFD a la altura de las hojas y las horas de encendido de tu lámpara. Calcula la integral de luz diaria (DLI) y compara distintos horarios.",
+      "image": "/assets/brand/share/es-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/es/tools/pothos-propagation-checker/",
+      "lang": "es",
+      "title": "Control de raíces del esqueje de poto",
+      "description": "Observa el nudo y la longitud de las raíces de tu esqueje de poto en agua. Comprueba si conviene esperar, tomar otro esqueje o pasarlo a una maceta.",
+      "image": "/assets/brand/share/es-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/es/tools/yellow-leaf-checker/",
+      "lang": "es",
+      "title": "Comprobador de hojas amarillas",
+      "description": "Indica qué hojas amarillean y cómo está la tierra cerca de las raíces. Descubre qué revisar primero antes de cambiar los cuidados de tu planta de interior.",
+      "image": "/assets/brand/share/es-tools--yellow-leaf-checker.png"
+    },
+    {
       "path": "/fr/",
       "lang": "fr",
       "title": "Vos plantes, dans une seule app.",
@@ -1481,6 +1537,34 @@
       "title": "Un peu d’aide pour vos plantes.",
       "description": "Réponses sur Lilora : langue, stockage des plantes, suppression du compte, rappels, identification et achats, et comment nous contacter.",
       "image": "/assets/brand/share/fr-support.png"
+    },
+    {
+      "path": "/fr/tools/",
+      "lang": "fr",
+      "title": "Outils gratuits pour plantes d’intérieur",
+      "description": "Examinez les feuilles jaunes, calculez la lumière quotidienne de votre lampe horticole et vérifiez si votre bouture de pothos peut passer de l’eau en pot.",
+      "image": "/assets/brand/share/fr-tools.png"
+    },
+    {
+      "path": "/fr/tools/grow-light-calculator/",
+      "lang": "fr",
+      "title": "Calculateur de DLI pour lampe horticole",
+      "description": "Saisissez la PPFD à hauteur des feuilles et la durée d’éclairage de la lampe. Calculez l’intégrale lumineuse journalière et comparez les durées.",
+      "image": "/assets/brand/share/fr-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/fr/tools/pothos-propagation-checker/",
+      "lang": "fr",
+      "title": "Bouture de pothos, quand la rempoter ?",
+      "description": "Examinez le nœud et la longueur des racines de votre bouture de pothos dans l’eau. Voyez s’il vaut mieux attendre, refaire une bouture ou la mettre en pot.",
+      "image": "/assets/brand/share/fr-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/fr/tools/yellow-leaf-checker/",
+      "lang": "fr",
+      "title": "Feuilles jaunes, que vérifier ?",
+      "description": "Observez quelles feuilles jaunissent et vérifiez l’humidité près des racines pour savoir quoi examiner avant de modifier les soins de votre plante.",
+      "image": "/assets/brand/share/fr-tools--yellow-leaf-checker.png"
     },
     {
       "path": "/guides/",
@@ -2029,6 +2113,34 @@
       "image": "/assets/brand/share/it-support.png"
     },
     {
+      "path": "/it/tools/",
+      "lang": "it",
+      "title": "Strumenti gratuiti per le piante da appartamento",
+      "description": "Controlla le foglie gialle, calcola la luce giornaliera della tua lampada e scopri quando trasferire in vaso una talea di pothos che ha radicato in acqua.",
+      "image": "/assets/brand/share/it-tools.png"
+    },
+    {
+      "path": "/it/tools/grow-light-calculator/",
+      "lang": "it",
+      "title": "Calcolatore DLI per lampade da coltivazione",
+      "description": "Inserisci la PPFD all’altezza delle foglie e le ore di accensione della lampada. Calcola l’integrale di luce giornaliero (DLI) e confronta diversi orari.",
+      "image": "/assets/brand/share/it-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/it/tools/pothos-propagation-checker/",
+      "lang": "it",
+      "title": "Controllo delle radici della talea di pothos",
+      "description": "Controlla il nodo e la lunghezza delle radici della tua talea di pothos in acqua. Scopri se aspettare, prendere una nuova talea o trasferirla in vaso.",
+      "image": "/assets/brand/share/it-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/it/tools/yellow-leaf-checker/",
+      "lang": "it",
+      "title": "Controllo delle foglie gialle",
+      "description": "Indica quali foglie ingialliscono e com’è il terriccio vicino alle radici. Scopri cosa controllare prima di cambiare la cura della tua pianta.",
+      "image": "/assets/brand/share/it-tools--yellow-leaf-checker.png"
+    },
+    {
       "path": "/ja/",
       "lang": "ja",
       "title": "植物のお世話を、ひとつのアプリで。",
@@ -2449,6 +2561,34 @@
       "image": "/assets/brand/share/ja-support.png"
     },
     {
+      "path": "/ja/tools/",
+      "lang": "ja",
+      "title": "観葉植物のお手入れツール",
+      "description": "黄色くなった葉を調べる、育成ライトが1日に届ける光の量を計算する、水挿しのポトスを土に植える時期を見極める。鉢のそばで使える3つの無料ツールです。",
+      "image": "/assets/brand/share/ja-tools.png"
+    },
+    {
+      "path": "/ja/tools/grow-light-calculator/",
+      "lang": "ja",
+      "title": "植物育成ライトのDLI計算",
+      "description": "葉の高さで測った光の強さ（PPFD）と1日の点灯時間から、育成ライトの日積算光量（DLI）を計算できます。タイマーの設定を変えて比べてみましょう。",
+      "image": "/assets/brand/share/ja-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/ja/tools/pothos-propagation-checker/",
+      "lang": "ja",
+      "title": "ポトスの水挿し発根チェック",
+      "description": "水挿しにしたポトスの茎の節と根の長さを見て、土に植えるタイミングを確認します。まだ待つか、新しく挿し穂を取るかの目安も分かります。",
+      "image": "/assets/brand/share/ja-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/ja/tools/yellow-leaf-checker/",
+      "lang": "ja",
+      "title": "観葉植物の黄葉チェック",
+      "description": "どの葉が先に黄色くなりましたか。葉の様子と根の周りの土の湿り具合を選ぶと、お手入れを変える前に何を確かめるとよいかが分かります。",
+      "image": "/assets/brand/share/ja-tools--yellow-leaf-checker.png"
+    },
+    {
       "path": "/ko/",
       "lang": "ko",
       "title": "식물 관리를 하나의 앱에서.",
@@ -2867,6 +3007,34 @@
       "title": "식물을 돌보는 데 필요한 작은 도움.",
       "description": "언어, 식물 기록 저장 위치, 계정 삭제, 알림, 사진 식별과 구매 등 Lilora에 관한 자주 묻는 질문에 답합니다.",
       "image": "/assets/brand/share/ko-support.png"
+    },
+    {
+      "path": "/ko/tools/",
+      "lang": "ko",
+      "title": "무료 실내 식물 관리 도구",
+      "description": "노랗게 변한 잎을 살펴보고 식물등이 하루에 공급하는 빛의 양을 계산해 보세요. 물꽂이한 스킨답서스를 화분에 옮겨도 되는지도 확인할 수 있어요.",
+      "image": "/assets/brand/share/ko-tools.png"
+    },
+    {
+      "path": "/ko/tools/grow-light-calculator/",
+      "lang": "ko",
+      "title": "식물등 일일광적산량 계산기",
+      "description": "잎 높이에서 측정한 광합성광양자속밀도(PPFD)와 하루 점등 시간을 입력하세요. 식물등의 일일광적산량(DLI)을 계산하고 타이머 설정을 비교할 수 있어요.",
+      "image": "/assets/brand/share/ko-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/ko/tools/pothos-propagation-checker/",
+      "lang": "ko",
+      "title": "스킨답서스 물꽂이 뿌리 확인",
+      "description": "물꽂이한 스킨답서스의 마디와 뿌리 길이를 살펴보세요. 더 기다릴지, 새 줄기를 잘라 다시 시작할지, 작은 화분에 옮길지 판단하는 데 도움이 돼요.",
+      "image": "/assets/brand/share/ko-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/ko/tools/yellow-leaf-checker/",
+      "lang": "ko",
+      "title": "노란 잎 상태 확인",
+      "description": "먼저 노랗게 변한 잎과 뿌리 주변 흙의 수분 상태를 골라 보세요. 물주기나 관리 방법을 바꾸기 전에 무엇을 먼저 살펴볼지 알 수 있어요.",
+      "image": "/assets/brand/share/ko-tools--yellow-leaf-checker.png"
     },
     {
       "path": "/legal/",
@@ -3415,11 +3583,67 @@
       "image": "/assets/brand/share/pt-support.png"
     },
     {
+      "path": "/pt/tools/",
+      "lang": "pt",
+      "title": "Ferramentas grátis para cuidar das plantas",
+      "description": "Confira folhas amarelas, calcule a luz diária da sua lâmpada de cultivo e descubra quando a muda de jiboia enraizada na água pode ir para o vaso.",
+      "image": "/assets/brand/share/pt-tools.png"
+    },
+    {
+      "path": "/pt/tools/grow-light-calculator/",
+      "lang": "pt",
+      "title": "Calculadora de DLI para luz de cultivo",
+      "description": "Informe a PPFD na altura das folhas e as horas de uso da lâmpada. Calcule a integral de luz diária (DLI) e compare diferentes ajustes do temporizador.",
+      "image": "/assets/brand/share/pt-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/pt/tools/pothos-propagation-checker/",
+      "lang": "pt",
+      "title": "Verificador de raízes da muda de jiboia",
+      "description": "Observe o nó do caule e o comprimento das raízes da muda de jiboia na água. Veja se é hora de esperar, tirar outra estaca ou plantar em um vaso.",
+      "image": "/assets/brand/share/pt-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/pt/tools/yellow-leaf-checker/",
+      "lang": "pt",
+      "title": "Verificador de folhas amarelas",
+      "description": "Observe quais folhas estão ficando amarelas e sinta a umidade perto das raízes. Veja o que conferir antes de mudar os cuidados com sua planta de interior.",
+      "image": "/assets/brand/share/pt-tools--yellow-leaf-checker.png"
+    },
+    {
       "path": "/support/",
       "lang": "en",
       "title": "A little help for your garden.",
       "description": "Answers to common Lilora questions about language, where plants are stored, deleting an account, reminders, identification and purchases.",
       "image": "/assets/brand/share/en-support.png"
+    },
+    {
+      "path": "/tools/",
+      "lang": "en",
+      "title": "Free houseplant care tools",
+      "description": "Check yellow leaves, calculate the daily light from your grow lamp, or find out when a pothos cutting is ready for soil. Use all three tools for free.",
+      "image": "/assets/brand/share/en-tools.png"
+    },
+    {
+      "path": "/tools/grow-light-calculator/",
+      "lang": "en",
+      "title": "Grow light DLI calculator",
+      "description": "Enter the PPFD at leaf height and the hours your grow light runs each day. Calculate its daily light integral (DLI) and compare different timer settings.",
+      "image": "/assets/brand/share/en-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/tools/pothos-propagation-checker/",
+      "lang": "en",
+      "title": "Pothos cutting root check",
+      "description": "Look at the stem node and the length of the roots on your pothos cutting in water. See whether to wait, take a fresh cutting or move it into potting mix.",
+      "image": "/assets/brand/share/en-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/tools/yellow-leaf-checker/",
+      "lang": "en",
+      "title": "Yellow leaf checker",
+      "description": "Which leaves turned yellow first? Compare their pattern with the moisture around the roots to decide what to check before you change your plant’s care.",
+      "image": "/assets/brand/share/en-tools--yellow-leaf-checker.png"
     },
     {
       "path": "/tr/",
@@ -3842,6 +4066,34 @@
       "image": "/assets/brand/share/tr-support.png"
     },
     {
+      "path": "/tr/tools/",
+      "lang": "tr",
+      "title": "Ücretsiz bitki bakım araçları",
+      "description": "Sararan yaprakları kontrol et, bitki lambanın günlük ışık miktarını hesapla veya salon sarmaşığı çeliğini saksıya alma zamanını öğren. Üç araç da ücretsiz.",
+      "image": "/assets/brand/share/tr-tools.png"
+    },
+    {
+      "path": "/tr/tools/grow-light-calculator/",
+      "lang": "tr",
+      "title": "Bitki lambası ışık hesaplayıcısı",
+      "description": "Yaprak hizasındaki ışık şiddetini (PPFD) ve lambanın günlük çalışma süresini gir. Günlük ışık integralini (DLI) hesapla, farklı süreleri karşılaştır.",
+      "image": "/assets/brand/share/tr-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/tr/tools/pothos-propagation-checker/",
+      "lang": "tr",
+      "title": "Salon sarmaşığı çeliği kontrolü",
+      "description": "Suda köklendirdiğin salon sarmaşığı çeliğinin boğumuna ve kök uzunluğuna bak. Beklemek, yeni bir çelik almak veya saksıya geçirmek için ipuçları al.",
+      "image": "/assets/brand/share/tr-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/tr/tools/yellow-leaf-checker/",
+      "lang": "tr",
+      "title": "Sararan yaprak kontrolü",
+      "description": "Hangi yapraklar önce sarardı? Yaprakların durumunu ve kök çevresindeki nemi seç, bitkinin bakımını değiştirmeden önce neyi kontrol edeceğini öğren.",
+      "image": "/assets/brand/share/tr-tools--yellow-leaf-checker.png"
+    },
+    {
       "path": "/zh-hant/",
       "lang": "zh-Hant",
       "title": "植物照護，一個 App 就能記錄。",
@@ -4260,6 +4512,34 @@
       "title": "為您的綠意生活提供一點協助。",
       "description": "解答 Lilora 常見問題，包括切換語言、植物資料儲存位置、刪除帳號、提醒、照片辨識與購買，並提供聯絡支援的方式。",
       "image": "/assets/brand/share/zh-Hant-support.png"
+    },
+    {
+      "path": "/zh-hant/tools/",
+      "lang": "zh-Hant",
+      "title": "免費室內植物照護工具",
+      "description": "檢查室內植物的黃葉、計算植物燈每天提供的光量，也能看看水耕黃金葛的根系，判斷是否適合移入盆土。三款工具都可免費使用。",
+      "image": "/assets/brand/share/zh-Hant-tools.png"
+    },
+    {
+      "path": "/zh-hant/tools/grow-light-calculator/",
+      "lang": "zh-Hant",
+      "title": "植物燈每日光積量計算器",
+      "description": "輸入葉片高度的光合光子通量密度（PPFD）與每天開燈時數，計算植物燈的每日光積量（DLI），比較不同定時設定帶來的光量。",
+      "image": "/assets/brand/share/zh-Hant-tools--grow-light-calculator.png"
+    },
+    {
+      "path": "/zh-hant/tools/pothos-propagation-checker/",
+      "lang": "zh-Hant",
+      "title": "黃金葛水插根系檢查",
+      "description": "看看黃金葛水插枝條的莖節與新根長度，判斷是繼續在水中養根、重新剪一段健康枝條，還是已經可以種進有排水孔的小盆。",
+      "image": "/assets/brand/share/zh-Hant-tools--pothos-propagation-checker.png"
+    },
+    {
+      "path": "/zh-hant/tools/yellow-leaf-checker/",
+      "lang": "zh-Hant",
+      "title": "植物黃葉檢查工具",
+      "description": "先找出哪些葉子變黃，再摸摸根部附近的介質。選擇葉片與盆土的狀況，看看在調整澆水或改變照護方式前，該從哪裡開始檢查。",
+      "image": "/assets/brand/share/zh-Hant-tools--yellow-leaf-checker.png"
     }
   ]
 }
