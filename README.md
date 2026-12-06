@@ -222,8 +222,10 @@ Checked by `scripts/seo.test.mjs` (part of `npm test`) and `scripts/a11y-check.c
 - `sitemap.xml` indexes one `sitemap-<code>.xml` for each of the ten registry
   entries, including `sitemap-en.xml` for English root pages and
   `sitemap-zh-Hant.xml` for `/zh-hant/` pages. Each URL carries its alternates,
-  image entries and a `lastmod` from the last git commit that
-  touched its sources (files changed but not yet committed use the commit day).
+  image entries and a `lastmod` from the latest change to the published HTML,
+  its listed images or its page-specific assets. Related-card edits count on
+  each page that displays them. Shallow CI checkouts reuse committed dates for
+  unchanged pages.
   `robots.txt` points at the index.
 - Structured data is limited to `Organization`, `WebSite` (home, no SearchAction),
   `Article`/`BlogPosting` (guides, posts, comparisons, plant profiles; author is the
@@ -325,7 +327,10 @@ unrelated cookies. All ten website privacy pages document actual behavior; mobil
 
 Basic consent permits analytics storage only after opt-in and denies ad storage,
 ad user data and ad personalization. Google signals and ad personalization are
-disabled. URLs omit queries/fragments and referrer text is blank. Manual pageviews
+disabled. URLs omit queries/fragments and referrer text is blank. After opt-in, a
+single exact `utm_source=chatgpt.com` marker sets the GA4 session source/medium to
+`chatgpt.com / referral`. Recognized weekly social links keep their campaign.
+Manual pageviews
 are emitted once per static navigation. Information CTAs use `app_info_click`;
 `app_store_click` is reserved for a verified App Store destination, and neither
 claims an installation. Cookie lifetime is configured to 180 days without renewal

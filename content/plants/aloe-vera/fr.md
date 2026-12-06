@@ -12,7 +12,7 @@ Le [guide de la lumière](/fr/guides/indoor-plant-light-guide/) aide à trouver 
 
 Laissez le substrat sécher complètement entre deux arrosages et arrosez moins souvent en hiver ; la RHS dit presque pas. Vérifiez jusqu’au fond du pot avec une pique en bois, ou soulevez le pot : sec, il est nettement plus léger. Arrosez alors abondamment et laissez tout l’excédent s’écouler. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Des feuilles fermes et charnues indiquent en général que la plante a des réserves. Le [guide de l’arrosage](/fr/guides/watering-houseplants/) explique comment vérifier l’humidité.
+Si la surface paraît sèche mais que de la terre humide du fond reste collée à la baguette, attendez. Le guide [quand arroser un aloe vera en pot](/fr/guides/watering-aloe-vera-in-pots/) montre comment vérifier la motte et repérer un pot qui sèche mal.
 
 ## Terreau et pot
 

@@ -20,7 +20,7 @@ Toca el sustrato por debajo de la superficie. Saca la maceta interior y mira si 
 
 Si el sustrato está realmente seco para lo que necesita la especie, corrige el riego y deja escurrir. Si está empapado, vacía el agua estancada, revisa el drenaje y deja de regar sin necesidad. No intentes compensarlo poniendo al sol fuerte una planta de sombra.
 
-Si el sustrato sigue mojado y las hojas empeoran, conviene revisar las raíces. Saca con cuidado un cepellón manejable. Unas raíces oscuras y blandas son una señal de alarma; la firmeza y el estado dicen más que el color solo. Una pudrición grave necesita ayuda específica para esa planta. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Si el sustrato sigue mojado y las hojas empeoran, conviene revisar las raíces. Saca con cuidado un cepellón manejable. Unas raíces oscuras y blandas son una señal de alarma; la firmeza y el estado dicen más que el color solo. Una pudrición grave necesita ayuda específica para esa planta. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Reconstruye los cambios de luz y temperatura
 
@@ -28,9 +28,9 @@ Si el sustrato sigue mojado y las hojas empeoran, conviene revisar las raíces. 
 
 Anota un único cambio pensado: «La aparté de la salida de calefacción; misma orientación de ventana». Eso es más fácil de interpretar que moverla de habitación mientras cambias también el riego y el abono.
 
-## Revisa el envés de las hojas y las uniones del tallo
+## ¿Qué significan los puntos amarillos en las hojas?
 
-Busca telarañas finas, grupos de insectos, algo parecido al algodón o pequeños bultos. Fotografía las señales raras y busca una identificación antes de tratar. Una hoja amarilla por sí sola no identifica una plaga. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Mira el envés de la hoja, sobre todo junto a los nervios. Un punteado pálido acompañado de telarañas finas puede indicar ácaros. Si apareció una mancha grande y descolorida en el lado que mira a la ventana después de mover la planta, comprueba si ahora recibe sol directo. Fotografía ambas caras y compara las señales con la [guía de plagas de interior](/es/guides/houseplant-pests/) antes de tratarla. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Aparta una planta con posibles plagas o un deterioro sin explicar mientras lo investigas, teniendo en cuenta sus necesidades de luz y temperatura. [RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

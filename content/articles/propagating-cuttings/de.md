@@ -62,7 +62,7 @@ Je nach Pflanze, Licht und Wärme von ein paar Wochen bis über einen Monat. Ged
 
 ### Kann ich ein einzelnes Blatt einer Efeutute oder Monstera bewurzeln?
 
-Ein Blatt ohne Knoten bildet in der Regel keine neue Pflanze. Nimm einen Knoten mit.
+Ein Blatt ohne Knoten bildet in der Regel keine neue Pflanze. Nimm einen Knoten mit. Die [Anleitung für Efeututen-Stecklinge im Wasser](/de/guides/pothos-cuttings-in-water/) zeigt dir, wo der Knoten am Trieb sitzt und welcher Teil ins Glas gehört.
 
 ### Warum ist mein Steckling verfault?
 

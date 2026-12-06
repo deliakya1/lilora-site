@@ -12,7 +12,7 @@ Der [Lichtratgeber](/de/guides/indoor-plant-light-guide/) hilft dir, den hellste
 
 Lass das Substrat zwischen den Wassergaben vollständig austrocknen und gieß im Winter seltener; die RHS sagt, kaum. Prüf mit einem Holzspieß bis zum Topfboden oder heb den Topf an: Ein trockener Aloetopf ist deutlich leicht. Dann durchdringend gießen und alles ablaufen lassen. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Feste, pralle Blätter bedeuten meist, dass die Pflanze Reserven hat. Der [Gießratgeber](/de/guides/watering-houseplants/) erklärt die Feuchteprüfung.
+Wirkt die Oberfläche trocken, aber am Holzstäbchen haftet unten noch feuchte Erde, warte mit dem Gießen. Im Ratgeber zum [Gießen einer Aloe vera im Topf](/de/guides/watering-aloe-vera-in-pots/) erfährst du, wie du den Wurzelballen prüfst und anhaltende Nässe erkennst.
 
 ## Substrat und Topf
 

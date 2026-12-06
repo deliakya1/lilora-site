@@ -20,7 +20,7 @@ Sinta o substrato abaixo da superfície. Levante o vaso interno e veja se há á
 
 Se o substrato estiver mesmo seco para o que a espécie precisa, corrija a rega e deixe escorrer. Se estiver encharcado, tire a água parada, confira a drenagem e suspenda regas desnecessárias. Não tente compensar colocando uma planta de sombra no sol forte.
 
-Se o substrato continua molhado e as folhas pioram, vale olhar as raízes. Tire com cuidado um torrão de tamanho manejável. Raízes escuras e moles são um alerta; firmeza e estado dizem mais que a cor sozinha. Podridão grave exige ajuda específica para a planta. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Se o substrato continua molhado e as folhas pioram, vale olhar as raízes. Tire com cuidado um torrão de tamanho manejável. Raízes escuras e moles são um alerta; firmeza e estado dizem mais que a cor sozinha. Podridão grave exige ajuda específica para a planta. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Reconstrua as mudanças de luz e temperatura
 
@@ -28,9 +28,9 @@ A planta foi para uma janela mais ensolarada? O aquecimento ou o ar-condicionado
 
 Registre uma mudança pensada: "Afastei da saída de aquecimento; mantive a mesma janela." Isso é mais fácil de interpretar do que mudar a planta de cômodo enquanto também muda a água e o adubo.
 
-## Examine o verso das folhas e as junções do caule
+## O que indicam os pontinhos amarelos nas folhas?
 
-Procure teias finas, grupos de insetos, algo parecido com algodão ou pequenas saliências. Fotografe sinais estranhos e busque identificação antes de tratar. Uma folha amarela sozinha não identifica uma praga. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Olhe o verso da folha, principalmente ao longo das nervuras. Pontinhos claros acompanhados de teias finas podem indicar ácaros. Se uma mancha maior e desbotada apareceu no lado voltado para a janela depois da mudança de lugar, confira se a planta passou a receber sol direto. Fotografe os dois lados da folha e compare os sinais com o [guia de pragas das plantas de interior](/pt/guides/houseplant-pests/) antes de tratar. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Separe uma planta com suspeita de praga ou piora sem explicação enquanto investiga, respeitando as necessidades de luz e temperatura dela. [RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

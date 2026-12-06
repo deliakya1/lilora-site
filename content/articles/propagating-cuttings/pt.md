@@ -62,7 +62,7 @@ Depende da planta, da luz e do calor: de algumas semanas a mais de um mês. Paci
 
 ### Posso enraizar uma folha solta de jiboia ou costela-de-adão?
 
-Uma folha sem nó normalmente não vira planta nova. Inclua um nó.
+Uma folha sem nó normalmente não vira planta nova. Inclua um nó. O [guia para enraizar jiboia na água](/pt/guides/pothos-cuttings-in-water/) mostra onde fica o nó no ramo e qual parte colocar no copo.
 
 ### Por que minha estaca apodreceu?
 

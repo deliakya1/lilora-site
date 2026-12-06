@@ -20,7 +20,7 @@ Touchez le terreau sous la surface. Soulevez le pot intérieur et regardez s’i
 
 Si le terreau est vraiment sec par rapport aux besoins de l’espèce, corrigez l’arrosage et laissez égoutter. S’il est détrempé, videz l’eau stagnante, vérifiez le drainage et suspendez les arrosages inutiles. Ne compensez pas en mettant une plante d’ombre en plein soleil.
 
-Si le terreau reste mouillé et que le feuillage décline, examinez les racines. Sortez doucement une motte maniable. Des racines sombres et ramollies sont un signal d’alerte ; la fermeté et l’état en disent plus que la couleur seule. Une pourriture sévère demande une aide adaptée à la plante. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Si le terreau reste mouillé et que le feuillage décline, examinez les racines. Sortez doucement une motte maniable. Des racines sombres et ramollies sont un signal d’alerte ; la fermeté et l’état en disent plus que la couleur seule. Une pourriture sévère demande une aide adaptée à la plante. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Retracez les changements de lumière et de température
 
@@ -28,9 +28,9 @@ La plante a-t-elle été déplacée vers une fenêtre plus ensoleillée ? Le cha
 
 Notez un seul changement réfléchi : « Éloignée de la bouche de chauffage ; même exposition. » C’est plus facile à interpréter que de changer la plante de pièce tout en modifiant l’arrosage et l’engrais.
 
-## Inspectez le revers des feuilles et les nœuds
+## Que signifient les petites taches jaunes sur les feuilles ?
 
-Cherchez de fines toiles, des groupes d’insectes, une matière cotonneuse ou de petites bosses. Photographiez les signes inhabituels et faites-les identifier avant de traiter. Une feuille jaune seule n’identifie pas un ravageur. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Retournez la feuille et regardez le long des nervures. De très petits points pâles accompagnés de fines toiles peuvent signaler des tétranyques. Si une large zone décolorée apparaît côté vitre après un déplacement vers une fenêtre plus ensoleillée, vérifiez l’exposition au soleil direct. Photographiez les deux faces et comparez les indices au [guide des ravageurs des plantes d’intérieur](/fr/guides/houseplant-pests/) avant de traiter. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Isolez une plante suspecte de ravageurs ou au déclin inexpliqué pendant vos recherches, en respectant ses besoins de lumière et de température. [RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

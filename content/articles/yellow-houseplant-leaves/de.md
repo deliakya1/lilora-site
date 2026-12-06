@@ -20,7 +20,7 @@ Fühl das Substrat unter der Oberfläche. Heb den Innentopf an und schau, ob Was
 
 Ist das Substrat für die Ansprüche der Art wirklich trocken, korrigier das Gießen und lass den Topf abtropfen. Ist es durchnässt, gieß stehendes Wasser ab, prüf den Abzug und setz unnötiges Gießen aus. Stell eine Schattenpflanze nicht zum Ausgleich in pralle Sonne.
 
-Bleibt das Substrat nass und das Laub wird schlechter, lohnt sich ein Blick auf die Wurzeln. Zieh einen handlichen Wurzelballen vorsichtig heraus. Dunkle, weiche Wurzeln sind ein Warnzeichen; Festigkeit und Zustand sagen mehr als die Farbe allein. Starke Fäulnis braucht Hilfe, die zur Pflanze passt. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Bleibt das Substrat nass und das Laub wird schlechter, lohnt sich ein Blick auf die Wurzeln. Zieh einen handlichen Wurzelballen vorsichtig heraus. Dunkle, weiche Wurzeln sind ein Warnzeichen; Festigkeit und Zustand sagen mehr als die Farbe allein. Starke Fäulnis braucht Hilfe, die zur Pflanze passt. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Licht- und Temperaturänderungen nachvollziehen
 
@@ -28,9 +28,9 @@ Kam die Pflanze an ein sonnigeres Fenster? Läuft die Heizung oder Klimaanlage w
 
 Notier eine überlegte Änderung: „Vom Heizungsauslass weggerückt; ähnliche Fensterlage.“ Das lässt sich leichter deuten, als die Pflanze von Raum zu Raum zu tragen und gleichzeitig Wasser und Dünger zu ändern.
 
-## Blattunterseiten und Triebansätze ansehen
+## Was bedeuten gelbe Flecken auf den Blättern?
 
-Such nach feinen Gespinsten, Insektengruppen, watteartigem Belag oder kleinen Höckern. Fotografier ungewöhnliche Anzeichen und lass sie bestimmen, bevor du behandelst. Ein gelbes Blatt allein verrät keinen Schädling. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Schau auf die Blattunterseite, besonders entlang der Blattadern. Viele helle Pünktchen zusammen mit feinen Gespinsten können auf Spinnmilben hindeuten. Ist nach dem Umstellen an ein sonnigeres Fenster auf der Fensterseite ein größerer ausgebleichter Fleck entstanden, prüfe die direkte Sonneneinstrahlung. Fotografiere beide Blattseiten und vergleiche die Spuren mit dem [Ratgeber für Schädlinge an Zimmerpflanzen](/de/guides/houseplant-pests/), bevor du die Pflanze behandelst. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Stell eine Pflanze mit Verdacht auf Schädlinge oder unerklärlichem Verfall beiseite, solange du der Sache nachgehst, und achte dabei auf ihren Licht- und Temperaturbedarf. [RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

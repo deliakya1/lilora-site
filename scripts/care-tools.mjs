@@ -127,7 +127,7 @@ export function renderCareTools(render, breadcrumbs, articles) {
         lang, path, title: entry.title, description: entry.description, images: [origin + pageImage],
         alternates: Object.fromEntries(languages.map(l => [l, pathFor(l, key)])),
         schema: [entity, breadcrumbs([[t.home, prefix(lang)], [c.hub.title, pathFor(lang)], ...(key ? [[entry.title, path]] : [])])],
-        sources: [`pages/tools/${lang}.json`, "scripts/care-tools.mjs", "scripts/field-images.mjs", "assets/care-tools.css", "content/field-images.json", pageImage.slice(1), ...(key ? ["assets/care-tools.js"] : [])],
+        assets: ["assets/care-tools.css", ...(key ? ["assets/care-tools.js"] : [])],
         stylesheet: "/assets/care-tools.css", showMobileDownload: false,
         body: key ? toolDetail(lang, key, articles) : toolHub(lang),
       });

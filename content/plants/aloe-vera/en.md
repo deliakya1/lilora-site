@@ -12,7 +12,7 @@ The [indoor light guide](/guides/indoor-plant-light-guide/) helps you find the b
 
 Allow the mix to dry completely between waterings, and water less often in winter; the RHS says hardly at all. Check down to the bottom of the pot with a wooden skewer, or lift the pot: a dry aloe pot is noticeably light. Then water thoroughly and let all the excess drain. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Firm, plump leaves usually mean the plant has reserves. The [watering guide](/guides/watering-houseplants/) explains moisture checks.
+If the surface looks dry but damp mix still clings to a skewer near the bottom, wait. See [when to water a potted aloe](/guides/watering-aloe-vera-in-pots/) for a way to check the root ball and recognise a pot that stays wet.
 
 ## Potting mix and pot
 

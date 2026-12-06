@@ -12,7 +12,7 @@ La [guía de luz](/es/guides/indoor-plant-light-guide/) te ayuda a encontrar el 
 
 Deja que el sustrato se seque por completo entre riegos y riega menos en invierno; la RHS dice que casi nada. Comprueba hasta el fondo con un palillo de madera o levanta la maceta: seca pesa claramente menos. Entonces riega a fondo y deja escurrir todo el sobrante. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Unas hojas firmes y gruesas suelen indicar que tiene reservas. La [guía de riego](/es/guides/watering-houseplants/) explica cómo comprobar la humedad.
+Si la superficie parece seca pero al sacar el palillo aún lleva tierra húmeda del fondo, espera. La guía sobre [cuándo regar un aloe vera en maceta](/es/guides/watering-aloe-vera-in-pots/) explica cómo comprobar el cepellón y qué revisar si la maceta tarda en secarse.
 
 ## Sustrato y maceta
 

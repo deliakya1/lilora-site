@@ -3,7 +3,7 @@
   "type": "guide",
   "category": "problems",
   "published": "2026-10-16",
-  "reviewed": "2026-10-16",
+  "reviewed": "2026-12-06",
   "sources": [
     {
       "name": "RHS: leaf damage",
@@ -15,7 +15,7 @@
     },
     {
       "name": "University of Maryland Extension",
-      "url": "https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems"
+      "url": "https://extension.umd.edu/resource/diagnose-indoor-plant-problems"
     },
     {
       "name": "Iowa State University Extension",
@@ -37,39 +37,39 @@
     "ficus-lyrata"
   ],
   "en": {
-    "description": "Check the leaf pattern, root-zone moisture, light, temperature and pests before you change the care of a houseplant with yellowing leaves."
+    "description": "One older leaf turning yellow, fine yellow spots and a plant yellowing in wet soil call for different checks. Learn what to look for before you water."
   },
   "tr": {
-    "description": "Sararan yapraklarda bakımını değiştirmeden önce yaprak desenini, kök nemini, ışığı, sıcaklığı ve zararlı belirtilerini kontrol et.",
+    "description": "Tek bir alt yaprağın sararması, yaprakta ince sarı benekler ve ıslak toprakta yaygın sararma farklı ipuçları verir. Sulamadan önce neye bakacağını öğren.",
     "seoTitle": "Sararan yapraklar: önce neleri kontrol etmeli?"
   },
   "es": {
-    "description": "Revisa el patrón de las hojas, la humedad de las raíces, la luz, la temperatura y las plagas antes de cambiar los cuidados de una planta que amarillea.",
+    "description": "Una hoja vieja amarilla, puntos claros en el follaje o varias hojas amarillas con tierra húmeda dan pistas distintas. Aprende qué mirar antes de regar.",
     "seoTitle": "Hojas amarillas: qué comprobar antes de actuar"
   },
   "de": {
-    "description": "Prüf Blattmuster, Feuchte im Wurzelbereich, Licht, Temperatur und Schädlinge, bevor du die Pflege einer vergilbenden Zimmerpflanze änderst.",
+    "description": "Ein gelbes Unterblatt, helle Sprenkel oder mehrere gelbe Blätter bei nasser Erde haben unterschiedliche Ursachen. So prüfst du die Spuren vor dem Gießen.",
     "seoTitle": "Gelbe Blätter an Zimmerpflanzen: was du zuerst prüfst"
   },
   "pt": {
-    "description": "Confira o padrão das folhas, a umidade nas raízes, a luz, a temperatura e as pragas antes de mudar os cuidados de uma planta amarelando.",
+    "description": "Uma folha velha amarela, pontinhos claros e várias folhas amarelas em terra úmida pedem verificações diferentes. Veja o que observar antes de regar.",
     "seoTitle": "Folhas amarelas: o que conferir antes de agir"
   },
   "fr": {
-    "description": "Vérifiez l’aspect des feuilles, l’humidité des racines, la lumière, la température et les ravageurs avant de modifier l’entretien d’une plante qui jaunit.",
+    "description": "Une vieille feuille jaune, des points pâles ou plusieurs feuilles jaunes en terre humide donnent des indices différents. Que vérifier avant d’arroser ?",
     "seoTitle": "Feuilles jaunes : que vérifier avant d’agir"
   },
   "ja": {
-    "description": "観葉植物の葉が黄色くなったら、管理を変える前に、変色のパターン、根の周りの水分、光、温度、害虫を確認しましょう。"
+    "description": "古い下葉が一枚だけ黄ばむ場合、細かな斑点が出る場合、土が湿ったまま何枚も黄ばむ場合では、見るところが違います。水やり前に確かめるポイントを紹介します。"
   },
   "ko": {
-    "description": "잎이 노래지는 실내식물의 관리 방법을 바꾸기 전에 변색 패턴, 뿌리 주변 수분, 빛, 온도, 해충을 차례로 확인하세요."
+    "description": "오래된 아랫잎 하나가 노래질 때, 잎에 작은 반점이 생길 때, 흙이 젖은 채 여러 잎이 누렇게 변할 때는 살펴볼 곳이 다릅니다. 물을 주기 전에 확인해 보세요."
   },
   "it": {
-    "description": "Prima di agire sulle foglie gialle, osserva quali cambiano e controlla acqua, radici, luce e parassiti. Una guida per distinguere i diversi indizi."
+    "description": "Una foglia vecchia che ingiallisce, puntini chiari o più foglie gialle con terriccio bagnato danno indizi diversi. Cosa osservare prima di annaffiare."
   },
   "zh-Hant": {
-    "description": "黃葉不只一種原因。記錄受影響葉片與近期變化，檢查介質、根、光溫和害蟲，再決定是否調整澆水或照護。"
+    "description": "一片老葉變黃、葉面出現淡色小點，或盆土潮濕時多片葉子發黃，各有不同的檢查重點。澆水前先看看葉背、根部附近的濕度和光照。"
   },
   "fieldImage": "yellow-leaf"
 }

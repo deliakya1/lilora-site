@@ -12,7 +12,7 @@
 
 물주기 사이에 흙을 완전히 말리고 겨울에는 횟수를 줄이세요. RHS는 겨울에는 거의 물을 주지 않는다고 설명합니다. 나무 꼬치로 화분 바닥까지 확인하거나 화분을 들어 보세요. 마른 알로에 화분은 눈에 띄게 가볍습니다. 물을 줄 때는 충분히 주고 남는 물을 모두 빼세요. [NC 주립대 익스텐션](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-잎이 단단하고 통통하면 대개 저장된 수분이 있다는 뜻입니다. [물주기 안내](/ko/guides/watering-houseplants/)에서 수분 확인법을 설명합니다.
+겉흙이 말라 보여도 화분 바닥 가까이에 넣었던 나무 꼬치에 젖은 흙이 묻어나면 기다리세요. [화분에 심은 알로에 베라의 물 주는 시기](/ko/guides/watering-aloe-vera-in-pots/)에서 뿌리 주변 흙이 말랐는지 확인하는 법과 화분이 오래 젖어 있을 때 살펴볼 점을 안내합니다.
 
 ## 배양토와 화분
 

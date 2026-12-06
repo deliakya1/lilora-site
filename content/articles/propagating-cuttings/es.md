@@ -62,7 +62,7 @@ Depende de la planta, la luz y el calor: desde un par de semanas hasta más de u
 
 ### ¿Puedo enraizar una sola hoja de potos o de costilla de Adán?
 
-Una hoja sin nudo normalmente no da una planta nueva. Incluye un nudo.
+Una hoja sin nudo normalmente no da una planta nueva. Incluye un nudo. La [guía para enraizar potos en agua](/es/guides/pothos-cuttings-in-water/) muestra dónde encontrar el nudo en el tallo y qué parte poner en el vaso.
 
 ### ¿Por qué se me pudrió el esqueje?
 

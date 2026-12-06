@@ -12,7 +12,7 @@ En aydınlık yeri bulmak için [ışık rehberine](/tr/guides/indoor-plant-ligh
 
 Sulamalar arasında harcın tamamen kurumasını bekle, kışın daha seyrek sula; RHS kışın neredeyse hiç sulamamayı söylüyor. Tahta bir şişle saksının dibine kadar kontrol et ya da saksıyı kaldır: kurumuş bir aloe saksısı belirgin şekilde hafiftir. Sonra iyice sula ve fazla suyun tamamen akmasını bekle. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Sert ve dolgun yapraklar genellikle bitkinin yedeği olduğunu gösterir. Nem kontrolünü [sulama rehberi](/tr/guides/watering-houseplants/) anlatıyor.
+Yüzey kuru görünse bile çubuğun ucuna saksının dibinden nemli harç yapışıyorsa bekle. [Saksıda aloe vera ne zaman sulanır?](/tr/guides/watering-aloe-vera-in-pots/) rehberinde kök çevresini nasıl kontrol edeceğini ve saksı uzun süre ıslak kaldığında neye bakacağını görebilirsin.
 
 ## Harç ve saksı
 

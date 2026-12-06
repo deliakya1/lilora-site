@@ -12,7 +12,7 @@ La [guida alla luce interna](/it/guides/indoor-plant-light-guide/) aiuta a trova
 
 Lascia asciugare completamente il substrato e annaffia meno in inverno: la RHS dice quasi per nulla. Controlla fino al fondo con uno stecchino di legno oppure solleva il vaso: quando è asciutto è sensibilmente leggero. Poi bagna a fondo e lascia defluire tutto l’eccesso. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Foglie sode e carnose indicano generalmente riserve d’acqua. La [guida all’annaffiatura](/it/guides/watering-houseplants/) spiega i controlli d’umidità.
+Se la superficie sembra asciutta ma sul bastoncino resta terriccio umido preso dal fondo, aspetta. La guida su [quando annaffiare l’aloe vera in vaso](/it/guides/watering-aloe-vera-in-pots/) spiega come controllare la zolla e riconoscere un vaso che asciuga lentamente.
 
 ## Substrato e vaso
 

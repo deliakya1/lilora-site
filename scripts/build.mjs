@@ -8,7 +8,7 @@ import {
   existsSync,
 } from "node:fs";
 import { dirname } from "node:path";
-import { execFileSync } from "node:child_process";
+import { setSitemapDates } from "./sitemap-dates.mjs";
 import { sharedCareDiagram } from "./shared-care-diagram.mjs";
 import { fieldImage, fieldImagePath, fieldFigure } from "./field-images.mjs";
 import { readingMinutes } from "./reading-time.mjs";
@@ -35,8 +35,8 @@ import {
 import { articleToolLink, renderCareTools } from "./care-tools.mjs";
 import { careHandoverForm, handoverFormTitle } from "./care-handover-form.mjs";
 import { plantFinder, finderCopy, finderPath, finderHubLink } from "./plant-finder.mjs";
-import { lightCheck, lightCheckCopyPath, lightCheckImage, lightCheckTitle } from "./light-check.mjs";
-import { wateringCheck, wateringCheckCopyPath, wateringCheckTitle } from "./watering-check.mjs";
+import { lightCheck, lightCheckImage, lightCheckTitle } from "./light-check.mjs";
+import { wateringCheck, wateringCheckTitle } from "./watering-check.mjs";
 import { wateringReminder, wateringReminderCopy, wateringReminderImage, wateringReminderPath } from "./watering-reminder.mjs";
 const articles = JSON.parse(readFileSync("editorial/articles.json", "utf8"));
 const plants = JSON.parse(readFileSync("editorial/plants.json", "utf8"));
@@ -57,19 +57,6 @@ const plantBrowser = (l) => {
   const plantCard = (p) => `<li class="plant-card" data-tags="${escape((p.tags || []).join(" "))}"><a href="${plantPath(p, l)}"><span class="plant-card-photo"><img src="${p.image}" width="${p.imageWidth}" height="${p.imageHeight}" alt="${escape(p[l].imageAlt || "")}" loading="lazy" decoding="async"></span><span class="plant-card-name">${escape(p[l].title)}</span><em class="plant-card-botanical">${escape(p.botanicalName)}</em>${(p.tags || []).length ? `<span class="plant-card-tags">${p.tags.filter((t) => f.short[t]).map((t) => `<span class="plant-tag plant-tag-${t}">${escape(f.short[t])}</span>`).join("")}</span>` : ""}</a></li>`;
   return `<div class="plant-browser" data-count-template="${escape(f.count)}"><nav class="plant-chips" aria-label="${escape(f.title)}"><a href="#plant-grid" class="plant-chip" data-filter="all" aria-current="true">${escape(f.all)}</a>${groups.map(([id]) => `<a href="#${id}" class="plant-chip" data-filter="${id}">${escape(f.short[id])}</a>`).join("")}</nav>${f.note ? `<p class="plant-note">${f.note}</p>` : ""}<p class="plant-count" aria-live="polite">${count(own.length)}</p><ul class="plant-grid" id="plant-grid">${own.map(plantCard).join("")}</ul>${groups.map(([id, label, list]) => `<section id="${id}" class="plant-filter"><h2>${escape(label)}</h2><ul class="plant-filter-links">${list.map((p) => `<li><a href="${plantPath(p, l)}">${escape(p[l].title)}</a> <em>${escape(p.botanicalName)}</em></li>`).join("")}</ul></section>`).join("")}</div>`;
 };
-// Sitemap lastmod comes from the last commit that touched a page's sources, never
-// the build time. Files changed but not yet committed take today's date, which is
-// the date they will be committed with.
-const today = new Date().toISOString().slice(0, 10);
-const gitDates = new Map();
-for (const block of execFileSync("git", ["log", "--format=@%cs", "--name-only"], { encoding: "utf8" }).split("@").slice(1)) {
-  const [date, ...files] = block.trim().split("\n");
-  for (const file of files) if (file && !gitDates.has(file)) gitDates.set(file, date);
-}
-for (const line of execFileSync("git", ["status", "--porcelain"], { encoding: "utf8" }).split("\n"))
-  if (line.trim()) gitDates.set(line.slice(3).trim(), today);
-const lastmod = (files) =>
-  files.map((f) => gitDates.get(f)).filter(Boolean).sort().at(-1);
 const routes = [];
 const sharePages = [];
 const staticSlugs = readdirSync("pages").filter((p) =>
@@ -96,11 +83,13 @@ const recordShareImage = ({ path, lang, title, description }) =>
   });
 const render = (opts) => {
   recordShareImage(opts);
+  const images = opts.images || [];
+  const imageFiles = images.filter(url => url.startsWith(origin + "/")).map(url => url.slice(origin.length + 1));
   return write(
     opts.path,
     page({ ...opts, plantCount: plants.filter((p) => p[opts.lang]).length }),
     opts.alternates,
-    { lang: opts.lang, lastmod: lastmod(opts.sources || []), images: opts.images || [] },
+    { lang: opts.lang, assets: [...imageFiles, ...(opts.assets || [])], images },
   );
 };
 // Lilora both writes and publishes its content: the author is the same Organization entity.
@@ -121,10 +110,6 @@ const breadcrumbs = (items) => ({
     item: origin + item,
   })),
 });
-const contentSources = (kind, slug, l) => [
-  `content/${kind}/${slug}/meta.json`,
-  `content/${kind}/${slug}/${l}.md`,
-];
 const card = (a, l, kind = "articles", heading = "h2") => {
   const c = a[l];
   return `<article class="story-card" lang="${l === "pt" ? "pt-BR" : l}"><a href="${kind === "plants" ? plantPath(a, l) : articlePath(a, l)}">${a.image ? `<img src="${c.image || a.image}" width="${a.imageWidth || 553}" height="${a.imageHeight || 1200}" alt="${escape(c.imageAlt || "")}" loading="lazy" decoding="async">` : ""}<${heading}>${escape(c.title)}</${heading}></a>${kind === "plants" ? `<p class="card-botanical"><em>${escape(a.botanicalName)}</em></p>` : ""}<p>${escape(c.description)}</p></article>`;
@@ -274,11 +259,10 @@ for (const a of articles)
     const inlineImages = [...(a.inlineImages || [])];
     if (hasLightCheck) inlineImages.push(lightCheckImage);
     const images = [c.image || a.image || coverOf(a), ...inlineImages].filter(Boolean).map(absolute);
-    const sources = [...contentSources("articles", a.slug, l), ...inlineImages.map((image) => image.slice(1))];
-    if (checkLink && !hasWateringCheck) sources.push(`pages/tools/${l}.json`, "scripts/care-tools.mjs");
-    if (a.fieldImage) sources.push(fieldImagePath(a.fieldImage).slice(1), "content/field-images.json");
-    if (hasLightCheck) sources.push("scripts/light-check.mjs", lightCheckCopyPath, "assets/light-check.css", "assets/light-check.js");
-    if (hasWateringCheck) sources.push("scripts/watering-check.mjs", wateringCheckCopyPath, "assets/watering-check.css", "assets/watering-check.js");
+    const assets = [];
+    if (a.fieldImage) assets.push(fieldImagePath(a.fieldImage).slice(1));
+    if (hasLightCheck) assets.push("assets/light-check.css", "assets/light-check.js");
+    if (hasWateringCheck) assets.push("assets/watering-check.css", "assets/watering-check.js");
     const schema = [
       {
         "@context": "https://schema.org",
@@ -308,7 +292,7 @@ for (const a of articles)
       description: c.description,
       alternates: counterparts(a, articlePath),
       schema,
-      sources,
+      assets,
       images: images,
       body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><div class="article-lead"><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p>${checkLink}<p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p></header>${articleFigure(a, l)}</div><div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${hasWateringCheck ? `<li><a href="#watering-check">${escape(wateringCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${hasWateringCheck ? wateringCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${a.sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}<div class="reading-tools">${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</div>${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
         .map((x) => (coverOf(x) ? postCard(x, l) : card(x, l, "articles", "h3")))
@@ -329,7 +313,6 @@ for (const a of plants)
       seoTitle: c.seoTitle,
       description: c.description,
       alternates: counterparts(a, plantPath),
-      sources: contentSources("plants", a.slug, l),
       images: a.image ? [absolute(a.image)] : [],
       schema: [
         {
@@ -367,18 +350,13 @@ for (const l of finderLanguages) {
     title: c.title,
     description: c.description,
     alternates: Object.fromEntries(finderLanguages.map((x) => [x, finderPath(x)])),
-    sources: ["scripts/plant-finder.mjs", "assets/plant-finder.js", ...plants.flatMap((p) => contentSources("plants", p.slug, l))],
+    assets: ["assets/plant-finder.js"],
     schema: [breadcrumbs([[t.home, prefix(l)], [t.plants, prefix(l) + "plants/"], [c.title, path]])],
     images: [absolute(fieldImagePath("low-light-plants"))],
     body: `<div class="wrap document"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}plants/">${t.plants}</a></nav><header class="article-heading field-heading compact-heading"><h1>${escape(c.title)}</h1>${fieldImage("low-light-plants", l, "compact", true)}</header>${plantFinder(l, plants, articles, plantFilters[l])}</div>`,
   });
 }
 renderCareTools(render, breadcrumbs, articles);
-const wateringReminderSources = [
-  "scripts/watering-reminder.mjs",
-  "pages/plant-watering-reminder/copy.json",
-  "assets/watering-reminder.css",
-];
 const wateringReminderAlternates = Object.fromEntries(languages.map((l) => [l, wateringReminderPath(l)]));
 for (const l of languages) {
   const { title, description } = wateringReminderCopy[l];
@@ -389,7 +367,7 @@ for (const l of languages) {
     title,
     description,
     alternates: wateringReminderAlternates,
-    sources: [...wateringReminderSources, wateringReminderImage(l).slice(1)],
+    assets: ["assets/watering-reminder.css"],
     images: [absolute(wateringReminderImage(l))],
     schema: [breadcrumbs([[locales[l].home, prefix(l)], [title, path]])],
     stylesheet: "/assets/watering-reminder.css",
@@ -413,7 +391,6 @@ for (const slug of staticSlugs) {
       path,
       ...meta[l],
       alternates,
-      sources: [`pages/${slug}/meta.json`, `pages/${slug}/${l}.md`, ...(slug === "home" ? ["pages/home/copy.json", "scripts/home-promotion.mjs"] : [])],
       images: meta.fieldImage?.size === "document" ? [absolute(fieldImagePath(meta.fieldImage.key))] : [],
       storeRedirect: slug === "download",
       schema:
@@ -502,10 +479,6 @@ for (const kind of ["guides", "plants", "blog", "compare"])
       alternates: Object.fromEntries(
         languages.map((v) => [v, prefix(v) + kind + "/"]),
       ),
-      sources: [
-        `locales/${l}.json`,
-        ...selection.flatMap((a) => contentSources(kind === "plants" ? "plants" : "articles", a.slug, l)),
-      ],
       schema: [breadcrumbs([[t.home, prefix(l)], [t[kind], prefix(l) + kind + "/"]])],
       body: kind === "blog" || kind === "guides" ? visualHub(kind, l, selection, english) : `<section class="collection-heading wrap field-heading"><div><h1>${escape(title)}</h1><p class="dek">${escape(t.hubDescription[kind])}</p>${kind === "plants" ? finderHubLink(l) : ""}</div>${fieldFigure(kind === "plants" ? "low-light-plants" : "plant-notebook", l, "document")}</section><div class="wrap collection">${kind === "plants" && plantBrowser(l) ? plantBrowser(l) : `<div class="story-grid">${selection.map((a) => card(a, l, kind === "plants" ? "plants" : "articles")).join("")}</div>`}${!selection.length ? `<p>${t.empty}</p>` : ""}${english.length ? `<section class="also-english"><h2>${t.alsoEnglish}</h2><div class="story-grid">${english.map((a) => card(a, "en", kind === "plants" ? "plants" : "articles")).join("")}</div></section>` : ""}${kind === "compare" && existsSync(`pages/compare/${l}.html`) ? readFileSync(`pages/compare/${l}.html`, "utf8") : ""}${appNote(l)}</div>`,
     });
@@ -530,7 +503,8 @@ write(
   {},
 );
 // Sitemap index with one sitemap per language; each URL lists its real
-// counterparts, its source date and its content images.
+// counterparts, its last published change and its content images.
+setSitemapDates(routes, languages, origin);
 const xml = (v) => escape(v);
 for (const l of languages) {
   const own = routes.filter((r) => r.lang === l).sort((a, b) => a.path.localeCompare(b.path));
