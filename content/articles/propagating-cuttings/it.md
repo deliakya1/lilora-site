@@ -62,7 +62,7 @@ Dipende da pianta, luce e calore: da un paio di settimane a oltre un mese. La pa
 
 ### Posso far radicare una sola foglia di pothos o monstera?
 
-Una foglia senza nodo generalmente non produce una nuova pianta. Includi un nodo.
+Una foglia senza nodo generalmente non produce una nuova pianta. Includi un nodo. La [guida alle talee di pothos in acqua](/it/guides/pothos-cuttings-in-water/) mostra dove si trova il nodo sul tralcio e quale parte mettere nel bicchiere.
 
 ### Perché la talea è marcita?
 

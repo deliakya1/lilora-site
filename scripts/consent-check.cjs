@@ -75,19 +75,33 @@ const base='http://127.0.0.1:4173';
  assert.notEqual(prefix('en'),prefix('tr'),'revocation exercises different locale paths');
  const b=await tabs.newPage();await b.goto(base+prefix('tr'));assert.equal(await b.locator('#lilora-google-tag').count(),1);
  await a.locator('.cookie-settings').click();await Promise.all([b.waitForEvent('load'),a.locator('[data-action="withdraw"]').click()]);assert.equal(await b.locator('#lilora-google-tag').count(),0);
- // Only the two factory sources are attributed, and only after consent.
- for(const source of ['threads','pinterest','unknown']){
+ // Exercise the social and referral markers with the real consent controls.
+ const guide = '/guides/indoor-plant-light-guide/';
+ const french = '/fr/plants/aloe-vera/';
+ for (const [path, query, source, medium, name] of [
+   [guide, 'via=threads', 'threads', 'social', 'lilora_weekly'],
+   [guide, 'via=pinterest', 'pinterest', 'social', 'lilora_weekly'],
+   ['/guides/', 'via=instagram&campaign=weekly&utm_source=chatgpt.com', 'instagram', 'social', 'lilora_weekly'],
+   [french, 'utm_source=chatgpt.com&utm_medium=private-label', 'chatgpt.com', 'referral'],
+   [guide, 'via=unknown'],
+   [french, 'utm_source=chatgpt.com.example.org'],
+   [french, 'utm_source=chatgpt.com&utm_source=private-label'],
+ ]) {
   const ctx=await browser.newContext();
   await ctx.route(/https:\/\/.*google.*/,r=>r.fulfill({body:''}));
   const page=await ctx.newPage();
-  await page.goto(base+'/guides/indoor-plant-light-guide/?via='+source+'&email=private@example.com');
+  await page.goto(base + path + '?' + query + '&email=private@example.com#private-fragment');
   assert.equal(await page.locator('#lilora-google-tag').count(),0);
+  assert.equal(await page.evaluate(() => window.dataLayer), undefined);
   await page.locator('.cookie-banner [data-action="accept"]').click();
-  const config=await page.evaluate(()=>Array.from(window.dataLayer.find(x=>x[0]==='config'))[2]);
-  assert.equal(config.campaign_source,source==='unknown'?undefined:source);
-  assert.equal(config.campaign_name,source==='unknown'?undefined:'lilora_weekly');
-  assert.equal(config.page_location.includes('?'),false);
+  const events = await page.evaluate(() => window.dataLayer.map(x => Array.from(x)));
+  const config = events.find(x => x[0] === 'config')[2];
+  assert.equal(config.campaign_source, source);
+  assert.equal(config.campaign_medium, medium);
+  assert.equal(config.campaign_name, name);
+  assert.equal(config.page_location, base + path);
   assert.equal(config.page_referrer,'');
+  assert.doesNotMatch(JSON.stringify(events), /private-label|private@example|private-fragment|utm_source=/);
   await ctx.close();
  }
  await browser.close();

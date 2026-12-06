@@ -20,7 +20,7 @@ Senti il substrato sotto la superficie. Solleva il vaso interno e cerca acqua in
 
 Se il substrato è davvero asciutto rispetto alle esigenze della specie, correggi l’annaffiatura e lascia scolare. Se è saturo, svuota i ristagni, verifica il drenaggio e sospendi le annaffiature inutili. Non compensare mettendo una pianta adattata all’ombra al sole forte.
 
-Umidità persistente e fogliame in peggioramento giustificano l’ispezione radicale. Sfila delicatamente una zolla maneggevole. Radici scure e molli sono un avvertimento; consistenza e condizioni contano più del colore da solo. Un deterioramento grave richiede aiuto specifico per la pianta. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Umidità persistente e fogliame in peggioramento giustificano l’ispezione radicale. Sfila delicatamente una zolla maneggevole. Radici scure e molli sono un avvertimento; consistenza e condizioni contano più del colore da solo. Un deterioramento grave richiede aiuto specifico per la pianta. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Ricostruisci i cambiamenti di luce e temperatura
 
@@ -28,9 +28,9 @@ Umidità persistente e fogliame in peggioramento giustificano l’ispezione radi
 
 Registra un cambiamento ragionato: “Spostata lontano dalla bocchetta; mantenuta una luce simile”. È più facile da interpretare che spostarla tra stanze modificando anche acqua e concime.
 
-## Ispeziona sotto le foglie e alle giunzioni dei fusti
+## Che cosa indicano i puntini gialli sulle foglie?
 
-Cerca ragnatele sottili, gruppi d’insetti, materiale simile a cotone o piccoli rilievi. Fotografa i segni insoliti e chiedi un’identificazione prima di trattare. Una foglia gialla da sola non identifica un parassita. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Guarda la pagina inferiore della foglia, soprattutto lungo le nervature. Puntini chiari accompagnati da sottili ragnatele possono segnalare acari. Se dopo lo spostamento vicino a una finestra più soleggiata compare una chiazza scolorita sul lato rivolto al vetro, controlla l’esposizione al sole diretto. Fotografa entrambi i lati e confronta i segni con la [guida ai parassiti delle piante da interno](/it/guides/houseplant-pests/) prima di intervenire. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Durante l’indagine separa una pianta con parassiti sospetti o peggioramento inspiegato, rispettando comunque le sue esigenze di luce e temperatura. [RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

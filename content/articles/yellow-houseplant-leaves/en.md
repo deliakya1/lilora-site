@@ -20,7 +20,7 @@ Feel the mix below its surface. Lift the inner pot and look for trapped water in
 
 If the mix is genuinely dry relative to the species’ needs, correct the watering and let the pot drain. If saturated, empty standing water, check drainage and pause unnecessary watering. Do not compensate by putting a shade-adapted plant into harsh sun.
 
-Persistent wetness with declining foliage warrants a root inspection. Gently slide out a manageable root ball. Dark, softened roots are a warning; firmness and condition are more informative than color alone. Severe decay needs plant-specific help. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Persistent wetness with declining foliage warrants a root inspection. Gently slide out a manageable root ball. Dark, softened roots are a warning; firmness and condition are more informative than color alone. Severe decay needs plant-specific help. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Reconstruct changes in light and temperature
 
@@ -28,9 +28,9 @@ Was the plant moved to a sunnier window? Did heating or air conditioning start? 
 
 Record one considered change: “Moved clear of heating vent; kept similar window exposure.” This is easier to interpret than moving the plant between rooms while changing water and fertilizer too.
 
-## Inspect leaf undersides and stem joints
+## What do yellow spots on houseplant leaves mean?
 
-Look for fine webbing, clusters of insects, cotton-like material or raised bumps. Photograph unusual signs and seek identification before treatment. A yellow leaf alone does not identify a pest. [University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Look at the underside of a speckled leaf, especially along the veins. Tiny pale dots together with fine webbing suggest spider mites. A larger bleached patch on the side facing a newly sunny window can be a sign of sun scorch. Photograph both sides of the leaf and compare the marks with the [houseplant pest guide](/guides/houseplant-pests/) before choosing a treatment. [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Separate a plant with suspected pests or unexplained decline while investigating, keeping its light and temperature needs in mind. [RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

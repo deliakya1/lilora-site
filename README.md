@@ -325,7 +325,10 @@ unrelated cookies. All ten website privacy pages document actual behavior; mobil
 
 Basic consent permits analytics storage only after opt-in and denies ad storage,
 ad user data and ad personalization. Google signals and ad personalization are
-disabled. URLs omit queries/fragments and referrer text is blank. Manual pageviews
+disabled. URLs omit queries/fragments and referrer text is blank. After opt-in, a
+single exact `utm_source=chatgpt.com` marker sets the GA4 session source/medium to
+`chatgpt.com / referral`. Recognized weekly social links keep their campaign.
+Manual pageviews
 are emitted once per static navigation. Information CTAs use `app_info_click`;
 `app_store_click` is reserved for a verified App Store destination, and neither
 claims an installation. Cookie lifetime is configured to 180 days without renewal

@@ -20,7 +20,7 @@
 
 若相對物種需求真的乾，修正澆水並瀝乾；若飽和，倒空積水、查排水、暫停不必要澆水。不要把耐陰植物放烈日補救。
 
-持續濕且葉況衰退，值得檢查根。輕滑出可操作的根團。深色軟根是警訊；硬度與狀態比單看顏色有用。嚴重腐敗需物種專門協助。[University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+持續濕且葉況衰退，值得檢查根。輕滑出可操作的根團。深色軟根是警訊；硬度與狀態比單看顏色有用。嚴重腐敗需物種專門協助。[University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## 回溯光與溫度變化
 
@@ -28,9 +28,9 @@
 
 記下一項審慎調整，例如「移離暖氣出風口，窗光大致相同」。這比同時換房間、改水肥容易解讀。
 
-## 檢查葉背與莖節
+## 葉片出現黃色斑點，該看哪裡？
 
-尋找細網、群聚昆蟲、棉絮物或凸點。拍異常，先辨認再處理。單片黃葉不能辨認害蟲。[University of Maryland Extension](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+把葉片翻過來，沿著葉脈觀察。若細小的淡黃色斑點伴隨細絲，可能有葉蟎。若剛把植株移到陽光較強的窗邊，只有朝窗的一側出現大片褪色，先看看那裡是否受到陽光直射。處理前拍下葉片正反面，對照[室內植物害蟲指南](/zh-hant/guides/houseplant-pests/)裡的跡象。 [University of Maryland Extension](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 調查時將疑似有蟲或原因不明衰退的株隔離，同時顧及光與溫度需求。[RHS: helping a poorly houseplant](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

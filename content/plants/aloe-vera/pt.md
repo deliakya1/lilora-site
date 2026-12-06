@@ -12,7 +12,7 @@ O [guia de luz](/pt/guides/indoor-plant-light-guide/) ajuda a achar o lugar mais
 
 Deixe o substrato secar por completo entre as regas e regue menos no inverno; a RHS diz que quase nada. Confira até o fundo com um palito de madeira ou levante o vaso: seco, ele fica bem mais leve. Então regue bem e deixe escorrer todo o excesso. [NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-Folhas firmes e cheias costumam indicar que a planta tem reservas. O [guia de rega](/pt/guides/watering-houseplants/) explica como conferir a umidade.
+Se a superfície parece seca, mas o palito ainda sai com terra úmida do fundo, espere. O guia sobre [quando regar a babosa em vaso](/pt/guides/watering-aloe-vera-in-pots/) mostra como verificar o torrão e o que observar quando o vaso demora a secar.
 
 ## Substrato e vaso
 

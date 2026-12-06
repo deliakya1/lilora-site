@@ -62,7 +62,7 @@ Bitkiye, ışığa ve sıcaklığa göre birkaç haftadan bir aydan fazlasına k
 
 ### Salon sarmaşığının veya deve tabanının tek bir yaprağını köklendirebilir miyim?
 
-Boğumu olmayan bir yaprak genellikle yeni bir bitki vermez. Bir boğum dahil et.
+Boğumu olmayan bir yaprak genellikle yeni bir bitki vermez. Bir boğum dahil et. [Salon sarmaşığını suda köklendirme rehberinde](/tr/guides/pothos-cuttings-in-water/) gövdedeki boğumu nasıl bulacağını ve suya hangi kısmı koyacağını görebilirsin.
 
 ### Çeliğim neden çürüdü?
 

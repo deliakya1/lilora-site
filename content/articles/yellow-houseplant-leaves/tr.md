@@ -20,7 +20,7 @@ Yüzeyin altındaki harca dokun. İç saksıyı kaldırıp dış saksıda su bir
 
 Harç türün ihtiyacına göre gerçekten kuruysa uygun şekilde sula ve süzdür. Suya doymuşsa biriken suyu boşalt, drenajı kontrol et ve gereksiz sulamayı durdur. Gölgeli koşullara uyumlu bitkiyi telafi amacıyla sert güneşe koyma.
 
-Sürekli ıslaklık ve kötüleşme varsa kökleri incelemek gerekebilir. Taşınabilir kök topunu dikkatle çıkar. Koyu ve yumuşamış kökler uyarıcıdır; yalnız renkten çok doku ve sağlamlık önemlidir. Ciddi çürümede türe özel yardım al. [Maryland Üniversitesi](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Sürekli ıslaklık ve kötüleşme varsa kökleri incelemek gerekebilir. Taşınabilir kök topunu dikkatle çıkar. Koyu ve yumuşamış kökler uyarıcıdır; yalnız renkten çok doku ve sağlamlık önemlidir. Ciddi çürümede türe özel yardım al. [Maryland Üniversitesi](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 ## Işık ve sıcaklık değişimlerini hatırla
 
@@ -28,9 +28,9 @@ Daha güneşli bir pencereye mi taşındı? Isıtma veya klima mı açıldı? Ev
 
 Düşünülmüş bir değişiklik yap ve kaydet. “Kaloriferden uzaklaştırdım; pencere ışığı benzer” notu, aynı anda yer, su ve gübreyi değiştirmekten daha kolay yorumlanır.
 
-## Yaprak altlarına ve gövde birleşimlerine bak
+## Yapraktaki sarı benekler ne anlama gelir?
 
-İnce ağlar, küçük böcek kümeleri, pamuksu oluşumlar veya kabarıklıklar ara. Olağandışı bulguyu fotoğraflayıp tedaviden önce ne olduğunu araştır. Sarı yaprak tek başına zararlıyı tanımlamaz. [Maryland Üniversitesi](https://www.extension.umd.edu/resource/diagnose-indoor-plant-problems)
+Benekli yaprağı çevirip özellikle damarların çevresine bak. Küçük açık renkli noktaların yanında ince ağlar görüyorsan örümcek akarlarından şüphelenebilirsin. Bitkiyi daha güneşli bir pencereye taşıdıktan sonra cama bakan yüzde geniş, soluk bir leke belirdiyse güneş yanığı olasılığını değerlendir. Müdahale etmeden önce yaprağın iki yüzünü de fotoğraflayıp [ev bitkilerinde zararlı belirtileriyle](/tr/guides/houseplant-pests/) karşılaştır. [Maryland Üniversitesi](https://extension.umd.edu/resource/diagnose-indoor-plant-problems)
 
 Şüpheli zararlı veya açıklanamayan kötüleşme varsa bitkiyi geçici olarak ayır; yeni yerin ışık ve sıcaklık ihtiyacını karşılamasına dikkat et. [RHS](https://www.rhs.org.uk/plants/types/houseplants/how-to-help-a-poorly-houseplant)
 

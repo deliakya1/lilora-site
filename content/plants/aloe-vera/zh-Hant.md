@@ -12,7 +12,7 @@
 
 兩次澆水之間，讓介質完全乾透，冬季再減少次數；RHS 的建議是幾乎不用澆。用木籤檢查到盆底，或提起花盆：乾燥的蘆薈盆會明顯變輕。確認乾透後澆透，讓多餘的水全部流走。[NC State Extension](https://plants.ces.ncsu.edu/plants/aloe-vera/) · [RHS](https://www.rhs.org.uk/getmedia/d02059a1-4e2c-45c3-956b-da5cc90db7f1/Indoor-plants-resources.pdf)
 
-堅實飽滿的葉片通常表示仍有水分儲備。[澆水指南](/zh-hant/guides/watering-houseplants/)說明如何檢查濕度。
+表土看似乾燥，但插到盆底附近的竹籤若仍沾著濕土，就先等一等。[盆栽蘆薈的澆水時機](/zh-hant/guides/watering-aloe-vera-in-pots/)說明怎麼檢查根團，也介紹盆土遲遲不乾時該看哪些地方。
 
 ## 介質與花盆
 

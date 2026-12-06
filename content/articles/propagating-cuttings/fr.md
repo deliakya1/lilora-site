@@ -62,7 +62,7 @@ Selon la plante, la lumière et la chaleur, de quelques semaines à plus d’un 
 
 ### Puis-je bouturer une seule feuille de pothos ou de monstera ?
 
-Une feuille sans nœud ne donne généralement pas de nouvelle plante. Prenez un nœud.
+Une feuille sans nœud ne donne généralement pas de nouvelle plante. Prenez un nœud. Le [guide du bouturage du pothos dans l’eau](/fr/guides/pothos-cuttings-in-water/) montre où repérer le nœud sur la tige et quelle partie plonger dans le verre.
 
 ### Pourquoi ma bouture a-t-elle pourri ?
 

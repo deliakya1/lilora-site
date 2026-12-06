@@ -62,7 +62,7 @@ It varies with the plant, light and warmth, from a couple of weeks to over a mon
 
 ### Can I root a single leaf of a pothos or monstera?
 
-A leaf without a node will usually not grow a new plant. Include a node.
+A leaf without a node will usually not grow a new plant. Include a node. The [guide to rooting pothos in water](/guides/pothos-cuttings-in-water/) shows where to find the node on the vine and how to position it in the glass.
 
 ### Why did my cutting rot?
 
