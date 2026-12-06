@@ -222,8 +222,10 @@ Checked by `scripts/seo.test.mjs` (part of `npm test`) and `scripts/a11y-check.c
 - `sitemap.xml` indexes one `sitemap-<code>.xml` for each of the ten registry
   entries, including `sitemap-en.xml` for English root pages and
   `sitemap-zh-Hant.xml` for `/zh-hant/` pages. Each URL carries its alternates,
-  image entries and a `lastmod` from the last git commit that
-  touched its sources (files changed but not yet committed use the commit day).
+  image entries and a `lastmod` from the latest change to the published HTML,
+  its listed images or its page-specific assets. Related-card edits count on
+  each page that displays them. Shallow CI checkouts reuse committed dates for
+  unchanged pages.
   `robots.txt` points at the index.
 - Structured data is limited to `Organization`, `WebSite` (home, no SearchAction),
   `Article`/`BlogPosting` (guides, posts, comparisons, plant profiles; author is the
