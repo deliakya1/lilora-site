@@ -16,7 +16,9 @@ Au-dessus de l’évier, versez lentement sur la terre, tout autour de la rosett
 
 ## Si le pot reste lourd
 
-Vérifiez qu’aucune eau ne stagne dans le cache-pot. Un terreau compact ou un pot surdimensionné sèchent lentement. Vérifiez le [substrat et le drainage](/fr/guides/potting-mix-and-drainage/) si le problème se répète.
+Sortez le pot du cache-pot, videz l’eau stagnante et vérifiez que le fond du pot est percé et que ses trous sont dégagés. Le guide sur le [substrat et le drainage](/fr/guides/potting-mix-and-drainage/) explique comment choisir un pot adapté.
+
+Si l’eau s’écoule librement par les trous de drainage mais que le terreau reste humide en profondeur, vérifiez si le pot est bien plus large que la motte ou si le terreau est tassé. Pour un aloe vera d’intérieur, choisissez un terreau à texture grossière pour cactus ou plantes grasses, qui laisse bien passer l’eau. Vous pouvez aussi mélanger de la perlite ou du sable grossier à un terreau pour plantes en pot. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
 
 ## Interpréter une feuille molle
 

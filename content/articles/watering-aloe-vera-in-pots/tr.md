@@ -18,6 +18,8 @@ Saksıyı lavaboya al ve suyu yaprakların oluşturduğu rozetin etrafındaki to
 
 İç saksıyı dış kaptan çıkar ve tabanına bak. Biriken suyu dök, deliklerin açık olduğunu doğrula. Sıkışmış toprak veya köklerin dolduramadığı kadar büyük bir kap kurumayı geciktirebilir. Bu durum tekrarlanıyorsa sulama aralığını değiştirmeden önce mevcut kabı ve [saksı karışımının drenajını](/tr/guides/potting-mix-and-drainage/) gözden geçir. Tabakta ertesi gün yeniden su birikip birikmediğine de bak.
 
+Su drenaj deliklerinden rahatça akıyor ama saksının derinindeki toprak uzun süre nemli kalıyorsa saksının kök topuna göre fazla geniş olup olmadığına ve toprağın sıkışıp sıkışmadığına bak. Evde yetişen aloe vera için iri taneli, suyu kolay süzen bir kaktüs veya sukulent toprağı seç. Hazır saksı toprağına perlit ya da iri kum da karıştırabilirsin. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## Yumuşak bir yaprağı nasıl yorumlamalı?
 
 Tek bir yaprağın yumuşaması sulama kararı vermek için yeterli bilgi sağlamaz. Toprak hâlâ nemliyken bitkinin tabanı da yumuşamışsa su eklemeden önce köklere bak. Sağlam, diri köklerle yumuşayıp rengi koyulaşan kökler farklı bakım ister. [Kök çürüklüğü rehberi](/tr/guides/root-rot/) bitkiyi gereksiz yere hırpalamadan bu kontrolü nasıl yapacağını anlatıyor.

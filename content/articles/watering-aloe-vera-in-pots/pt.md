@@ -18,6 +18,8 @@ Na pia, despeje a água devagar sobre o substrato, em volta da roseta. Deixe a �
 
 Procure água parada dentro do cachepô e confira os furos de drenagem. Terra compactada e vasos muito grandes secam devagar. Se isso acontecer sempre, reveja o [substrato e a drenagem](/pt/guides/potting-mix-and-drainage/).
 
+Se a água sai livremente pelos furos, mas o substrato continua úmido no fundo, confira se o vaso é muito mais largo que o torrão ou se a mistura está compactada. Para uma babosa cultivada dentro de casa, escolha um substrato de textura grossa para cactos ou suculentas, que drene bem. Você também pode misturar perlita ou areia grossa a um substrato comum para vasos. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## O que observar numa folha mole
 
 Observe também a base da planta e a umidade no fundo do vaso. Se a base amolecer com a terra ainda úmida, examine as raízes. O [guia sobre podridão das raízes](/pt/guides/root-rot/) explica como distinguir tecidos firmes dos danificados.

@@ -18,6 +18,8 @@ Take the pot to the sink and pour slowly over the mix, working around the rosett
 
 Take the inner pot out of its cover and look underneath. Empty any standing water and check that the holes are open. Dense compost or a large volume of unused mix will stay damp longer. If that keeps happening, check the container and the [potting mix and drainage](/guides/potting-mix-and-drainage/) before changing how much you pour.
 
+If water runs freely from the drainage holes but the mix still stays damp deep down, check whether the pot is much wider than the root ball or the mix has compacted. For indoor aloe vera, choose a coarse, free-draining cactus or succulent potting mix. You can also mix perlite or coarse sand into a regular potting mix. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## What a soft leaf can tell you
 
 A soft leaf alone cannot tell you when to water. If the base feels soft while the mix is still wet, look at the roots before reaching for the can. Firm roots and soft, discoloured roots call for different care. The [root rot guide](/guides/root-rot/) shows how to inspect them with minimal disturbance.

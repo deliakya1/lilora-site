@@ -18,6 +18,8 @@ Porta il vaso al lavello e versa lentamente sul terriccio intorno alla rosetta. 
 
 Cerca acqua ferma nel coprivaso e controlla i fori. Un recipiente troppo grande o un terriccio compatto possono rallentare l’asciugatura. Se succede spesso, rivedi il [substrato e il drenaggio](/it/guides/potting-mix-and-drainage/).
 
+Se l’acqua esce liberamente dai fori di drenaggio ma il terriccio rimane umido in profondità, controlla se il vaso è molto più largo della zolla o se il terriccio si è compattato. Per l’aloe vera in casa, scegli un terriccio a grana grossa per cactus o succulente che lasci scorrere bene l’acqua. Puoi anche mescolare perlite o sabbia grossolana a un normale terriccio per vasi. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## Cosa racconta una foglia molle
 
 Controlla anche la base e l’umidità in profondità. Se la base si ammorbidisce mentre la terra è bagnata, esamina le radici. La [guida al marciume radicale](/it/guides/root-rot/) spiega come riconoscere i tessuti danneggiati.

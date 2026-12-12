@@ -18,6 +18,8 @@
 
 查看套盆內是否積水，並確認排水孔暢通。花盆過大或介質板結都會延長乾燥時間。若一再發生，可先檢查[盆栽介質與排水](/zh-hant/guides/potting-mix-and-drainage/)。
 
+如果水能順利從排水孔流出，但盆土深處仍久久不乾，看看花盆是否比根團寬太多，或介質是否已板結。室內盆栽蘆薈適合用顆粒較粗、排水良好的仙人掌或多肉植物專用介質。也可以在一般盆栽介質中拌入珍珠石或粗砂。[University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## 葉子變軟時看哪裡
 
 一片軟葉不足以判斷該不該澆水。若盆土仍濕、基部也變軟，先觀察根部。[爛根辨識指南](/zh-hant/guides/root-rot/)說明如何分辨結實的根與已受損的組織。
