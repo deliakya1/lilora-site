@@ -18,6 +18,8 @@ Lleva la maceta al fregadero y vierte el agua despacio sobre la tierra alrededor
 
 Busca agua acumulada bajo la maceta y comprueba que los orificios estén libres. Un recipiente demasiado grande o una mezcla compacta puede seguir húmeda durante días. Revisa el [sustrato y el drenaje](/es/guides/potting-mix-and-drainage/).
 
+Si el agua sale con facilidad por los orificios de drenaje pero el sustrato sigue húmedo en el fondo, comprueba si la maceta es mucho más ancha que el cepellón o si la mezcla se ha compactado. Para un aloe vera de interior, elige un sustrato de grano grueso para cactus o suculentas que drene bien. También puedes añadir perlita o arena gruesa a un sustrato universal para macetas. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## Qué indica una hoja blanda
 
 Una sola hoja no basta para decidir el riego. Si la base se ablanda y la tierra sigue húmeda, revisa las raíces. La [guía de pudrición de raíces](/es/guides/root-rot/) ayuda a distinguir tejido firme de zonas blandas y oscuras.

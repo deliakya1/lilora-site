@@ -18,6 +18,8 @@
 
 鉢カバーにたまった水を捨て、底穴が詰まっていないか確かめます。大きすぎる鉢や固まった土は乾きにくいので、繰り返すなら[用土と排水](/ja/guides/potting-mix-and-drainage/)を見直しましょう。
 
+底穴から水がすんなり出るのに鉢の奥がいつまでも湿っているなら、鉢が根鉢に対して大きすぎないか、土が固まっていないかを確認しましょう。室内のアロエベラには、粒が粗く水はけのよいサボテン・多肉植物用の培養土を選びます。一般的な鉢植え用の培養土にパーライトや粗めの砂を混ぜる方法もあります。[University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## 葉が柔らかくなったら
 
 葉の感触だけで決めず、株元と土を一緒に確認します。土が湿ったまま株元が柔らかいときは、先に根を観察します。[根腐れの見分け方](/ja/guides/root-rot/)では根の硬さや色を説明しています。

@@ -16,7 +16,9 @@ Stelle die Aloe ins Spülbecken. Gieße langsam rund um die Rosette auf die Erde
 
 ## Wenn der Topf schwer bleibt
 
-Unter dem Innentopf darf kein Wasser stehen. Ein zu großer Topf oder verdichtete Erde trocknet langsam ab. Prüfe bei wiederholt nasser Erde [Substrat und Wasserabzug](/de/guides/potting-mix-and-drainage/).
+Hebe den Innentopf aus dem Übertopf. Gieße stehendes Wasser weg und prüfe, ob der Innentopf freie Abzugslöcher hat. Tipps zur Topfwahl findest du im Ratgeber zu [Substrat und Wasserabzug](/de/guides/potting-mix-and-drainage/).
+
+Läuft das Wasser frei aus den Abzugslöchern, bleibt die Erde aber tief im Topf lange feucht, prüfe, ob der Topf deutlich breiter als der Wurzelballen ist oder die Erde verdichtet ist. Für Aloe vera im Zimmer eignet sich eine grobkörnige, gut durchlässige Kakteen- oder Sukkulentenerde. Du kannst auch Perlite oder groben Sand unter normale Blumenerde mischen. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
 
 ## Was ein weiches Blatt bedeutet
 

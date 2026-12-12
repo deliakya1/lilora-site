@@ -18,6 +18,8 @@
 
 겉화분에 고인 물을 버리고 배수 구멍이 열려 있는지 보세요. 뿌리에 비해 큰 화분이나 다져진 흙은 늦게 마릅니다. 반복되면 [흙과 배수 상태](/ko/guides/potting-mix-and-drainage/)를 살펴보세요.
 
+배수 구멍으로 물이 잘 빠지는데도 화분 속 흙이 오래 축축하다면, 화분이 뿌리 뭉치보다 훨씬 넓거나 흙이 단단하게 뭉쳐 있는지 확인하세요. 실내에서 키우는 알로에 베라에는 입자가 굵고 물이 잘 빠지는 선인장·다육식물용 배합토를 고르세요. 일반 화분용 흙에 펄라이트나 굵은 모래를 섞어도 됩니다. [University of Arizona Cooperative Extension · Aloe vera (PDF)](https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/AloeVera.pdf#page=1)
+
 ## 잎 한 장이 물러졌다면
 
 잎만 만져서 결정하기는 어렵습니다. 흙이 젖은 상태에서 밑동까지 물렀다면 물을 더 주기 전에 뿌리를 보세요. [뿌리썩음 안내](/ko/guides/root-rot/)에서 단단한 뿌리와 손상된 조직의 차이를 확인할 수 있습니다.
