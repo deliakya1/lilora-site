@@ -6,6 +6,8 @@ La maggior parte dei parassiti entra in casa con una pianta nuova: qualche minut
 
 Scegli in base alla posizione, non soltanto alla pianta. Osserva quanta luce riceve, se è vicina a un termosifone o a una porta con correnti d’aria e se gatti o cani possono raggiungerla. La [guida alla luce in casa](/it/guides/indoor-plant-light-guide/) aiuta a valutare l’illuminazione; [piante da appartamento e animali](/it/guides/pet-safe-houseplants/) spiega come verificare il nome botanico prima di portarla a casa.
 
+Hai ancora dubbi sulla specie? [Trova una pianta adatta a casa tua](/it/plants/finder/) rispondendo a tre domande sulla luce, sulla tua esperienza e sugli animali domestici.
+
 ## Foglie e fusti
 
 - Solleva la pianta e guarda entrambe le facce delle foglie e lungo i fusti. [RHS: how to choose healthy plants](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

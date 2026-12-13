@@ -6,6 +6,8 @@ Zararlıların çoğu eve yeni bir bitkiyle gelir; bu yüzden mağazada birkaç 
 
 Yalnızca bitkiye göre değil, yere göre seç. O köşenin ne kadar ışık aldığını, kaloriferin ya da cereyan alan bir kapının yakınında olup olmadığını ve kedilerin ya da köpeklerin ulaşıp ulaşamayacağını not et. Işığı değerlendirmek için [iç mekân bitki ışığı rehberi](/tr/guides/indoor-plant-light-guide/), bitkinin botanik adını eve gelmeden kontrol etmek için [ev bitkileri ve evcil hayvanlar](/tr/guides/pet-safe-houseplants/) rehberi yardımcı olur.
 
+Hangi türü alacağına henüz karar vermediysen [evine uygun bitkiyi bul](/tr/plants/finder/). Odanın ışığı, bitki bakım deneyimin ve evcil hayvanların hakkında üç soruyu yanıtlaman yeterli.
+
 ## Yapraklar ve gövdeler
 
 - Bitkiyi kaldırıp yaprakların iki yüzüne ve gövdeler boyunca bak. [RHS: sağlıklı bitki nasıl seçilir](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

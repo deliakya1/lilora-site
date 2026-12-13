@@ -6,6 +6,8 @@
 
 식물만 보고 고르지 말고 장소에 맞춰 고르세요. 빛이 얼마나 드는지, 난방기나 외풍 있는 문 근처인지, 고양이나 개가 닿을 수 있는지 확인하세요. [실내식물 빛 안내](/ko/guides/indoor-plant-light-guide/)는 빛 판단을, [실내식물과 반려동물](/ko/guides/pet-safe-houseplants/)은 들이기 전 학명 확인을 도와줍니다.
 
+어떤 종류를 살지 고민이라면 [우리 집에 맞는 식물을 찾아보세요](/ko/plants/finder/). 둘 곳의 밝기, 식물을 키워 본 경험, 반려동물에 관한 질문 세 가지에 답하면 후보를 좁힐 수 있어요.
+
 ## 잎과 줄기
 
 - 식물을 들어 잎 양면과 줄기를 살펴보세요. [RHS: 건강한 식물 고르기](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

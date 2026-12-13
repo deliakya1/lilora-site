@@ -6,6 +6,8 @@
 
 依位置選植物，而不只看喜不喜歡。記下有多少光、是否靠近暖氣或有冷風的門，以及貓狗能否碰到。[室內植物光線指南](/zh-hant/guides/indoor-plant-light-guide/)協助判斷光線，[植物與寵物](/zh-hant/guides/pet-safe-houseplants/)說明帶回家前如何核對學名。
 
+還沒決定要買哪一種嗎？[找出適合家裡的室內植物](/zh-hant/plants/finder/)，只要回答三個關於擺放位置的光線、種植經驗與家中寵物的問題，就能縮小選擇範圍。
+
 ## 葉片與莖
 
 - 拿起植株，觀察葉片兩面與莖。[RHS: how to choose healthy plants](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

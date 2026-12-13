@@ -6,6 +6,8 @@ La plupart des ravageurs arrivent dans la maison sur une nouvelle plante : quelq
 
 Choisissez pour l’emplacement, pas seulement pour la plante. Notez la lumière que reçoit l’endroit, s’il est près d’un radiateur ou d’une porte exposée aux courants d’air, et si les chats ou les chiens peuvent y accéder. Notre [guide de la lumière pour les plantes d’intérieur](/fr/guides/indoor-plant-light-guide/) vous aide à évaluer la lumière, et [plantes d’intérieur et animaux](/fr/guides/pet-safe-houseplants/) explique comment vérifier le nom botanique d’une plante avant de la ramener.
 
+Vous hésitez entre plusieurs espèces ? [Trouvez une plante pour votre intérieur](/fr/plants/finder/) en répondant à trois questions sur la lumière, votre expérience et vos animaux de compagnie.
+
 ## Les feuilles et les tiges
 
 - Soulevez la plante et regardez les deux faces des feuilles et le long des tiges. [RHS : choisir des plantes saines](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)
