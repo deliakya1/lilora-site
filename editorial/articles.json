@@ -1112,14 +1112,14 @@
       "when-to-repot-houseplants"
     ],
     "en": {
-      "description": "What to check before you buy a houseplant: leaves, pests, roots and pot. Then how to keep a new plant apart for two weeks and help it settle in at home.",
+      "description": "Find a houseplant that suits your light and your pets. Learn how to check leaves and roots in the shop, spot pests and help your new plant settle in.",
       "title": "How to choose a healthy houseplant and settle it in at home",
       "answerHtml": "<p>Most pests arrive in a home on a new plant, so a few minutes of checking in the shop pays off. Look under the leaves and at the growing tips, slide the plant out of its pot to see the roots, and pass on anything with sticky leaves, webbing, mushy roots or weeds in the pot. At home, keep the new plant away from your others for one to two weeks until you are sure it is pest-free, and give it a spot that matches its light needs. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension: houseplant care</a></p>",
       "answer": "Most pests arrive in a home on a new plant, so a few minutes of checking in the shop pays off. Look under the leaves and at the growing tips, slide the plant out of its pot to see the roots, and pass on anything with sticky leaves, webbing, mushy roots or weeds in the pot. At home, keep the new plant away from your others for one to two weeks until you are sure it is pest-free, and give it a spot that matches its light needs. University of Wisconsin–Madison Extension: houseplant care",
       "sections": [
         {
           "title": "Before you go: know your spot",
-          "html": "<p>Choose for the place, not just the plant. Note how much light the spot gets, whether it is near a radiator or a draughty door, and whether cats or dogs can reach it. Our <a href=\"/guides/indoor-plant-light-guide/\">indoor plant light guide</a> helps you judge the light, and <a href=\"/guides/pet-safe-houseplants/\">houseplants and pets</a> explains how to check a plant's botanical name before it comes home.</p>"
+          "html": "<p>Choose for the place, not just the plant. Note how much light the spot gets, whether it is near a radiator or a draughty door, and whether cats or dogs can reach it. Our <a href=\"/guides/indoor-plant-light-guide/\">indoor plant light guide</a> helps you judge the light, and <a href=\"/guides/pet-safe-houseplants/\">houseplants and pets</a> explains how to check a plant's botanical name before it comes home.</p>\n<p>Still deciding which species to buy? <a href=\"/plants/finder/\">Find a houseplant for your room</a> by answering three questions about light, your experience with plants and pets at home.</p>"
         },
         {
           "title": "The leaves and stems",
@@ -1144,7 +1144,7 @@
       ]
     },
     "tr": {
-      "description": "Ev bitkisi almadan önce yapraklarda, zararlılarda, köklerde ve saksıda neye bakılır; ardından yeni bitkiyi iki hafta ayrı tutup eve nasıl alıştırırsın.",
+      "description": "Odanın ışığına ve evcil hayvanlarına uygun bir bitki seç. Mağazada yaprakları ve kökleri nasıl kontrol edeceğini, bitkiyi eve nasıl alıştıracağını öğren.",
       "seoTitle": "Sağlıklı bir ev bitkisi nasıl seçilir ve eve alıştırılır",
       "title": "Sağlıklı bir ev bitkisi nasıl seçilir ve evde nasıl alıştırılır",
       "answerHtml": "<p>Zararlıların çoğu eve yeni bir bitkiyle gelir; bu yüzden mağazada birkaç dakikalık kontrol karşılığını verir. Yaprakların altına ve büyüme uçlarına bak, kökleri görmek için bitkiyi saksısından kaydır ve yaprakları yapışkan, üstünde ağ olan, kökleri yumuşamış ya da saksısında yabani ot çıkmış bitkileri alma. Evde yeni bitkiyi zararlısız olduğundan emin olana kadar bir iki hafta diğerlerinden uzak tut ve ona ışık ihtiyacına uygun bir yer ver. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">Wisconsin–Madison Üniversitesi Extension: ev bitkisi bakımı</a></p>",
@@ -1152,7 +1152,7 @@
       "sections": [
         {
           "title": "Gitmeden önce: yerini tanı",
-          "html": "<p>Yalnızca bitkiye göre değil, yere göre seç. O köşenin ne kadar ışık aldığını, kaloriferin ya da cereyan alan bir kapının yakınında olup olmadığını ve kedilerin ya da köpeklerin ulaşıp ulaşamayacağını not et. Işığı değerlendirmek için <a href=\"/tr/guides/indoor-plant-light-guide/\">iç mekân bitki ışığı rehberi</a>, bitkinin botanik adını eve gelmeden kontrol etmek için <a href=\"/tr/guides/pet-safe-houseplants/\">ev bitkileri ve evcil hayvanlar</a> rehberi yardımcı olur.</p>"
+          "html": "<p>Yalnızca bitkiye göre değil, yere göre seç. O köşenin ne kadar ışık aldığını, kaloriferin ya da cereyan alan bir kapının yakınında olup olmadığını ve kedilerin ya da köpeklerin ulaşıp ulaşamayacağını not et. Işığı değerlendirmek için <a href=\"/tr/guides/indoor-plant-light-guide/\">iç mekân bitki ışığı rehberi</a>, bitkinin botanik adını eve gelmeden kontrol etmek için <a href=\"/tr/guides/pet-safe-houseplants/\">ev bitkileri ve evcil hayvanlar</a> rehberi yardımcı olur.</p>\n<p>Hangi türü alacağına henüz karar vermediysen <a href=\"/tr/plants/finder/\">evine uygun bitkiyi bul</a>. Odanın ışığı, bitki bakım deneyimin ve evcil hayvanların hakkında üç soruyu yanıtlaman yeterli.</p>"
         },
         {
           "title": "Yapraklar ve gövdeler",
@@ -1177,7 +1177,7 @@
       ]
     },
     "es": {
-      "description": "Qué revisar antes de comprar una planta de interior: hojas, plagas, raíces y maceta. Y cómo tenerla aparte dos semanas para que se adapte bien en casa.",
+      "description": "Elige una planta de interior según la luz de tu casa y tus mascotas. Aprende a revisar las hojas y las raíces en la tienda y a detectar señales de plagas.",
       "seoTitle": "Cómo elegir una planta de interior sana",
       "title": "Cómo elegir una planta de interior sana y ayudarla a adaptarse en casa",
       "answerHtml": "<p>La mayoría de las plagas llegan a casa en una planta nueva, así que unos minutos de revisión en la tienda compensan. Mira bajo las hojas y en los brotes, saca la planta de la maceta para ver las raíces y descarta cualquiera con hojas pegajosas, telarañas, raíces blandas o malas hierbas en la maceta. En casa, mantén la planta nueva lejos de las demás durante una o dos semanas, hasta estar seguro de que no tiene plagas, y dale un sitio acorde con la luz que necesita. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension: cuidado de plantas de interior</a></p>",
@@ -1185,7 +1185,7 @@
       "sections": [
         {
           "title": "Antes de ir: conoce tu rincón",
-          "html": "<p>Elige pensando en el sitio, no solo en la planta. Fíjate en cuánta luz recibe el rincón, si está cerca de un radiador o de una puerta con corriente, y si los gatos o perros pueden llegar a él. Nuestra <a href=\"/es/guides/indoor-plant-light-guide/\">guía de luz para plantas de interior</a> te ayuda a valorar la luz, y <a href=\"/es/guides/pet-safe-houseplants/\">plantas de interior y mascotas</a> explica cómo comprobar el nombre botánico de una planta antes de llevarla a casa.</p>"
+          "html": "<p>Elige pensando en el sitio, no solo en la planta. Fíjate en cuánta luz recibe el rincón, si está cerca de un radiador o de una puerta con corriente, y si los gatos o perros pueden llegar a él. Nuestra <a href=\"/es/guides/indoor-plant-light-guide/\">guía de luz para plantas de interior</a> te ayuda a valorar la luz, y <a href=\"/es/guides/pet-safe-houseplants/\">plantas de interior y mascotas</a> explica cómo comprobar el nombre botánico de una planta antes de llevarla a casa.</p>\n<p>¿Aún no sabes qué especie comprar? <a href=\"/es/plants/finder/\">Encuentra una planta para tu casa</a> con tres preguntas sobre la luz que recibe el rincón, tu experiencia y tus mascotas.</p>"
         },
         {
           "title": "Las hojas y los tallos",
@@ -1210,7 +1210,7 @@
       ]
     },
     "de": {
-      "description": "Was du vor dem Kauf einer Zimmerpflanze prüfst: Blätter, Schädlinge, Wurzeln und Topf. Und wie du sie zwei Wochen getrennt hältst und eingewöhnst.",
+      "description": "Wähle eine Zimmerpflanze passend zu Licht und Haustieren in deiner Wohnung. Erfahre, wie du im Laden Blätter und Wurzeln prüfst und Schädlinge erkennst.",
       "seoTitle": "Eine gesunde Zimmerpflanze aussuchen",
       "title": "Eine gesunde Zimmerpflanze aussuchen und zu Hause eingewöhnen",
       "answerHtml": "<p>Die meisten Schädlinge kommen mit einer neuen Pflanze ins Haus, deshalb lohnen sich ein paar Minuten Kontrolle im Laden. Schau unter die Blätter und an die Triebspitzen, zieh die Pflanze aus dem Topf, um die Wurzeln zu sehen, und lass alles stehen, was klebrige Blätter, Gespinste, matschige Wurzeln oder Unkraut im Topf hat. Zu Hause hältst du die neue Pflanze ein bis zwei Wochen von deinen anderen fern, bis du sicher bist, dass sie schädlingsfrei ist, und gibst ihr einen Platz, der zu ihrem Lichtbedarf passt. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension: Zimmerpflanzenpflege</a></p>",
@@ -1218,7 +1218,7 @@
       "sections": [
         {
           "title": "Vor dem Kauf: Kenne deinen Platz",
-          "html": "<p>Wähle für den Platz, nicht nur für die Pflanze. Notier dir, wie viel Licht die Stelle bekommt, ob sie nahe an einem Heizkörper oder einer zugigen Tür liegt und ob Katzen oder Hunde hinkommen. Unser <a href=\"/de/guides/indoor-plant-light-guide/\">Lichtratgeber für Zimmerpflanzen</a> hilft dir, das Licht einzuschätzen, und <a href=\"/de/guides/pet-safe-houseplants/\">Zimmerpflanzen und Haustiere</a> erklärt, wie du den botanischen Namen einer Pflanze prüfst, bevor sie einzieht.</p>"
+          "html": "<p>Wähle für den Platz, nicht nur für die Pflanze. Notier dir, wie viel Licht die Stelle bekommt, ob sie nahe an einem Heizkörper oder einer zugigen Tür liegt und ob Katzen oder Hunde hinkommen. Unser <a href=\"/de/guides/indoor-plant-light-guide/\">Lichtratgeber für Zimmerpflanzen</a> hilft dir, das Licht einzuschätzen, und <a href=\"/de/guides/pet-safe-houseplants/\">Zimmerpflanzen und Haustiere</a> erklärt, wie du den botanischen Namen einer Pflanze prüfst, bevor sie einzieht.</p>\n<p>Du bist noch unsicher, welche Art es sein soll? <a href=\"/de/plants/finder/\">Finde eine passende Zimmerpflanze</a> mit drei Fragen zu Licht, deiner Erfahrung mit Pflanzen und Haustieren.</p>"
         },
         {
           "title": "Blätter und Stängel",
@@ -1243,7 +1243,7 @@
       ]
     },
     "pt": {
-      "description": "O que conferir antes de comprar uma planta de interior: folhas, pragas, raízes e vaso. E como mantê-la separada por duas semanas para ela se adaptar.",
+      "description": "Escolha uma planta para a luz da sua casa e os animais que vivem com você. Veja como examinar folhas e raízes na loja e identificar sinais de pragas.",
       "seoTitle": "Como escolher uma planta de interior saudável",
       "title": "Como escolher uma planta de interior saudável e ajudá-la a se adaptar em casa",
       "answerHtml": "<p>A maioria das pragas chega em casa numa planta nova, então alguns minutos de verificação na loja compensam. Olhe embaixo das folhas e nas pontas dos brotos, tire a planta do vaso para ver as raízes e deixe de lado qualquer uma com folhas grudentas, teias, raízes moles ou mato no vaso. Em casa, mantenha a planta nova longe das outras por uma a duas semanas, até ter certeza de que está livre de pragas, e dê a ela um lugar de acordo com a luz de que precisa. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension: cuidados com plantas de interior</a></p>",
@@ -1251,7 +1251,7 @@
       "sections": [
         {
           "title": "Antes de ir: conheça o seu cantinho",
-          "html": "<p>Escolha pensando no lugar, não só na planta. Repare em quanta luz o lugar recebe, se fica perto de um aquecedor ou de uma porta com corrente de ar, e se gatos ou cachorros alcançam. Nosso <a href=\"/pt/guides/indoor-plant-light-guide/\">guia de luz para plantas de interior</a> ajuda a avaliar a luz, e <a href=\"/pt/guides/pet-safe-houseplants/\">plantas de interior e pets</a> explica como conferir o nome botânico de uma planta antes de levá-la para casa.</p>"
+          "html": "<p>Escolha pensando no lugar, não só na planta. Repare em quanta luz o lugar recebe, se fica perto de um aquecedor ou de uma porta com corrente de ar, e se gatos ou cachorros alcançam. Nosso <a href=\"/pt/guides/indoor-plant-light-guide/\">guia de luz para plantas de interior</a> ajuda a avaliar a luz, e <a href=\"/pt/guides/pet-safe-houseplants/\">plantas de interior e pets</a> explica como conferir o nome botânico de uma planta antes de levá-la para casa.</p>\n<p>Ainda está em dúvida sobre a espécie? <a href=\"/pt/plants/finder/\">Encontre uma planta para a sua casa</a> respondendo a três perguntas sobre a luz do ambiente, sua experiência e seus animais de estimação.</p>"
         },
         {
           "title": "As folhas e os caules",
@@ -1276,7 +1276,7 @@
       ]
     },
     "fr": {
-      "description": "Ce qu’il faut vérifier avant d’acheter une plante d’intérieur : feuilles, ravageurs, racines et pot. Puis comment l’isoler deux semaines à la maison.",
+      "description": "Choisissez une plante adaptée à la lumière de votre pièce et à vos animaux. En magasin, examinez ses feuilles et ses racines pour repérer les parasites.",
       "seoTitle": "Choisir une plante d’intérieur en bonne santé",
       "title": "Choisir une plante d’intérieur en bonne santé et l’aider à s’installer chez vous",
       "answerHtml": "<p>La plupart des ravageurs arrivent dans la maison sur une nouvelle plante : quelques minutes de vérification en magasin sont donc rentables. Regardez sous les feuilles et à l’extrémité des pousses, sortez la plante de son pot pour voir les racines, et renoncez à toute plante aux feuilles collantes, avec des toiles, des racines molles ou des mauvaises herbes dans le pot. À la maison, gardez la nouvelle plante à l’écart des autres pendant une à deux semaines, jusqu’à être sûr qu’elle est saine, et donnez-lui un emplacement adapté à ses besoins en lumière. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension : entretien des plantes d’intérieur</a></p>",
@@ -1284,7 +1284,7 @@
       "sections": [
         {
           "title": "Avant de partir : connaissez votre emplacement",
-          "html": "<p>Choisissez pour l’emplacement, pas seulement pour la plante. Notez la lumière que reçoit l’endroit, s’il est près d’un radiateur ou d’une porte exposée aux courants d’air, et si les chats ou les chiens peuvent y accéder. Notre <a href=\"/fr/guides/indoor-plant-light-guide/\">guide de la lumière pour les plantes d’intérieur</a> vous aide à évaluer la lumière, et <a href=\"/fr/guides/pet-safe-houseplants/\">plantes d’intérieur et animaux</a> explique comment vérifier le nom botanique d’une plante avant de la ramener.</p>"
+          "html": "<p>Choisissez pour l’emplacement, pas seulement pour la plante. Notez la lumière que reçoit l’endroit, s’il est près d’un radiateur ou d’une porte exposée aux courants d’air, et si les chats ou les chiens peuvent y accéder. Notre <a href=\"/fr/guides/indoor-plant-light-guide/\">guide de la lumière pour les plantes d’intérieur</a> vous aide à évaluer la lumière, et <a href=\"/fr/guides/pet-safe-houseplants/\">plantes d’intérieur et animaux</a> explique comment vérifier le nom botanique d’une plante avant de la ramener.</p>\n<p>Vous hésitez entre plusieurs espèces ? <a href=\"/fr/plants/finder/\">Trouvez une plante pour votre intérieur</a> en répondant à trois questions sur la lumière, votre expérience et vos animaux de compagnie.</p>"
         },
         {
           "title": "Les feuilles et les tiges",
@@ -1309,14 +1309,14 @@
       ]
     },
     "ja": {
-      "description": "購入前に観葉植物の葉、害虫、根、鉢を確認する方法と、新しい株を2週間離して管理し、家に慣らす手順を紹介します。",
+      "description": "置き場所の明るさやペットの有無に合う観葉植物の選び方を紹介します。店頭で葉や根を見て害虫の兆候を確かめ、購入した株を少しずつ家の環境に慣らしましょう。",
       "title": "元気な観葉植物を選び、家の環境に慣らす方法",
       "answerHtml": "<p>室内に入る害虫の多くは、新しく迎えた植物に付いてきます。店で数分確認することが、その後のトラブル防止につながります。葉の裏や新芽を見て、鉢からそっと株を抜いて根を確かめ、葉のべたつき、糸状の巣、ぶよぶよした根、鉢の雑草がある株は避けましょう。持ち帰ったら、害虫がいないと確かめられるまで1〜2週間ほかの植物から離し、必要な光に合う場所に置きます。<a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">ウィスコンシン大学マディソン校エクステンション：観葉植物のお手入れ</a></p>",
       "answer": "室内に入る害虫の多くは、新しく迎えた植物に付いてきます。店で数分確認することが、その後のトラブル防止につながります。葉の裏や新芽を見て、鉢からそっと株を抜いて根を確かめ、葉のべたつき、糸状の巣、ぶよぶよした根、鉢の雑草がある株は避けましょう。持ち帰ったら、害虫がいないと確かめられるまで1〜2週間ほかの植物から離し、必要な光に合う場所に置きます。ウィスコンシン大学マディソン校エクステンション：観葉植物のお手入れ",
       "sections": [
         {
           "title": "出かける前に置き場所を確認",
-          "html": "<p>植物の見た目だけでなく、置き場所に合う株を選びます。その場所にどの程度光が入るか、暖房器具やすきま風の入るドアが近くにないか、猫や犬が触れられるかを確認しましょう。<a href=\"/ja/guides/indoor-plant-light-guide/\">室内植物の光のガイド</a>は明るさを判断する助けになります。<a href=\"/ja/guides/pet-safe-houseplants/\">観葉植物とペット</a>では、迎える前に植物の学名を確認する方法を紹介しています。</p>"
+          "html": "<p>植物の見た目だけでなく、置き場所に合う株を選びます。その場所にどの程度光が入るか、暖房器具やすきま風の入るドアが近くにないか、猫や犬が触れられるかを確認しましょう。<a href=\"/ja/guides/indoor-plant-light-guide/\">室内植物の光のガイド</a>は明るさを判断する助けになります。<a href=\"/ja/guides/pet-safe-houseplants/\">観葉植物とペット</a>では、迎える前に植物の学名を確認する方法を紹介しています。</p>\n<p>種類を決めかねたら、<a href=\"/ja/plants/finder/\">部屋に合う観葉植物を探してみましょう</a>。置き場所の明るさ、植物を育てた経験、ペットの有無についての3つの質問から候補を絞れます。</p>"
         },
         {
           "title": "葉と茎を見る",
@@ -1341,14 +1341,14 @@
       ]
     },
     "ko": {
-      "description": "실내식물을 사기 전에 잎, 해충, 뿌리, 화분을 확인하세요. 새 식물을 2주간 따로 두고 집에 적응시키는 방법도 안내합니다.",
+      "description": "집 안의 빛과 반려동물을 고려해 실내식물을 고르는 방법을 알아보세요. 매장에서 잎과 뿌리를 살피고 해충의 흔적을 확인한 뒤 새 식물을 집에 적응시키는 요령도 소개합니다.",
       "title": "건강한 실내식물을 고르고 집에 적응시키는 방법",
       "answerHtml": "<p>대부분의 해충은 새 식물과 함께 집에 들어오므로 매장에서 몇 분만 확인해도 도움이 됩니다. 잎 뒷면과 새순을 살피고 화분에서 조심히 빼 뿌리를 보세요. 잎이 끈적이거나 거미줄 같은 흔적, 무른 뿌리, 화분 속 잡초가 있으면 다른 식물을 고르세요. 집에서는 해충이 없다고 확신할 때까지 1~2주 다른 식물과 떨어뜨리고 필요한 빛에 맞는 자리를 주세요. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">위스콘신–매디슨 대학교 익스텐션: 실내식물 관리</a></p>",
       "answer": "대부분의 해충은 새 식물과 함께 집에 들어오므로 매장에서 몇 분만 확인해도 도움이 됩니다. 잎 뒷면과 새순을 살피고 화분에서 조심히 빼 뿌리를 보세요. 잎이 끈적이거나 거미줄 같은 흔적, 무른 뿌리, 화분 속 잡초가 있으면 다른 식물을 고르세요. 집에서는 해충이 없다고 확신할 때까지 1~2주 다른 식물과 떨어뜨리고 필요한 빛에 맞는 자리를 주세요. 위스콘신–매디슨 대학교 익스텐션: 실내식물 관리",
       "sections": [
         {
           "title": "사러 가기 전: 둘 자리를 알아두세요",
-          "html": "<p>식물만 보고 고르지 말고 장소에 맞춰 고르세요. 빛이 얼마나 드는지, 난방기나 외풍 있는 문 근처인지, 고양이나 개가 닿을 수 있는지 확인하세요. <a href=\"/ko/guides/indoor-plant-light-guide/\">실내식물 빛 안내</a>는 빛 판단을, <a href=\"/ko/guides/pet-safe-houseplants/\">실내식물과 반려동물</a>은 들이기 전 학명 확인을 도와줍니다.</p>"
+          "html": "<p>식물만 보고 고르지 말고 장소에 맞춰 고르세요. 빛이 얼마나 드는지, 난방기나 외풍 있는 문 근처인지, 고양이나 개가 닿을 수 있는지 확인하세요. <a href=\"/ko/guides/indoor-plant-light-guide/\">실내식물 빛 안내</a>는 빛 판단을, <a href=\"/ko/guides/pet-safe-houseplants/\">실내식물과 반려동물</a>은 들이기 전 학명 확인을 도와줍니다.</p>\n<p>어떤 종류를 살지 고민이라면 <a href=\"/ko/plants/finder/\">우리 집에 맞는 식물을 찾아보세요</a>. 둘 곳의 밝기, 식물을 키워 본 경험, 반려동물에 관한 질문 세 가지에 답하면 후보를 좁힐 수 있어요.</p>"
         },
         {
           "title": "잎과 줄기",
@@ -1374,14 +1374,14 @@
     },
     "it": {
       "seoTitle": "Come scegliere una pianta da appartamento sana",
-      "description": "Scegli una pianta sana controllando foglie, parassiti, vaso e radici. Ecco come isolarla e aiutarla ad ambientarsi nelle prime settimane a casa.",
+      "description": "Scegli una pianta adatta alla luce di casa e ai tuoi animali. Impara a controllare foglie e radici in negozio e a riconoscere i segni dei parassiti.",
       "title": "Scegliere una pianta sana e farla ambientare in casa",
       "answerHtml": "<p>La maggior parte dei parassiti entra in casa con una pianta nuova: qualche minuto di controllo in negozio vale la pena. Guarda sotto le foglie e sulle punte in crescita, sfila la pianta dal vaso per osservare le radici e lascia perdere esemplari con foglie appiccicose, ragnatele sottili, radici molli o erbacce nel vaso. A casa, tieni la nuova pianta lontana dalle altre per una o due settimane finché sei sicuro che non abbia parassiti, e sistemala dove la luce corrisponde alle sue esigenze. <a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension: houseplant care</a></p>",
       "answer": "La maggior parte dei parassiti entra in casa con una pianta nuova: qualche minuto di controllo in negozio vale la pena. Guarda sotto le foglie e sulle punte in crescita, sfila la pianta dal vaso per osservare le radici e lascia perdere esemplari con foglie appiccicose, ragnatele sottili, radici molli o erbacce nel vaso. A casa, tieni la nuova pianta lontana dalle altre per una o due settimane finché sei sicuro che non abbia parassiti, e sistemala dove la luce corrisponde alle sue esigenze. University of Wisconsin–Madison Extension: houseplant care",
       "sections": [
         {
           "title": "Prima di uscire: conosci il posto che hai scelto",
-          "html": "<p>Scegli in base alla posizione, non soltanto alla pianta. Osserva quanta luce riceve, se è vicina a un termosifone o a una porta con correnti d’aria e se gatti o cani possono raggiungerla. La <a href=\"/it/guides/indoor-plant-light-guide/\">guida alla luce in casa</a> aiuta a valutare l’illuminazione; <a href=\"/it/guides/pet-safe-houseplants/\">piante da appartamento e animali</a> spiega come verificare il nome botanico prima di portarla a casa.</p>"
+          "html": "<p>Scegli in base alla posizione, non soltanto alla pianta. Osserva quanta luce riceve, se è vicina a un termosifone o a una porta con correnti d’aria e se gatti o cani possono raggiungerla. La <a href=\"/it/guides/indoor-plant-light-guide/\">guida alla luce in casa</a> aiuta a valutare l’illuminazione; <a href=\"/it/guides/pet-safe-houseplants/\">piante da appartamento e animali</a> spiega come verificare il nome botanico prima di portarla a casa.</p>\n<p>Hai ancora dubbi sulla specie? <a href=\"/it/plants/finder/\">Trova una pianta adatta a casa tua</a> rispondendo a tre domande sulla luce, sulla tua esperienza e sugli animali domestici.</p>"
         },
         {
           "title": "Foglie e fusti",
@@ -1406,14 +1406,14 @@
       ]
     },
     "zh-Hant": {
-      "description": "選購健康室內植物的檢查步驟：觀察葉片、害蟲、根系與介質，回家後隔離並適應光線，避免急著換盆或澆水。",
+      "description": "依家中光線和寵物活動範圍挑選合適的室內植物。到店時從葉片、根系和盆土辨認健康植株、留意蟲害跡象，再逐步讓新植物適應家中的環境。",
       "title": "如何挑選健康室內植物並安頓新家",
       "answerHtml": "<p>家中的害蟲多半跟著新植物進來，因此在店裡花幾分鐘檢查很值得。看葉背與生長點，滑出盆觀察根，避開黏葉、細網、軟爛根或盆中雜草。回家後與其他植物分開一至兩週，確認沒有害蟲，並提供符合光照需求的位置。<a href=\"https://hort.extension.wisc.edu/articles/houseplant-care/\">University of Wisconsin–Madison Extension: houseplant care</a></p>",
       "answer": "家中的害蟲多半跟著新植物進來，因此在店裡花幾分鐘檢查很值得。看葉背與生長點，滑出盆觀察根，避開黏葉、細網、軟爛根或盆中雜草。回家後與其他植物分開一至兩週，確認沒有害蟲，並提供符合光照需求的位置。University of Wisconsin–Madison Extension: houseplant care",
       "sections": [
         {
           "title": "出門前先了解位置",
-          "html": "<p>依位置選植物，而不只看喜不喜歡。記下有多少光、是否靠近暖氣或有冷風的門，以及貓狗能否碰到。<a href=\"/zh-hant/guides/indoor-plant-light-guide/\">室內植物光線指南</a>協助判斷光線，<a href=\"/zh-hant/guides/pet-safe-houseplants/\">植物與寵物</a>說明帶回家前如何核對學名。</p>"
+          "html": "<p>依位置選植物，而不只看喜不喜歡。記下有多少光、是否靠近暖氣或有冷風的門，以及貓狗能否碰到。<a href=\"/zh-hant/guides/indoor-plant-light-guide/\">室內植物光線指南</a>協助判斷光線，<a href=\"/zh-hant/guides/pet-safe-houseplants/\">植物與寵物</a>說明帶回家前如何核對學名。</p>\n<p>還沒決定要買哪一種嗎？<a href=\"/zh-hant/plants/finder/\">找出適合家裡的室內植物</a>，只要回答三個關於擺放位置的光線、種植經驗與家中寵物的問題，就能縮小選擇範圍。</p>"
         },
         {
           "title": "葉片與莖",

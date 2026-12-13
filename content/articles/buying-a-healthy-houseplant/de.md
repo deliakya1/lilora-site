@@ -6,6 +6,8 @@ Die meisten Schädlinge kommen mit einer neuen Pflanze ins Haus, deshalb lohnen 
 
 Wähle für den Platz, nicht nur für die Pflanze. Notier dir, wie viel Licht die Stelle bekommt, ob sie nahe an einem Heizkörper oder einer zugigen Tür liegt und ob Katzen oder Hunde hinkommen. Unser [Lichtratgeber für Zimmerpflanzen](/de/guides/indoor-plant-light-guide/) hilft dir, das Licht einzuschätzen, und [Zimmerpflanzen und Haustiere](/de/guides/pet-safe-houseplants/) erklärt, wie du den botanischen Namen einer Pflanze prüfst, bevor sie einzieht.
 
+Du bist noch unsicher, welche Art es sein soll? [Finde eine passende Zimmerpflanze](/de/plants/finder/) mit drei Fragen zu Licht, deiner Erfahrung mit Pflanzen und Haustieren.
+
 ## Blätter und Stängel
 
 - Heb die Pflanze hoch und sieh dir beide Seiten der Blätter und die Stängel entlang an. [RHS: gesunde Pflanzen auswählen](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

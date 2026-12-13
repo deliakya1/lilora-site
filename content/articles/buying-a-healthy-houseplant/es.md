@@ -6,6 +6,8 @@ La mayoría de las plagas llegan a casa en una planta nueva, así que unos minut
 
 Elige pensando en el sitio, no solo en la planta. Fíjate en cuánta luz recibe el rincón, si está cerca de un radiador o de una puerta con corriente, y si los gatos o perros pueden llegar a él. Nuestra [guía de luz para plantas de interior](/es/guides/indoor-plant-light-guide/) te ayuda a valorar la luz, y [plantas de interior y mascotas](/es/guides/pet-safe-houseplants/) explica cómo comprobar el nombre botánico de una planta antes de llevarla a casa.
 
+¿Aún no sabes qué especie comprar? [Encuentra una planta para tu casa](/es/plants/finder/) con tres preguntas sobre la luz que recibe el rincón, tu experiencia y tus mascotas.
+
 ## Las hojas y los tallos
 
 - Levanta la planta y mira las dos caras de las hojas y a lo largo de los tallos. [RHS: cómo elegir plantas sanas](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

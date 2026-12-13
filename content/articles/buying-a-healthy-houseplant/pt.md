@@ -6,6 +6,8 @@ A maioria das pragas chega em casa numa planta nova, então alguns minutos de ve
 
 Escolha pensando no lugar, não só na planta. Repare em quanta luz o lugar recebe, se fica perto de um aquecedor ou de uma porta com corrente de ar, e se gatos ou cachorros alcançam. Nosso [guia de luz para plantas de interior](/pt/guides/indoor-plant-light-guide/) ajuda a avaliar a luz, e [plantas de interior e pets](/pt/guides/pet-safe-houseplants/) explica como conferir o nome botânico de uma planta antes de levá-la para casa.
 
+Ainda está em dúvida sobre a espécie? [Encontre uma planta para a sua casa](/pt/plants/finder/) respondendo a três perguntas sobre a luz do ambiente, sua experiência e seus animais de estimação.
+
 ## As folhas e os caules
 
 - Levante a planta e olhe os dois lados das folhas e ao longo dos caules. [RHS: como escolher plantas saudáveis](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)

@@ -6,6 +6,8 @@ Most pests arrive in a home on a new plant, so a few minutes of checking in the 
 
 Choose for the place, not just the plant. Note how much light the spot gets, whether it is near a radiator or a draughty door, and whether cats or dogs can reach it. Our [indoor plant light guide](/guides/indoor-plant-light-guide/) helps you judge the light, and [houseplants and pets](/guides/pet-safe-houseplants/) explains how to check a plant's botanical name before it comes home.
 
+Still deciding which species to buy? [Find a houseplant for your room](/plants/finder/) by answering three questions about light, your experience with plants and pets at home.
+
 ## The leaves and stems
 
 - Hold the plant up and look at both sides of the leaves and along the stems. [RHS: how to choose healthy plants](https://www.rhs.org.uk/plants/how-to-choose-healthy-plants)
