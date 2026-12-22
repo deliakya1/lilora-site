@@ -1,8 +1,14 @@
-# Moisissure blanche sur le terreau : est-ce dangereux ?
+# Moisissure sur le terreau ou taches sur les feuilles ?
 
-Une couche blanche et duveteuse sur le terreau est généralement un champignon inoffensif qui vit de la matière organique du terreau. C’est plus disgracieux que dangereux, mais c’est un signal utile : la surface reste mouillée trop longtemps, la pièce est humide et l’air n’y circule pas, ou les deux. Grattez-la, laissez le dessus du terreau sécher entre les arrosages et améliorez la circulation de l’air. Une croûte blanche et dure, c’est autre chose : il s’agit le plus souvent de sels minéraux, pas de moisissure. [Iowa State University Extension : moisissure sur les pots de tourbe](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Avant de gratter le terreau ou de traiter la plante, repérez les traces blanches. Voyez-vous des fils, des cristaux, de la poudre ou des amas cotonneux ?
 
-## De quoi s’agit-il
+## Où se trouvent les traces blanches ?
+
+- **Sur le terreau humide.** De fins filaments en surface évoquent une moisissure. Vérifiez combien de temps le terreau reste mouillé. Une croûte dure qui gagne le bord du pot suggère une accumulation de sels.
+- **Sur les feuilles.** Les cristaux blancs peuvent être des [dépôts minéraux](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) dus à l’eau calcaire ou à l’engrais. Cherchez une croûte semblable sur le bord du pot. Si les taches ressemblent à de la farine, examinez les deux faces des feuilles et les tiges pour repérer un éventuel [oïdium](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/).
+- **À la jonction des feuilles et des tiges.** Inspectez aussi les nervures. De petits insectes ovales dans des amas cotonneux évoquent des [cochenilles farineuses](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/). Consultez le [guide des ravageurs des plantes d’intérieur](/fr/guides/houseplant-pests/) avant de traiter.
+
+## De quoi se nourrit la moisissure du terreau ?
 
 La plupart des champignons qui apparaissent sur le terreau se nourrissent de matière organique morte, comme l’écorce, les fibres de bois et la tourbe, et non de racines vivantes. Le guide de l’université de Floride sur les champignons des plantes en pot indique que ces champignons ne sont pas forcément nuisibles aux plantes, et que la plupart des champignons à chapeau ne sont pas des pathogènes des plantes en pot. [UF/IFAS : champignons fréquents dans les plantes en pot](https://doi.org/10.32473/edis-PP377-2024)
 

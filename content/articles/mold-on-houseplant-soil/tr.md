@@ -1,8 +1,14 @@
-# Saksı toprağında beyaz küf: zararlı mı?
+# Saksı toprağında beyaz küf mü, yaprakta leke mi?
 
-Saksı toprağının üstündeki beyaz, pamuksu tabaka genellikle topraktaki organik maddeyle beslenen zararsız bir mantardır. Tehlikeli olmaktan çok görüntüyü bozar, ama yararlı bir işarettir: toprağın yüzeyi çok uzun süre ıslak kalıyordur, oda nemli ve havasızdır ya da ikisi birden. Tabakayı kazı, iki sulama arasında toprağın üstünün kurumasına izin ver ve hava akışını iyileştir. Sert, beyaz bir kabuk ise başka bir şeydir: o genellikle küf değil, mineral tuzlarıdır. [Iowa State Üniversitesi Extension: torf saksılarda küf](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Toprağı sıyırmadan veya bitkiye ilaç uygulamadan önce beyazlığın nerede olduğuna bak. İnce iplikler, kristaller, toz veya pamuksu kümeler görüyor musun?
 
-## Nedir?
+## Beyazlık nerede?
+
+- **Nemli toprakta.** Yüzeydeki ince iplikler küfe işaret edebilir. Toprağın ne kadar süre ıslak kaldığını kontrol et. Saksı kenarına kadar uzanan sert kabuk tuz birikimini düşündürür.
+- **Yapraklarda.** Beyaz kristaller sert sudan veya gübreden kalan [mineral birikintileri](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) olabilir. Saksı kenarında benzer bir kabuk ara. Lekeler un serpilmiş gibi görünüyorsa yaprakların iki yüzünü ve gövdeyi [külleme](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/) belirtileri açısından incele.
+- **Yaprak sapının gövdeyle birleştiği yerde.** Yaprak damarlarına da bak. Pamuksu kümelerin arasında küçük, oval böcekler görüyorsan [unlu bit](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/) olabilir. Müdahale etmeden önce [ev bitkileri zararlıları rehberine](/tr/guides/houseplant-pests/) göz at.
+
+## Saksı toprağındaki küf neyle beslenir?
 
 Saksı toprağında görülen mantarların çoğu canlı köklerle değil; ağaç kabuğu, odun lifi ve torf gibi ölü organik maddeyle beslenir. Florida Üniversitesi'nin saksı bitkilerindeki mantarlar rehberi, bu mantarların bitkilere mutlaka zarar vermediğini ve şapkalı mantar oluşturan türlerin çoğunun saksı bitkilerinde hastalık yapmadığını söylüyor. [UF/IFAS: saksı bitkilerinde sık görülen mantarlar](https://doi.org/10.32473/edis-PP377-2024)
 
