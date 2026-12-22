@@ -1,8 +1,14 @@
-# Moho blanco en la tierra de las plantas de interior: ¿es dañino?
+# ¿Moho blanco en la tierra o manchas en las hojas?
 
-Una capa blanca y algodonosa encima del sustrato suele ser un hongo inofensivo que vive de la materia orgánica del sustrato. Es más feo que peligroso, pero es una señal útil: la superficie se queda mojada demasiado tiempo, la habitación es húmeda y sin corriente de aire, o ambas cosas. Ráspalo, deja que la parte superior del sustrato se seque entre riegos y mejora la ventilación. Una costra blanca y dura es otra cosa: suele tratarse de sales minerales, no de moho. [Iowa State University Extension: moho en macetas de turba](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Antes de retirar tierra o pulverizar la planta, fíjate en dónde aparece el material blanco y si forma hilos, cristales, polvo o copos de algodón.
 
-## Qué es
+## ¿Dónde aparece?
+
+- **En el sustrato húmedo.** Los hilos finos en la superficie apuntan a moho. Comprueba cuánto tarda en secarse. Una costra dura que llega al borde de la maceta sugiere acumulación de sales.
+- **En las hojas.** Los cristales blancos pueden ser [depósitos minerales](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) del agua dura o del abono. Busca una costra parecida en el borde de la maceta. Si las manchas parecen de harina, revisa ambas caras de las hojas y los tallos por si hay [oídio](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/).
+- **En la unión de las hojas con el tallo.** Examina también los nervios. Si ves insectos ovalados entre pequeños copos de algodón, podría ser [cochinilla algodonosa](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/). Consulta la [guía de plagas de interior](/es/guides/houseplant-pests/) antes de tratar la planta.
+
+## ¿De qué se alimenta el moho del sustrato?
 
 La mayoría de los hongos que aparecen en el sustrato se alimentan de materia orgánica muerta, como corteza, fibra de madera y turba, no de raíces vivas. La guía de la Universidad de Florida sobre los hongos en plantas en maceta dice que estos hongos no son necesariamente dañinos para las plantas, y que la mayoría de los hongos que forman setas no son patógenos de las plantas en maceta. [UF/IFAS: setas frecuentes en plantas en maceta](https://doi.org/10.32473/edis-PP377-2024)
 

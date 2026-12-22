@@ -1,8 +1,14 @@
-# Weißer Schimmel auf der Blumenerde: ist er schädlich?
+# Weißer Schimmel auf der Erde oder Flecken auf den Blättern?
 
-Eine weiße, flaumige Schicht auf der Blumenerde ist meist ein harmloser Pilz, der von organischem Material in der Erde lebt. Er ist eher unschön als gefährlich, aber ein nützliches Signal: Die Oberfläche bleibt zu lange nass, der Raum ist feucht und die Luft steht, oder beides. Kratz ihn ab, lass die obere Erdschicht zwischen dem Gießen abtrocknen und sorg für mehr Luftbewegung. Eine harte, weiße Kruste ist etwas anderes: Das sind meist Mineralsalze, kein Schimmel. [Iowa State University Extension: Schimmel auf Torftöpfen](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Bevor du Erde abträgst oder die Pflanze besprühst, schau genau hin. Wo siehst du weiße Fäden, Kristalle, Pulver oder watteartige Büschel?
 
-## Was es ist
+## Wo sitzt der weiße Belag?
+
+- **Auf feuchter Blumenerde.** Feine Fäden an der Oberfläche deuten auf Schimmel hin. Prüfe, wie lange die Erde nass bleibt. Eine harte Kruste bis zum Topfrand spricht für Salzablagerungen.
+- **Auf den Blättern.** Weiße Kristalle können [Mineralablagerungen](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) aus hartem Wasser oder Dünger sein. Suche am Topfrand nach einer ähnlichen Kruste. Wirken die Flecken wie mit Mehl bestäubt, prüfe Blattoberseiten, Unterseiten und Stängel auf [Echten Mehltau](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/).
+- **An den Blattachseln.** Schau auch entlang der Blattadern nach. Kleine ovale Insekten in watteartigen Büscheln deuten auf [Wollläuse](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/) hin. Vergleiche die Merkmale vor der Behandlung mit unserem [Ratgeber zu Schädlingen an Zimmerpflanzen](/de/guides/houseplant-pests/).
+
+## Wovon lebt Schimmel auf Blumenerde?
 
 Die meisten Pilze, die auf Blumenerde erscheinen, ernähren sich von abgestorbenem organischem Material wie Rinde, Holzfasern und Torf, nicht von lebenden Wurzeln. Der Leitfaden der University of Florida zu Pilzen in Topfpflanzen sagt, dass diese Pilze Pflanzen nicht unbedingt schaden und dass die meisten Hutpilze keine Krankheitserreger von Topfpflanzen sind. [UF/IFAS: häufige Pilze in Topfpflanzen](https://doi.org/10.32473/edis-PP377-2024)
 

@@ -1,8 +1,14 @@
-# White mould on houseplant soil: is it harmful?
+# White mould on houseplant soil or marks on the leaves?
 
-A white, fuzzy layer on top of the potting mix is usually a harmless fungus living on organic matter in the mix. It is unsightly rather than dangerous, but it is a useful signal: the surface is staying wet for too long, the room is humid and still, or both. Scrape it off, let the top of the mix dry between waterings, and improve airflow. A hard, white crust is a different thing: that is usually mineral salts, not mould. [Iowa State University Extension: mould on peat pots](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Check where the white material sits before scraping the soil or spraying the plant. Look for fine threads, dry crystals, powder or cottony clumps.
 
-## What it is
+## Where do you see it?
+
+- **On damp potting mix.** Fine threads across the surface suggest mould. Check how long the mix stays wet. A hard crust extending onto the pot rim suggests salt buildup.
+- **On leaves.** White crystals can be [mineral deposits](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) from hard water or fertiliser. Check the rim for a similar crust. If patches look dusted with flour, inspect both sides of the leaves and the stems for [powdery mildew](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/).
+- **Where leaves join stems.** Look closely along the veins too. Small oval insects tucked into cottony clumps suggest [mealybugs](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/). Compare them with the [houseplant pest guide](/guides/houseplant-pests/) before treating.
+
+## What feeds mould on potting mix?
 
 Most fungi that appear on potting mix feed on dead organic material, such as bark, wood fibre and peat, not on living roots. The University of Florida's guide to fungi in potted plants says these fungi are not necessarily harmful to plants, and that most mushroom-forming fungi are not pathogens of potted plants. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 

@@ -1,8 +1,14 @@
-# Mofo branco na terra das plantas de interior: faz mal?
+# Mofo branco na terra ou manchas nas folhas?
 
-Uma camada branca e felpuda em cima do substrato geralmente é um fungo inofensivo que vive da matéria orgânica do substrato. É mais feio do que perigoso, mas é um sinal útil: a superfície está ficando molhada por tempo demais, o cômodo está úmido e sem circulação de ar, ou as duas coisas. Raspe, deixe a parte de cima do substrato secar entre as regas e melhore a ventilação. Uma crosta branca e dura é outra coisa: geralmente são sais minerais, não mofo. [Iowa State University Extension: mofo em vasos de turfa](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Antes de raspar a terra ou pulverizar a planta, veja onde aparecem as marcas brancas. Procure fios finos, cristais, pó ou tufos de algodão.
 
-## O que é
+## Onde aparece a parte branca?
+
+- **No substrato úmido.** Fios finos na superfície sugerem mofo. Veja quanto tempo o substrato fica molhado. Uma crosta dura que chega à borda do vaso pode indicar acúmulo de sais.
+- **Nas folhas.** Cristais brancos podem ser [depósitos minerais](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) da água dura ou do adubo. Procure uma crosta parecida na borda do vaso. Se as manchas parecem farinha, examine os dois lados das folhas e os caules em busca de sinais de [oídio](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/).
+- **Na junção das folhas com o caule.** Examine também as nervuras. Pequenos insetos ovais em tufos de algodão podem ser [cochonilhas-farinhentas](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/). Confira o [guia de pragas de plantas de interior](/pt/guides/houseplant-pests/) antes de tratar.
+
+## Do que se alimenta o mofo no substrato?
 
 A maioria dos fungos que aparecem no substrato se alimenta de matéria orgânica morta, como casca, fibra de madeira e turfa, e não de raízes vivas. O guia da Universidade da Flórida sobre fungos em plantas de vaso diz que esses fungos não são necessariamente prejudiciais às plantas, e que a maioria dos fungos que formam cogumelos não são patógenos de plantas em vaso. [UF/IFAS: cogumelos comuns em plantas de vaso](https://doi.org/10.32473/edis-PP377-2024)
 

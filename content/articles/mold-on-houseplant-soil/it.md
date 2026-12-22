@@ -1,8 +1,14 @@
-# Muffa bianca sul terriccio: è dannosa?
+# Muffa bianca sul terriccio o macchie sulle foglie?
 
-Uno strato bianco e lanuginoso sul substrato è di solito un fungo innocuo che vive della materia organica presente. È più antiestetico che pericoloso, ma fornisce un segnale utile: la superficie rimane bagnata troppo a lungo, la stanza è umida e poco ventilata, oppure entrambe le cose. Rimuovilo, lascia asciugare la parte superiore tra le annaffiature e migliora il ricambio d’aria. Una crosta bianca dura è diversa: di solito sono sali minerali, non muffa. [Iowa State University Extension: mould on peat pots](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+Prima di raschiare il terriccio o spruzzare un prodotto, osserva dove compaiono le tracce bianche. Vedi filamenti, cristalli, polvere o ciuffi di cotone?
 
-## Di cosa si tratta
+## Dove vedi le tracce bianche?
+
+- **Sul terriccio umido.** Sottili filamenti in superficie fanno pensare alla muffa. Controlla quanto a lungo il terriccio resta bagnato. Una crosta dura che arriva al bordo del vaso suggerisce un accumulo di sali.
+- **Sulle foglie.** I cristalli bianchi possono essere [depositi minerali](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants) dovuti all’acqua dura o al concime. Cerca una crosta simile sul bordo del vaso. Se le macchie sembrano farina, esamina entrambe le facce delle foglie e i fusti per individuare eventuali segni di [oidio](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/).
+- **Dove il picciolo si unisce al fusto.** Controlla anche le nervature. Piccoli insetti ovali in ciuffi cotonosi potrebbero essere [cocciniglie farinose](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/). Consulta la [guida ai parassiti delle piante](/it/guides/houseplant-pests/) prima di intervenire.
+
+## Di cosa si nutre la muffa sul terriccio?
 
 La maggior parte dei funghi che compare sul substrato si nutre di materiale organico morto, come corteccia, fibra di legno e torba, non di radici vive. La guida di University of Florida sui funghi nei vasi spiega che non sono necessariamente dannosi e che la maggior parte dei funghi che produce corpi fruttiferi non è patogena per le piante in vaso. [UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 

@@ -6502,7 +6502,7 @@
     "type": "post",
     "category": "problems",
     "published": "2026-10-23",
-    "reviewed": "2026-12-01",
+    "reviewed": "2026-12-22",
     "inlineImages": [
       "/assets/images/guides/soil-fuzz-comparison.webp",
       "/assets/images/guides/soil-mineral-crust.webp"
@@ -6527,6 +6527,18 @@
       {
         "name": "University of Maryland Extension: algae and fungal growth on the soil of indoor plants",
         "url": "https://extension.umd.edu/resource/algae-and-fungal-growth-soil-indoor-plants"
+      },
+      {
+        "name": "University of Maryland Extension · Mineral and Fertilizer Salt Deposits on Indoor Plants",
+        "url": "https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants"
+      },
+      {
+        "name": "University of Wisconsin–Madison Extension · Powdery Mildew – Herbaceous Ornamentals",
+        "url": "https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/"
+      },
+      {
+        "name": "University of California IPM · Houseplant Problems",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/"
       }
     ],
     "related": [
@@ -6535,13 +6547,17 @@
       "tap-water-for-houseplants"
     ],
     "en": {
-      "description": "White fuzz on potting mix is usually a harmless fungus that signals wet, still conditions. How to tell it from salt crust, remove it and prevent it.",
-      "title": "White mould on houseplant soil: is it harmful?",
-      "answerHtml": "<p>A white, fuzzy layer on top of the potting mix is usually a harmless fungus living on organic matter in the mix. It is unsightly rather than dangerous, but it is a useful signal: the surface is staying wet for too long, the room is humid and still, or both. Scrape it off, let the top of the mix dry between waterings, and improve airflow. A hard, white crust is a different thing: that is usually mineral salts, not mould. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension: mould on peat pots</a></p>",
-      "answer": "A white, fuzzy layer on top of the potting mix is usually a harmless fungus living on organic matter in the mix. It is unsightly rather than dangerous, but it is a useful signal: the surface is staying wet for too long, the room is humid and still, or both. Scrape it off, let the top of the mix dry between waterings, and improve airflow. A hard, white crust is a different thing: that is usually mineral salts, not mould. Iowa State University Extension: mould on peat pots",
+      "description": "Check where the white material sits before scraping the soil or spraying the plant. Look for fine threads, dry crystals, powder or cottony clumps.",
+      "title": "White mould on houseplant soil or marks on the leaves?",
+      "answerHtml": "<p>Check where the white material sits before scraping the soil or spraying the plant. Look for fine threads, dry crystals, powder or cottony clumps.</p>",
+      "answer": "Check where the white material sits before scraping the soil or spraying the plant. Look for fine threads, dry crystals, powder or cottony clumps.",
       "sections": [
         {
-          "title": "What it is",
+          "title": "Where do you see it?",
+          "html": "<ul><li><strong>On damp potting mix.</strong> Fine threads across the surface suggest mould. Check how long the mix stays wet. A hard crust extending onto the pot rim suggests salt buildup.</li><li><strong>On leaves.</strong> White crystals can be <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">mineral deposits</a> from hard water or fertiliser. Check the rim for a similar crust. If patches look dusted with flour, inspect both sides of the leaves and the stems for <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">powdery mildew</a>.</li><li><strong>Where leaves join stems.</strong> Look closely along the veins too. Small oval insects tucked into cottony clumps suggest <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">mealybugs</a>. Compare them with the <a href=\"/guides/houseplant-pests/\">houseplant pest guide</a> before treating.</li></ul>"
+        },
+        {
+          "title": "What feeds mould on potting mix?",
           "html": "<p>Most fungi that appear on potting mix feed on dead organic material, such as bark, wood fibre and peat, not on living roots. The University of Florida's guide to fungi in potted plants says these fungi are not necessarily harmful to plants, and that most mushroom-forming fungi are not pathogens of potted plants. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: mushrooms commonly encountered in potted plants</a></p>\n<p>The same guide lists the conditions that encourage them: high moisture, high humidity, poor drainage, high organic matter, low light and warmth. Overwatering, it notes, can encourage fungal growth. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: mushrooms commonly encountered in potted plants</a></p>"
         },
         {
@@ -6567,13 +6583,17 @@
       ]
     },
     "tr": {
-      "description": "Saksı toprağındaki beyaz pamuksu tabaka genellikle ıslak ve havasız koşulları gösteren zararsız bir mantardır. Tuz kabuğundan ayırt et, temizle, önle.",
-      "title": "Saksı toprağında beyaz küf: zararlı mı?",
-      "answerHtml": "<p>Saksı toprağının üstündeki beyaz, pamuksu tabaka genellikle topraktaki organik maddeyle beslenen zararsız bir mantardır. Tehlikeli olmaktan çok görüntüyü bozar, ama yararlı bir işarettir: toprağın yüzeyi çok uzun süre ıslak kalıyordur, oda nemli ve havasızdır ya da ikisi birden. Tabakayı kazı, iki sulama arasında toprağın üstünün kurumasına izin ver ve hava akışını iyileştir. Sert, beyaz bir kabuk ise başka bir şeydir: o genellikle küf değil, mineral tuzlarıdır. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State Üniversitesi Extension: torf saksılarda küf</a></p>",
-      "answer": "Saksı toprağının üstündeki beyaz, pamuksu tabaka genellikle topraktaki organik maddeyle beslenen zararsız bir mantardır. Tehlikeli olmaktan çok görüntüyü bozar, ama yararlı bir işarettir: toprağın yüzeyi çok uzun süre ıslak kalıyordur, oda nemli ve havasızdır ya da ikisi birden. Tabakayı kazı, iki sulama arasında toprağın üstünün kurumasına izin ver ve hava akışını iyileştir. Sert, beyaz bir kabuk ise başka bir şeydir: o genellikle küf değil, mineral tuzlarıdır. Iowa State Üniversitesi Extension: torf saksılarda küf",
+      "description": "Toprağı sıyırmadan veya bitkiye ilaç uygulamadan önce beyazlığın nerede olduğuna bak. İnce iplikler, kristaller, toz veya pamuksu kümeler görüyor musun?",
+      "title": "Saksı toprağında beyaz küf mü, yaprakta leke mi?",
+      "answerHtml": "<p>Toprağı sıyırmadan veya bitkiye ilaç uygulamadan önce beyazlığın nerede olduğuna bak. İnce iplikler, kristaller, toz veya pamuksu kümeler görüyor musun?</p>",
+      "answer": "Toprağı sıyırmadan veya bitkiye ilaç uygulamadan önce beyazlığın nerede olduğuna bak. İnce iplikler, kristaller, toz veya pamuksu kümeler görüyor musun?",
       "sections": [
         {
-          "title": "Nedir?",
+          "title": "Beyazlık nerede?",
+          "html": "<ul><li><strong>Nemli toprakta.</strong> Yüzeydeki ince iplikler küfe işaret edebilir. Toprağın ne kadar süre ıslak kaldığını kontrol et. Saksı kenarına kadar uzanan sert kabuk tuz birikimini düşündürür.</li><li><strong>Yapraklarda.</strong> Beyaz kristaller sert sudan veya gübreden kalan <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">mineral birikintileri</a> olabilir. Saksı kenarında benzer bir kabuk ara. Lekeler un serpilmiş gibi görünüyorsa yaprakların iki yüzünü ve gövdeyi <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">külleme</a> belirtileri açısından incele.</li><li><strong>Yaprak sapının gövdeyle birleştiği yerde.</strong> Yaprak damarlarına da bak. Pamuksu kümelerin arasında küçük, oval böcekler görüyorsan <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">unlu bit</a> olabilir. Müdahale etmeden önce <a href=\"/tr/guides/houseplant-pests/\">ev bitkileri zararlıları rehberine</a> göz at.</li></ul>"
+        },
+        {
+          "title": "Saksı toprağındaki küf neyle beslenir?",
           "html": "<p>Saksı toprağında görülen mantarların çoğu canlı köklerle değil; ağaç kabuğu, odun lifi ve torf gibi ölü organik maddeyle beslenir. Florida Üniversitesi'nin saksı bitkilerindeki mantarlar rehberi, bu mantarların bitkilere mutlaka zarar vermediğini ve şapkalı mantar oluşturan türlerin çoğunun saksı bitkilerinde hastalık yapmadığını söylüyor. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: saksı bitkilerinde sık görülen mantarlar</a></p>\n<p>Aynı rehber onları teşvik eden koşulları da sıralıyor: yüksek nem, nemli hava, kötü drenaj, bol organik madde, az ışık ve sıcaklık. Rehbere göre fazla sulama da mantar büyümesini teşvik edebilir. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: saksı bitkilerinde sık görülen mantarlar</a></p>"
         },
         {
@@ -6599,14 +6619,17 @@
       ]
     },
     "es": {
-      "description": "La pelusa blanca del sustrato suele ser un hongo inofensivo que avisa de humedad y aire quieto. Cómo distinguirla de la costra de sal, quitarla y evitarla.",
-      "seoTitle": "Moho blanco en la tierra de las plantas: ¿es malo?",
-      "title": "Moho blanco en la tierra de las plantas de interior: ¿es dañino?",
-      "answerHtml": "<p>Una capa blanca y algodonosa encima del sustrato suele ser un hongo inofensivo que vive de la materia orgánica del sustrato. Es más feo que peligroso, pero es una señal útil: la superficie se queda mojada demasiado tiempo, la habitación es húmeda y sin corriente de aire, o ambas cosas. Ráspalo, deja que la parte superior del sustrato se seque entre riegos y mejora la ventilación. Una costra blanca y dura es otra cosa: suele tratarse de sales minerales, no de moho. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension: moho en macetas de turba</a></p>",
-      "answer": "Una capa blanca y algodonosa encima del sustrato suele ser un hongo inofensivo que vive de la materia orgánica del sustrato. Es más feo que peligroso, pero es una señal útil: la superficie se queda mojada demasiado tiempo, la habitación es húmeda y sin corriente de aire, o ambas cosas. Ráspalo, deja que la parte superior del sustrato se seque entre riegos y mejora la ventilación. Una costra blanca y dura es otra cosa: suele tratarse de sales minerales, no de moho. Iowa State University Extension: moho en macetas de turba",
+      "description": "Antes de retirar tierra o pulverizar la planta, fíjate en dónde aparece el material blanco y si forma hilos, cristales, polvo o copos de algodón.",
+      "title": "¿Moho blanco en la tierra o manchas en las hojas?",
+      "answerHtml": "<p>Antes de retirar tierra o pulverizar la planta, fíjate en dónde aparece el material blanco y si forma hilos, cristales, polvo o copos de algodón.</p>",
+      "answer": "Antes de retirar tierra o pulverizar la planta, fíjate en dónde aparece el material blanco y si forma hilos, cristales, polvo o copos de algodón.",
       "sections": [
         {
-          "title": "Qué es",
+          "title": "¿Dónde aparece?",
+          "html": "<ul><li><strong>En el sustrato húmedo.</strong> Los hilos finos en la superficie apuntan a moho. Comprueba cuánto tarda en secarse. Una costra dura que llega al borde de la maceta sugiere acumulación de sales.</li><li><strong>En las hojas.</strong> Los cristales blancos pueden ser <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">depósitos minerales</a> del agua dura o del abono. Busca una costra parecida en el borde de la maceta. Si las manchas parecen de harina, revisa ambas caras de las hojas y los tallos por si hay <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">oídio</a>.</li><li><strong>En la unión de las hojas con el tallo.</strong> Examina también los nervios. Si ves insectos ovalados entre pequeños copos de algodón, podría ser <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">cochinilla algodonosa</a>. Consulta la <a href=\"/es/guides/houseplant-pests/\">guía de plagas de interior</a> antes de tratar la planta.</li></ul>"
+        },
+        {
+          "title": "¿De qué se alimenta el moho del sustrato?",
           "html": "<p>La mayoría de los hongos que aparecen en el sustrato se alimentan de materia orgánica muerta, como corteza, fibra de madera y turba, no de raíces vivas. La guía de la Universidad de Florida sobre los hongos en plantas en maceta dice que estos hongos no son necesariamente dañinos para las plantas, y que la mayoría de los hongos que forman setas no son patógenos de las plantas en maceta. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: setas frecuentes en plantas en maceta</a></p>\n<p>La misma guía enumera las condiciones que los favorecen: mucha humedad en el sustrato, humedad ambiental alta, mal drenaje, mucha materia orgánica, poca luz y calor. Regar en exceso, señala, puede favorecer el crecimiento de hongos. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: setas frecuentes en plantas en maceta</a></p>"
         },
         {
@@ -6632,14 +6655,17 @@
       ]
     },
     "de": {
-      "description": "Weißer Flaum auf der Blumenerde ist meist ein harmloser Pilz, der Nässe und stehende Luft anzeigt. So erkennst du ihn neben Salzkruste und wirst ihn los.",
-      "seoTitle": "Weißer Schimmel auf der Blumenerde: schädlich?",
-      "title": "Weißer Schimmel auf der Blumenerde: ist er schädlich?",
-      "answerHtml": "<p>Eine weiße, flaumige Schicht auf der Blumenerde ist meist ein harmloser Pilz, der von organischem Material in der Erde lebt. Er ist eher unschön als gefährlich, aber ein nützliches Signal: Die Oberfläche bleibt zu lange nass, der Raum ist feucht und die Luft steht, oder beides. Kratz ihn ab, lass die obere Erdschicht zwischen dem Gießen abtrocknen und sorg für mehr Luftbewegung. Eine harte, weiße Kruste ist etwas anderes: Das sind meist Mineralsalze, kein Schimmel. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension: Schimmel auf Torftöpfen</a></p>",
-      "answer": "Eine weiße, flaumige Schicht auf der Blumenerde ist meist ein harmloser Pilz, der von organischem Material in der Erde lebt. Er ist eher unschön als gefährlich, aber ein nützliches Signal: Die Oberfläche bleibt zu lange nass, der Raum ist feucht und die Luft steht, oder beides. Kratz ihn ab, lass die obere Erdschicht zwischen dem Gießen abtrocknen und sorg für mehr Luftbewegung. Eine harte, weiße Kruste ist etwas anderes: Das sind meist Mineralsalze, kein Schimmel. Iowa State University Extension: Schimmel auf Torftöpfen",
+      "description": "Bevor du Erde abträgst oder die Pflanze besprühst, schau genau hin. Wo siehst du weiße Fäden, Kristalle, Pulver oder watteartige Büschel?",
+      "title": "Weißer Schimmel auf der Erde oder Flecken auf den Blättern?",
+      "answerHtml": "<p>Bevor du Erde abträgst oder die Pflanze besprühst, schau genau hin. Wo siehst du weiße Fäden, Kristalle, Pulver oder watteartige Büschel?</p>",
+      "answer": "Bevor du Erde abträgst oder die Pflanze besprühst, schau genau hin. Wo siehst du weiße Fäden, Kristalle, Pulver oder watteartige Büschel?",
       "sections": [
         {
-          "title": "Was es ist",
+          "title": "Wo sitzt der weiße Belag?",
+          "html": "<ul><li><strong>Auf feuchter Blumenerde.</strong> Feine Fäden an der Oberfläche deuten auf Schimmel hin. Prüfe, wie lange die Erde nass bleibt. Eine harte Kruste bis zum Topfrand spricht für Salzablagerungen.</li><li><strong>Auf den Blättern.</strong> Weiße Kristalle können <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">Mineralablagerungen</a> aus hartem Wasser oder Dünger sein. Suche am Topfrand nach einer ähnlichen Kruste. Wirken die Flecken wie mit Mehl bestäubt, prüfe Blattoberseiten, Unterseiten und Stängel auf <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">Echten Mehltau</a>.</li><li><strong>An den Blattachseln.</strong> Schau auch entlang der Blattadern nach. Kleine ovale Insekten in watteartigen Büscheln deuten auf <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">Wollläuse</a> hin. Vergleiche die Merkmale vor der Behandlung mit unserem <a href=\"/de/guides/houseplant-pests/\">Ratgeber zu Schädlingen an Zimmerpflanzen</a>.</li></ul>"
+        },
+        {
+          "title": "Wovon lebt Schimmel auf Blumenerde?",
           "html": "<p>Die meisten Pilze, die auf Blumenerde erscheinen, ernähren sich von abgestorbenem organischem Material wie Rinde, Holzfasern und Torf, nicht von lebenden Wurzeln. Der Leitfaden der University of Florida zu Pilzen in Topfpflanzen sagt, dass diese Pilze Pflanzen nicht unbedingt schaden und dass die meisten Hutpilze keine Krankheitserreger von Topfpflanzen sind. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: häufige Pilze in Topfpflanzen</a></p>\n<p>Derselbe Leitfaden nennt die Bedingungen, die sie begünstigen: viel Nässe, hohe Luftfeuchtigkeit, schlechte Drainage, viel organisches Material, wenig Licht und Wärme. Zu viel Gießen, heißt es dort, kann Pilzwachstum fördern. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: häufige Pilze in Topfpflanzen</a></p>"
         },
         {
@@ -6665,14 +6691,17 @@
       ]
     },
     "pt": {
-      "description": "A penugem branca no substrato costuma ser um fungo inofensivo que indica umidade e ar parado. Como diferenciar da crosta de sal, remover e evitar.",
-      "seoTitle": "Mofo branco na terra das plantas: faz mal?",
-      "title": "Mofo branco na terra das plantas de interior: faz mal?",
-      "answerHtml": "<p>Uma camada branca e felpuda em cima do substrato geralmente é um fungo inofensivo que vive da matéria orgânica do substrato. É mais feio do que perigoso, mas é um sinal útil: a superfície está ficando molhada por tempo demais, o cômodo está úmido e sem circulação de ar, ou as duas coisas. Raspe, deixe a parte de cima do substrato secar entre as regas e melhore a ventilação. Uma crosta branca e dura é outra coisa: geralmente são sais minerais, não mofo. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension: mofo em vasos de turfa</a></p>",
-      "answer": "Uma camada branca e felpuda em cima do substrato geralmente é um fungo inofensivo que vive da matéria orgânica do substrato. É mais feio do que perigoso, mas é um sinal útil: a superfície está ficando molhada por tempo demais, o cômodo está úmido e sem circulação de ar, ou as duas coisas. Raspe, deixe a parte de cima do substrato secar entre as regas e melhore a ventilação. Uma crosta branca e dura é outra coisa: geralmente são sais minerais, não mofo. Iowa State University Extension: mofo em vasos de turfa",
+      "description": "Antes de raspar a terra ou pulverizar a planta, veja onde aparecem as marcas brancas. Procure fios finos, cristais, pó ou tufos de algodão.",
+      "title": "Mofo branco na terra ou manchas nas folhas?",
+      "answerHtml": "<p>Antes de raspar a terra ou pulverizar a planta, veja onde aparecem as marcas brancas. Procure fios finos, cristais, pó ou tufos de algodão.</p>",
+      "answer": "Antes de raspar a terra ou pulverizar a planta, veja onde aparecem as marcas brancas. Procure fios finos, cristais, pó ou tufos de algodão.",
       "sections": [
         {
-          "title": "O que é",
+          "title": "Onde aparece a parte branca?",
+          "html": "<ul><li><strong>No substrato úmido.</strong> Fios finos na superfície sugerem mofo. Veja quanto tempo o substrato fica molhado. Uma crosta dura que chega à borda do vaso pode indicar acúmulo de sais.</li><li><strong>Nas folhas.</strong> Cristais brancos podem ser <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">depósitos minerais</a> da água dura ou do adubo. Procure uma crosta parecida na borda do vaso. Se as manchas parecem farinha, examine os dois lados das folhas e os caules em busca de sinais de <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">oídio</a>.</li><li><strong>Na junção das folhas com o caule.</strong> Examine também as nervuras. Pequenos insetos ovais em tufos de algodão podem ser <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">cochonilhas-farinhentas</a>. Confira o <a href=\"/pt/guides/houseplant-pests/\">guia de pragas de plantas de interior</a> antes de tratar.</li></ul>"
+        },
+        {
+          "title": "Do que se alimenta o mofo no substrato?",
           "html": "<p>A maioria dos fungos que aparecem no substrato se alimenta de matéria orgânica morta, como casca, fibra de madeira e turfa, e não de raízes vivas. O guia da Universidade da Flórida sobre fungos em plantas de vaso diz que esses fungos não são necessariamente prejudiciais às plantas, e que a maioria dos fungos que formam cogumelos não são patógenos de plantas em vaso. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: cogumelos comuns em plantas de vaso</a></p>\n<p>O mesmo guia lista as condições que os favorecem: muita umidade no substrato, umidade do ar alta, drenagem ruim, muita matéria orgânica, pouca luz e calor. Regar demais, segundo o guia, pode estimular o crescimento de fungos. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: cogumelos comuns em plantas de vaso</a></p>"
         },
         {
@@ -6698,14 +6727,17 @@
       ]
     },
     "fr": {
-      "description": "Le duvet blanc sur le terreau est souvent un champignon inoffensif qui signale humidité et air stagnant. Le distinguer du sel, l’enlever et l’éviter.",
-      "seoTitle": "Moisissure blanche sur le terreau : danger ?",
-      "title": "Moisissure blanche sur le terreau : est-ce dangereux ?",
-      "answerHtml": "<p>Une couche blanche et duveteuse sur le terreau est généralement un champignon inoffensif qui vit de la matière organique du terreau. C’est plus disgracieux que dangereux, mais c’est un signal utile : la surface reste mouillée trop longtemps, la pièce est humide et l’air n’y circule pas, ou les deux. Grattez-la, laissez le dessus du terreau sécher entre les arrosages et améliorez la circulation de l’air. Une croûte blanche et dure, c’est autre chose : il s’agit le plus souvent de sels minéraux, pas de moisissure. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension : moisissure sur les pots de tourbe</a></p>",
-      "answer": "Une couche blanche et duveteuse sur le terreau est généralement un champignon inoffensif qui vit de la matière organique du terreau. C’est plus disgracieux que dangereux, mais c’est un signal utile : la surface reste mouillée trop longtemps, la pièce est humide et l’air n’y circule pas, ou les deux. Grattez-la, laissez le dessus du terreau sécher entre les arrosages et améliorez la circulation de l’air. Une croûte blanche et dure, c’est autre chose : il s’agit le plus souvent de sels minéraux, pas de moisissure. Iowa State University Extension : moisissure sur les pots de tourbe",
+      "description": "Avant de gratter le terreau ou de traiter la plante, repérez les traces blanches. Voyez-vous des fils, des cristaux, de la poudre ou des amas cotonneux ?",
+      "title": "Moisissure sur le terreau ou taches sur les feuilles ?",
+      "answerHtml": "<p>Avant de gratter le terreau ou de traiter la plante, repérez les traces blanches. Voyez-vous des fils, des cristaux, de la poudre ou des amas cotonneux ?</p>",
+      "answer": "Avant de gratter le terreau ou de traiter la plante, repérez les traces blanches. Voyez-vous des fils, des cristaux, de la poudre ou des amas cotonneux ?",
       "sections": [
         {
-          "title": "De quoi s’agit-il",
+          "title": "Où se trouvent les traces blanches ?",
+          "html": "<ul><li><strong>Sur le terreau humide.</strong> De fins filaments en surface évoquent une moisissure. Vérifiez combien de temps le terreau reste mouillé. Une croûte dure qui gagne le bord du pot suggère une accumulation de sels.</li><li><strong>Sur les feuilles.</strong> Les cristaux blancs peuvent être des <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">dépôts minéraux</a> dus à l’eau calcaire ou à l’engrais. Cherchez une croûte semblable sur le bord du pot. Si les taches ressemblent à de la farine, examinez les deux faces des feuilles et les tiges pour repérer un éventuel <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">oïdium</a>.</li><li><strong>À la jonction des feuilles et des tiges.</strong> Inspectez aussi les nervures. De petits insectes ovales dans des amas cotonneux évoquent des <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">cochenilles farineuses</a>. Consultez le <a href=\"/fr/guides/houseplant-pests/\">guide des ravageurs des plantes d’intérieur</a> avant de traiter.</li></ul>"
+        },
+        {
+          "title": "De quoi se nourrit la moisissure du terreau ?",
           "html": "<p>La plupart des champignons qui apparaissent sur le terreau se nourrissent de matière organique morte, comme l’écorce, les fibres de bois et la tourbe, et non de racines vivantes. Le guide de l’université de Floride sur les champignons des plantes en pot indique que ces champignons ne sont pas forcément nuisibles aux plantes, et que la plupart des champignons à chapeau ne sont pas des pathogènes des plantes en pot. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS : champignons fréquents dans les plantes en pot</a></p>\n<p>Le même guide énumère les conditions qui les favorisent : beaucoup d’humidité, une forte humidité de l’air, un mauvais drainage, beaucoup de matière organique, peu de lumière et la chaleur. L’excès d’arrosage, note-t-il, peut favoriser le développement des champignons. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS : champignons fréquents dans les plantes en pot</a></p>"
         },
         {
@@ -6731,13 +6763,17 @@
       ]
     },
     "ja": {
-      "description": "用土の白い綿毛は、通常は無害な菌で、湿りすぎや空気の停滞を示します。塩類との見分け方、取り除き方、予防方法を紹介します。",
-      "title": "観葉植物の土に白いカビ：害はある？",
-      "answerHtml": "<p>培養土の上にできる白いふわふわした層は、多くの場合、土の有機物を栄養にする無害な菌です。危険というより見た目の問題ですが、土の表面が長くぬれすぎている、部屋が湿って空気が動かない、またはその両方を知らせる手がかりになります。取り除き、水やりの間に上部の土を乾かし、風通しを改善しましょう。硬い白い固まりは別物で、通常はカビではなくミネラル由来の塩類です。<a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">アイオワ州立大学エクステンション：ピート鉢のカビ</a></p>",
-      "answer": "培養土の上にできる白いふわふわした層は、多くの場合、土の有機物を栄養にする無害な菌です。危険というより見た目の問題ですが、土の表面が長くぬれすぎている、部屋が湿って空気が動かない、またはその両方を知らせる手がかりになります。取り除き、水やりの間に上部の土を乾かし、風通しを改善しましょう。硬い白い固まりは別物で、通常はカビではなくミネラル由来の塩類です。アイオワ州立大学エクステンション：ピート鉢のカビ",
+      "description": "土を削ったり薬剤を散布したりする前に、白いものがどこにあるか確かめましょう。細い糸、結晶、粉、綿の塊のどれに見えますか？",
+      "title": "観葉植物の土に白いカビ？葉の白い跡との見分け方",
+      "answerHtml": "<p>土を削ったり薬剤を散布したりする前に、白いものがどこにあるか確かめましょう。細い糸、結晶、粉、綿の塊のどれに見えますか？</p>",
+      "answer": "土を削ったり薬剤を散布したりする前に、白いものがどこにあるか確かめましょう。細い糸、結晶、粉、綿の塊のどれに見えますか？",
       "sections": [
         {
-          "title": "正体は何か",
+          "title": "白いものはどこにありますか？",
+          "html": "<ul><li><strong>湿った土の表面</strong>に細い糸が広がっていたら、カビの可能性があります。土が長く湿ったままになっていないか確認しましょう。鉢の縁まで硬い層ができていれば、塩類の蓄積が考えられます。</li><li><strong>葉の表面</strong>の白い結晶は、硬水や肥料に含まれる<a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">ミネラルの付着</a>かもしれません。鉢の縁にも同じような跡があるか見てみましょう。小麦粉を振ったような斑点なら、<a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">うどんこ病</a>を疑い、葉の表裏と茎を調べます。</li><li><strong>葉柄と茎の付け根</strong>や葉脈に沿って、綿のような塊を探します。中に小さな楕円形の虫がいれば、<a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">コナカイガラムシ</a>かもしれません。対処する前に<a href=\"/ja/guides/houseplant-pests/\">観葉植物の害虫ガイド</a>で特徴を比べてください。</li></ul>"
+        },
+        {
+          "title": "土のカビは何を栄養にしている？",
           "html": "<p>培養土に現れる菌の多くは、生きた根ではなく、樹皮、木質繊維、ピートなどの枯れた有機物を分解します。フロリダ大学の鉢植えの菌に関するガイドは、これらが必ずしも植物に有害ではなく、キノコを作る菌の多くは鉢植えの病原菌ではないと説明しています。<a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS：鉢植えでよく見られるキノコ</a></p>\n<p>同じガイドは、発生を促す条件として、多い水分、高い湿度、排水不良、有機物の多さ、弱い光、暖かさを挙げています。水の与えすぎも、菌の生長を促すことがあります。<a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS：鉢植えでよく見られるキノコ</a></p>"
         },
         {
@@ -6763,13 +6799,17 @@
       ]
     },
     "ko": {
-      "description": "흙 위의 흰 솜털은 대개 젖고 공기가 정체된 환경을 알리는 무해한 곰팡이입니다. 염류와 구별하고 제거·예방하는 방법을 알아보세요.",
-      "title": "실내 식물 흙의 흰 곰팡이: 해로울까요?",
-      "answerHtml": "<p>분갈이 흙 위의 하얗고 솜털 같은 층은 대개 흙 속 유기물을 먹고 사는 무해한 곰팡이입니다. 위험하다기보다 보기 싫은 경우가 많지만, 유용한 신호이기도 합니다. 표면이 너무 오래 젖어 있거나, 방이 습하고 공기가 정체되어 있거나, 두 가지가 겹쳤다는 뜻입니다. 걷어 내고 물주기 사이에 흙 윗부분이 마르게 하며 통풍을 개선하세요. 단단한 흰 딱지는 다릅니다. 보통 곰팡이가 아니라 무기질 염류입니다. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">아이오와 주립대학교 익스텐션: 피트 화분의 곰팡이</a></p>",
-      "answer": "분갈이 흙 위의 하얗고 솜털 같은 층은 대개 흙 속 유기물을 먹고 사는 무해한 곰팡이입니다. 위험하다기보다 보기 싫은 경우가 많지만, 유용한 신호이기도 합니다. 표면이 너무 오래 젖어 있거나, 방이 습하고 공기가 정체되어 있거나, 두 가지가 겹쳤다는 뜻입니다. 걷어 내고 물주기 사이에 흙 윗부분이 마르게 하며 통풍을 개선하세요. 단단한 흰 딱지는 다릅니다. 보통 곰팡이가 아니라 무기질 염류입니다. 아이오와 주립대학교 익스텐션: 피트 화분의 곰팡이",
+      "description": "흙을 걷어 내거나 약제를 뿌리기 전에 흰 물질이 어디에 있는지 살펴보세요. 가는 실, 결정, 가루, 솜뭉치 중 어떤 모양에 가까운가요?",
+      "title": "화분 흙의 흰 곰팡이와 잎의 흰 얼룩 구별하기",
+      "answerHtml": "<p>흙을 걷어 내거나 약제를 뿌리기 전에 흰 물질이 어디에 있는지 살펴보세요. 가는 실, 결정, 가루, 솜뭉치 중 어떤 모양에 가까운가요?</p>",
+      "answer": "흙을 걷어 내거나 약제를 뿌리기 전에 흰 물질이 어디에 있는지 살펴보세요. 가는 실, 결정, 가루, 솜뭉치 중 어떤 모양에 가까운가요?",
       "sections": [
         {
-          "title": "무엇인가요?",
+          "title": "흰 물질이 어디에 있나요?",
+          "html": "<ul><li><strong>축축한 흙 표면</strong>에 가는 실이 퍼져 있다면 곰팡이일 수 있어요. 흙이 얼마나 오래 젖어 있는지 확인하세요. 화분 가장자리까지 딱딱한 껍질이 생겼다면 염류가 쌓였을 수 있습니다.</li><li><strong>잎에 붙은 흰 결정</strong>은 경수나 비료에서 나온 <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">미네랄 침전물</a>일 수 있어요. 화분 가장자리에도 비슷한 흔적이 있는지 보세요. 밀가루를 뿌린 듯한 반점이라면 <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">흰가루병</a>을 의심하고 잎 앞뒷면과 줄기를 살펴보세요.</li><li><strong>잎자루와 줄기가 만나는 곳</strong>과 잎맥을 따라 솜뭉치가 있는지 보세요. 그 안에 작고 타원형인 벌레가 보이면 <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">가루깍지벌레</a>일 수 있어요. 방제하기 전에 <a href=\"/ko/guides/houseplant-pests/\">실내 식물 해충 안내서</a>에서 특징을 비교하세요.</li></ul>"
+        },
+        {
+          "title": "흙 위의 곰팡이는 무엇을 먹고 자랄까요?",
           "html": "<p>분갈이 흙에 나타나는 대부분의 균류는 살아 있는 뿌리가 아니라 나무껍질, 목재 섬유, 피트 같은 죽은 유기물을 먹습니다. 플로리다 대학교의 화분 속 균류 안내는 이런 균류가 반드시 식물에 해로운 것은 아니며, 버섯을 만드는 균류 대부분은 화분 식물의 병원체가 아니라고 설명합니다. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: 화분에서 흔히 만나는 버섯</a></p>\n<p>같은 안내는 높은 수분과 습도, 불량한 배수, 많은 유기물, 약한 빛, 따뜻한 온도를 발생 조건으로 꼽습니다. 과습도 균류의 생장을 촉진할 수 있다고 설명합니다. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: 화분에서 흔히 만나는 버섯</a></p>"
         },
         {
@@ -6795,13 +6835,17 @@
       ]
     },
     "it": {
-      "description": "Distingui la muffa bianca dai sali sul terriccio. Scopri come migliorare umidità, aerazione e drenaggio e quando controllare anche le radici.",
-      "title": "Muffa bianca sul terriccio: è dannosa?",
-      "answerHtml": "<p>Uno strato bianco e lanuginoso sul substrato è di solito un fungo innocuo che vive della materia organica presente. È più antiestetico che pericoloso, ma fornisce un segnale utile: la superficie rimane bagnata troppo a lungo, la stanza è umida e poco ventilata, oppure entrambe le cose. Rimuovilo, lascia asciugare la parte superiore tra le annaffiature e migliora il ricambio d’aria. Una crosta bianca dura è diversa: di solito sono sali minerali, non muffa. <a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension: mould on peat pots</a></p>",
-      "answer": "Uno strato bianco e lanuginoso sul substrato è di solito un fungo innocuo che vive della materia organica presente. È più antiestetico che pericoloso, ma fornisce un segnale utile: la superficie rimane bagnata troppo a lungo, la stanza è umida e poco ventilata, oppure entrambe le cose. Rimuovilo, lascia asciugare la parte superiore tra le annaffiature e migliora il ricambio d’aria. Una crosta bianca dura è diversa: di solito sono sali minerali, non muffa. Iowa State University Extension: mould on peat pots",
+      "description": "Prima di raschiare il terriccio o spruzzare un prodotto, osserva dove compaiono le tracce bianche. Vedi filamenti, cristalli, polvere o ciuffi di cotone?",
+      "title": "Muffa bianca sul terriccio o macchie sulle foglie?",
+      "answerHtml": "<p>Prima di raschiare il terriccio o spruzzare un prodotto, osserva dove compaiono le tracce bianche. Vedi filamenti, cristalli, polvere o ciuffi di cotone?</p>",
+      "answer": "Prima di raschiare il terriccio o spruzzare un prodotto, osserva dove compaiono le tracce bianche. Vedi filamenti, cristalli, polvere o ciuffi di cotone?",
       "sections": [
         {
-          "title": "Di cosa si tratta",
+          "title": "Dove vedi le tracce bianche?",
+          "html": "<ul><li><strong>Sul terriccio umido.</strong> Sottili filamenti in superficie fanno pensare alla muffa. Controlla quanto a lungo il terriccio resta bagnato. Una crosta dura che arriva al bordo del vaso suggerisce un accumulo di sali.</li><li><strong>Sulle foglie.</strong> I cristalli bianchi possono essere <a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">depositi minerali</a> dovuti all’acqua dura o al concime. Cerca una crosta simile sul bordo del vaso. Se le macchie sembrano farina, esamina entrambe le facce delle foglie e i fusti per individuare eventuali segni di <a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">oidio</a>.</li><li><strong>Dove il picciolo si unisce al fusto.</strong> Controlla anche le nervature. Piccoli insetti ovali in ciuffi cotonosi potrebbero essere <a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">cocciniglie farinose</a>. Consulta la <a href=\"/it/guides/houseplant-pests/\">guida ai parassiti delle piante</a> prima di intervenire.</li></ul>"
+        },
+        {
+          "title": "Di cosa si nutre la muffa sul terriccio?",
           "html": "<p>La maggior parte dei funghi che compare sul substrato si nutre di materiale organico morto, come corteccia, fibra di legno e torba, non di radici vive. La guida di University of Florida sui funghi nei vasi spiega che non sono necessariamente dannosi e che la maggior parte dei funghi che produce corpi fruttiferi non è patogena per le piante in vaso. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: mushrooms commonly encountered in potted plants</a></p>\n<p>La stessa guida elenca le condizioni favorevoli: molta acqua, umidità elevata, scarso drenaggio, abbondante materia organica, poca luce e calore. L’eccesso di annaffiature può incoraggiarne la crescita. <a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: mushrooms commonly encountered in potted plants</a></p>"
         },
         {
@@ -6827,13 +6871,17 @@
       ]
     },
     "zh-Hant": {
-      "description": "盆栽白黴通常是分解有機物的真菌。學會分辨柔軟黴層與硬鹽殼，改善水分和通風，並辨認需要檢查根系的情況。",
-      "title": "盆栽介質上的白黴有害嗎？",
-      "answerHtml": "<p>介質表面白色絨毛層通常是以有機物為食的無害真菌。多半影響外觀，而非危險，但它是有用訊號：表面濕太久、房間潮濕且空氣不流通，或兩者都有。刮除、讓表層在澆水間乾燥，並改善通風。硬的白色殼則不同，通常是礦物鹽，不是黴。<a href=\"https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings\">Iowa State University Extension: mould on peat pots</a></p>",
-      "answer": "介質表面白色絨毛層通常是以有機物為食的無害真菌。多半影響外觀，而非危險，但它是有用訊號：表面濕太久、房間潮濕且空氣不流通，或兩者都有。刮除、讓表層在澆水間乾燥，並改善通風。硬的白色殼則不同，通常是礦物鹽，不是黴。Iowa State University Extension: mould on peat pots",
+      "description": "先別急著刮土或噴藥。看看白色物質出現在盆土、葉片還是莖上，再仔細分辨是細絲、結晶、粉末還是棉絮狀的小團塊。",
+      "title": "盆土長白黴，還是葉片有白斑？從位置分辨原因",
+      "answerHtml": "<p>先別急著刮土或噴藥。看看白色物質出現在盆土、葉片還是莖上，再仔細分辨是細絲、結晶、粉末還是棉絮狀的小團塊。</p>",
+      "answer": "先別急著刮土或噴藥。看看白色物質出現在盆土、葉片還是莖上，再仔細分辨是細絲、結晶、粉末還是棉絮狀的小團塊。",
       "sections": [
         {
-          "title": "它是什麼",
+          "title": "白色物質出現在哪裡？",
+          "html": "<ul><li><strong>潮濕的介質表面</strong>若有細絲蔓延，可能是白黴。留意介質持續潮濕多久。若硬殼一路延伸到盆緣，可能是鹽分累積。</li><li><strong>葉片上的白色結晶</strong>可能是硬水或肥料留下的<a href=\"https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants\">礦物質沉積物</a>。看看盆緣有沒有類似的硬殼。若白斑像撒了麵粉，請檢查葉片正反面和莖部是否也有<a href=\"https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/\">白粉病</a>的跡象。</li><li><strong>葉柄與莖的交接處</strong>及葉脈附近若有棉絮狀的小團塊，仔細看看裡面有沒有橢圓形的小蟲。若有，可能是<a href=\"https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/\">粉介殼蟲</a>。處理前先對照<a href=\"/zh-hant/guides/houseplant-pests/\">室內植物害蟲辨識指南</a>。</li></ul>"
+        },
+        {
+          "title": "盆土裡的黴菌靠什麼維生？",
           "html": "<p>介質上多數真菌吃的是樹皮、木纖維、泥炭等死亡有機物，不是活根。University of Florida 的盆栽真菌指南指出，這些真菌未必傷害植物，多數會長菇的真菌也不是盆栽病原。<a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: mushrooms commonly encountered in potted plants</a></p>\n<p>同指南列出有利條件：水分多、濕度高、排水差、有機質多、低光與溫暖，並指出澆水過多會促進真菌生長。<a href=\"https://doi.org/10.32473/edis-PP377-2024\">UF/IFAS: mushrooms commonly encountered in potted plants</a></p>"
         },
         {

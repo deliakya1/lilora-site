@@ -1,8 +1,14 @@
-# 盆栽介質上的白黴有害嗎？
+# 盆土長白黴，還是葉片有白斑？從位置分辨原因
 
-介質表面白色絨毛層通常是以有機物為食的無害真菌。多半影響外觀，而非危險，但它是有用訊號：表面濕太久、房間潮濕且空氣不流通，或兩者都有。刮除、讓表層在澆水間乾燥，並改善通風。硬的白色殼則不同，通常是礦物鹽，不是黴。[Iowa State University Extension: mould on peat pots](https://yardandgarden.extension.iastate.edu/faq/will-mold-peat-pots-harm-my-flower-and-vegetable-seedlings)
+先別急著刮土或噴藥。看看白色物質出現在盆土、葉片還是莖上，再仔細分辨是細絲、結晶、粉末還是棉絮狀的小團塊。
 
-## 它是什麼
+## 白色物質出現在哪裡？
+
+- **潮濕的介質表面**若有細絲蔓延，可能是白黴。留意介質持續潮濕多久。若硬殼一路延伸到盆緣，可能是鹽分累積。
+- **葉片上的白色結晶**可能是硬水或肥料留下的[礦物質沉積物](https://www.extension.umd.edu/resource/mineral-and-fertilizer-salt-deposits-indoor-plants)。看看盆緣有沒有類似的硬殼。若白斑像撒了麵粉，請檢查葉片正反面和莖部是否也有[白粉病](https://hort.extension.wisc.edu/articles/powdery-mildew-herbaceous-ornamental/)的跡象。
+- **葉柄與莖的交接處**及葉脈附近若有棉絮狀的小團塊，仔細看看裡面有沒有橢圓形的小蟲。若有，可能是[粉介殼蟲](https://ipm.ucanr.edu/home-and-landscape/houseplant-problems/)。處理前先對照[室內植物害蟲辨識指南](/zh-hant/guides/houseplant-pests/)。
+
+## 盆土裡的黴菌靠什麼維生？
 
 介質上多數真菌吃的是樹皮、木纖維、泥炭等死亡有機物，不是活根。University of Florida 的盆栽真菌指南指出，這些真菌未必傷害植物，多數會長菇的真菌也不是盆栽病原。[UF/IFAS: mushrooms commonly encountered in potted plants](https://doi.org/10.32473/edis-PP377-2024)
 
