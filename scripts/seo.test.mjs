@@ -23,6 +23,23 @@ const unescape = (s) => s.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace
 const pathOf = (file) => "/" + file.replace(/index\.html$/, "");
 const sitemaps = Object.fromEntries(languages.map((l) => [l, read(`sitemap-${l}.xml`)]));
 
+test("comparison sources link straight to the reader's local Lilora home and support pages", () => {
+  for (const lang of languages) {
+    const home = "https://lilora.app" + prefix(lang);
+    for (const slug of ["lilora-vs-planta", "lilora-vs-picturethis"]) {
+      const file = `.${prefix(lang)}compare/${slug}/index.html`;
+      const html = read(file);
+      const sources = html.match(/<section id="sources"[^>]*>(.*?)<\/section>/s)[1];
+      const links = [...sources.matchAll(/<a href="(https:\/\/lilora\.app\/[^"]*)"/g)].map(match => match[1]);
+      assert.deepEqual(links, [home, home + "support/"], file);
+      const article = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)]
+        .map(match => JSON.parse(match[1]))
+        .find(schema => schema["@type"] === "Article");
+      assert.deepEqual(article.citation.filter(url => url.startsWith("https://lilora.app/")), links, file);
+    }
+  }
+});
+
 test("titles are unique and at most 60 characters; descriptions are unique and fit their writing system", () => {
   const titles = new Set(), descriptions = new Set();
   for (const f of pages) {
