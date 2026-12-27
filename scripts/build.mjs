@@ -251,6 +251,14 @@ for (const a of articles)
           : a.type === "post"
             ? "blog"
             : "guides";
+    const sources = a.sources.map((source) => {
+      if (!source.sitePage) return source;
+      return {
+        ...source,
+        name: `Lilora · ${t[source.sitePage]}`,
+        url: origin + staticPath(source.sitePage, l),
+      };
+    });
     const hasLightCheck = a.slug === "indoor-plant-light-guide";
     const hasWateringCheck = a.slug === "watering-houseplants";
     const checkLink = hasWateringCheck
@@ -276,7 +284,7 @@ for (const a of articles)
         image: [...images, origin + shareImagePath(path, l)],
         author,
         publisher: organization,
-        citation: a.sources.map((s) => s.url),
+        citation: sources.map((s) => s.url),
       },
       breadcrumbs([
         [t.home, prefix(l)],
@@ -294,7 +302,7 @@ for (const a of articles)
       schema,
       assets,
       images: images,
-      body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><div class="article-lead"><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p>${checkLink}<p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p></header>${articleFigure(a, l)}</div><div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${hasWateringCheck ? `<li><a href="#watering-check">${escape(wateringCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${hasWateringCheck ? wateringCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${a.sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}<div class="reading-tools">${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</div>${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
+      body: `<div class="wrap"><nav class="breadcrumbs" aria-label="${t.home}"><a href="${prefix(l)}">lilora</a><span>/</span><a href="${prefix(l)}${hub}/">${t[hub]}</a></nav><div class="article-lead"><header class="article-heading"><h1>${escape(c.title)}</h1><p class="dek">${escape(c.description)}</p>${checkLink}<p class="byline">${t.published} <time datetime="${a.published}">${formatDate(a.published, l)}</time> · ${t.reviewed} <time datetime="${a.reviewed}">${formatDate(a.reviewed, l)}</time></p></header>${articleFigure(a, l)}</div><div class="article-layout"><details class="toc"><summary>${t.contents}</summary><nav aria-label="${t.contents}"><ol>${hasLightCheck ? `<li><a href="#light-check">${escape(lightCheckTitle(l))}</a></li>` : ""}${hasWateringCheck ? `<li><a href="#watering-check">${escape(wateringCheckTitle(l))}</a></li>` : ""}${c.sections.map((s, i) => `<li><a href="#section-${i + 1}">${escape(s.title)}</a></li>${a.handoverFormAfter === i + 1 ? `<li><a href="#handover-form">${handoverFormTitle(l)}</a></li>` : ""}`).join("")}<li><a href="#sources">${t.sources}</a></li></ol></nav></details><article class="prose"><div class="short-answer"><p class="eyebrow">${t.shortAnswer}</p>${c.answerHtml}</div>${hasLightCheck ? lightCheck(l) : ""}${hasWateringCheck ? wateringCheck(l) : ""}${a.diagram === "shared-care" ? sharedCareDiagram(l) : ""}${c.sections.map((s, i) => `<section id="section-${i + 1}"><h2>${escape(s.title)}</h2>${s.html}</section>${a.handoverFormAfter === i + 1 ? careHandoverForm(l) : ""}`).join("")}<section id="sources" class="sources"><h2>${t.sources}</h2><ol>${sources.map((s) => `<li><a href="${escape(s.url)}">${escape(s.name)}</a>${s.note ? " — " + escape(s.note) : ""}</li>`).join("")}</ol><p>${t.generalNote}</p></section>${guidePlants(a, l)}<div class="reading-tools">${shareTools(path, c.title, t)}${a.type === "comparison" ? "" : summarize(path, t)}</div>${comments(a, l, path)}${appNote(l)}</article></div><section class="related"><h2>${t.related}</h2><div class="post-grid">${related(a, l)
         .map((x) => (coverOf(x) ? postCard(x, l) : card(x, l, "articles", "h3")))
         .join("")}</div></section></div>`,
     });

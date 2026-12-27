@@ -5203,11 +5203,13 @@
       },
       {
         "name": "Lilora overview",
-        "url": "https://lilora.app/en/"
+        "url": "https://lilora.app/",
+        "sitePage": "home"
       },
       {
         "name": "Lilora support",
-        "url": "https://lilora.app/en/support/"
+        "url": "https://lilora.app/support/",
+        "sitePage": "support"
       },
       {
         "name": "PictureThis product page",
@@ -5677,11 +5679,13 @@
       },
       {
         "name": "Lilora overview",
-        "url": "https://lilora.app/en/"
+        "url": "https://lilora.app/",
+        "sitePage": "home"
       },
       {
         "name": "Lilora support",
-        "url": "https://lilora.app/en/support/"
+        "url": "https://lilora.app/support/",
+        "sitePage": "support"
       },
       {
         "name": "Planta’s official feature overview",
