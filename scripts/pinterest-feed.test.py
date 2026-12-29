@@ -9,6 +9,38 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class PinterestFeedTest(unittest.TestCase):
+    def required_text(self, parent, tag):
+        fields = parent.findall(tag)
+        self.assertEqual(len(fields), 1, f"Expected one <{tag}> in <{parent.tag}>")
+        value = (fields[0].text or "").strip()
+        self.assertTrue(value, f"Empty <{tag}> in <{parent.tag}>")
+        return value
+
+    def test_rss_channel_and_unique_pinterest_guide_links(self):
+        rss = ElementTree.parse(ROOT / "pinterest-feed.xml").getroot()
+        self.assertEqual(rss.tag, "rss")
+        self.assertEqual(rss.get("version"), "2.0")
+        self.assertEqual(len(rss.findall("channel")), 1)
+        channel = rss.find("channel")
+        self.required_text(channel, "title")
+        self.required_text(channel, "description")
+        self.assertEqual(self.required_text(channel, "link"), "https://lilora.app/")
+
+        seen = set()
+        for item in channel.findall("item"):
+            with self.subTest(guide=item.findtext("guid")):
+                self.required_text(item, "title")
+                self.required_text(item, "description")
+                link = urlsplit(self.required_text(item, "link"))
+                self.assertEqual((link.scheme, link.netloc), ("https", "lilora.app"))
+                self.assertRegex(link.path, r"^/guides/[a-z0-9-]+/$")
+                self.assertTrue((ROOT / link.path.lstrip("/") / "index.html").is_file())
+                # The destination can carry attribution. The GUID stays canonical.
+                guid = self.required_text(item, "guid")
+                self.assertEqual(guid, link._replace(query="", fragment="").geturl())
+                self.assertNotIn(guid, seen)
+                seen.add(guid)
+
     def test_each_pin_has_one_image_in_both_rss_formats(self):
         items = ElementTree.parse(ROOT / "pinterest-feed.xml").findall("./channel/item")
         self.assertTrue(items)
